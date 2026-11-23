@@ -1,0 +1,12 @@
+Lokaler Commit: c1f72fc auf Branch seo-technical-fixes
+Repository: https://github.com/sarandev007/Veloura-Transfers
+Ausgangsstand: b6ab1e0d48fb13bec286d716ce6f4604ae99c59d
+
+Es wurde noch nichts gepusht oder live veröffentlicht.
+
+Das ZIP enthält die komplette statische Website für Cloudflare Pages.
+Alternativ den binären Patch in einem sauberen Checkout des Ausgangsstands
+mit git apply --binary anwenden, Änderungen prüfen, committen und pushen.
+
+Die zusätzlich nötige Cloudflare-Hostweiterleitung ist in SEO-PRUEFUNG.txt
+beschrieben. sitemap-index.xml nach dem Deployment in Search Console einreichen.
