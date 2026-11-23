@@ -34,10 +34,9 @@
 <!-- App Name -->
 <meta name="apple-mobile-web-app-title" content="Veloura">
 
-
   <!-- Stylesheets -->
   <link rel="stylesheet" href="hotel-airport-luggage-transfers.css">
-   <head>
+
   <!-- ==========================================
        🔧 الإعدادات الأساسية
   =========================================== -->
@@ -53,18 +52,10 @@
   <meta name="author" content="Veloura Transfers" />
   <meta name="theme-color" content="#c7a347" />
 
-
   <!-- ==========================================
        🔗 Canonical + hreflang (4 لغات)
   =========================================== -->
-  <link rel="canonical" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar.html" />
-
-  <link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers.html" />
-  <link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_en.html" />
-  <link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_id.html" />
-  <link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers.html" />
-
+  <link rel="canonical" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar" />
 
   <!-- ==========================================
        📣 Open Graph — (فيسبوك / واتساب / لينكدإن)
@@ -72,12 +63,11 @@
   <meta property="og:title" content="خدمة توصيل مطار زيورخ – Chauffeur فاخر" />
   <meta property="og:description" content="نقل فاخر من وإلى مطار زيورخ والفنادق مع خدمة استقبال وتتبع الرحلات." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar.html" />
+  <meta property="og:url" content="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar" />
   <meta property="og:image" content="https://www.velouratransfers.ch/img/index/airporttransfer.webp" />
   <meta property="og:image:alt" content="Veloura Transfers – خدمة سائق مطار زيورخ" />
   <meta property="og:site_name" content="Veloura Transfers" />
-  <meta property="og:locale" content="ar_AR" />
-
+  <meta property="og:locale" content="ar_CH" />
 
   <!-- ==========================================
        🐦 بطاقة تويتر
@@ -88,7 +78,6 @@
   <meta name="twitter:image" content="https://www.velouratransfers.ch/img/index/airporttransfer.webp" />
   <meta name="twitter:image:alt" content="Veloura Transfers – نقل مطار زيورخ" />
 
-
   <!-- ==========================================
        ⚡ تحسين الأداء
   =========================================== -->
@@ -98,68 +87,72 @@
 
   <link rel="stylesheet" href="general.css" />
   <link rel="stylesheet" href="hotel-airport-luggage-transfers.css" />
-  <link rel="preconnect" href="https://unpkg.com" crossorigin />
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
+<link rel="stylesheet" href="/assets/vendor/aos-2.3.4.css" />
 
   <!-- ==========================================
        📘 LocalBusiness Schema (تعزيز SEO)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Veloura Transfers",
-    "@id": "https://www.velouratransfers.ch/",
-    "url": "https://www.velouratransfers.ch/",
-    "image": "https://www.velouratransfers.ch/img/index/airporttransfer.webp",
-    "telephone": "+41 79 328 80 07",
-    "email": "info@velouratransfers.ch",
-    "priceRange": "CHF 80 - 1200",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Flurstrasse 10",
-      "addressLocality": "Kloten",
-      "postalCode": "8302",
-      "addressCountry": "CH"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 47.44870,
-      "longitude": 8.58325
-    },
-    "openingHours": "Mo-Su 00:00-23:59",
-    "sameAs": [
-      "https://www.instagram.com/velouratransfers",
-      "https://www.facebook.com/velouratransfers"
-    ]
-  }
-  </script>
-
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Veloura Transfers",
+  "@id": "https://www.velouratransfers.ch/#business",
+  "url": "https://www.velouratransfers.ch/",
+  "image": "https://www.velouratransfers.ch/img/index/airporttransfer.webp",
+  "telephone": "+41 79 328 80 07",
+  "email": "info@velouratransfers.ch",
+  "priceRange": "CHF 80 - 1200",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Flurstrasse 10",
+    "addressLocality": "Kloten",
+    "postalCode": "8302",
+    "addressCountry": "CH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.4487,
+    "longitude": 8.58325
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "sameAs": [
+    "https://www.instagram.com/velouratransfers",
+    "https://www.facebook.com/profile.php?id=61584325977990"
+  ]
+}
+</script>
 
   <!-- ==========================================
        🚘 ChauffeurService Schema (خدمة الصفحة)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LimousineService",
-    "name": "Veloura Transfers – خدمة توصيل الفنادق والمطار في زيورخ",
-    "serviceType": [
-      "نقل مطار زيورخ",
-      "نقل فنادق زيورخ",
-      "خدمة Meet & Greet",
-      "نقل الأمتعة الدولي",
-      "سائق لرجال الأعمال",
-      "خدمة ليموزين فاخرة",
-      "نقل العائلات والمجموعات",
-      "خدمة سائق 24/7 في سويسرا"
-    ],
-    "areaServed": "Switzerland",
-    "url": "https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar.html",
-    "description": "خدمة نقل فاخرة من وإلى مطار زيورخ مع استقبال، تتبع الرحلات، ونقل الأمتعة بسيارات Mercedes الفاخرة."
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Veloura Transfers – خدمة توصيل الفنادق والمطار في زيورخ",
+  "serviceType": [
+    "نقل مطار زيورخ",
+    "نقل فنادق زيورخ",
+    "خدمة Meet & Greet",
+    "نقل الأمتعة الدولي",
+    "سائق لرجال الأعمال",
+    "خدمة ليموزين فاخرة",
+    "نقل العائلات والمجموعات",
+    "خدمة سائق 24/7 في سويسرا"
+  ],
+  "areaServed": "Switzerland",
+  "url": "https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar",
+  "description": "خدمة نقل فاخرة من وإلى مطار زيورخ مع استقبال، تتبع الرحلات، ونقل الأمتعة بسيارات Mercedes الفاخرة.",
+  "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.velouratransfers.ch/#business",
+    "name": "Veloura Transfers",
+    "url": "https://www.velouratransfers.ch/"
   }
-  </script>
+}
+</script>
 
   <script type="application/ld+json">
 {
@@ -171,39 +164,39 @@
       "name": "كيف تتم عملية الاستقبال في مطار زيورخ (ZRH)؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "سينتظرك السائق في نقطة اللقاء الرسمية داخل صالة الوصول. أما بالنسبة لرحلات الطيران الخاصة، فيكون الاستقبال في مركز الطيران العام (GAC). يشمل ذلك: خدمة الترحيب، تتبع الرحلة، والمساعدة في حمل الأمتعة."
+        "text": "ينتظرك السائق في نقطة اللقاء الرسمية داخل صالة الوصول.  \n          أما رحلات الطيران الخاص فيتم استقبالكم مباشرة في مركز الطيران العام GAC .  \n          تشمل الخدمة: استقبال شخصي، تتبع الرحلة، ومساعدة في حمل الأمتعة."
       }
     },
     {
       "@type": "Question",
-      "name": "هل تتابعون رحلة الطيران الخاصة بي؟",
+      "name": "هل يتم تتبع رحلتي الجوية؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نعم. نقوم بتتبع رحلتك الجوية في الوقت الحقيقي. إذا وصلت مبكرًا أو تأخر وصولك، سيقوم السائق بتعديل وقت الاستقبال تلقائيًا — دون أي رسوم إضافية."
+        "text": "نعم، نقوم بتتبع رحلتك في الوقت الحقيقي.  \n          إذا وصلت الرحلة مبكرًا أو متأخرة، يعدّل السائق وقت الحضور تلقائيًا  \n          دون أي رسوم إضافية."
       }
     },
     {
       "@type": "Question",
-      "name": "هل يمكنني حجز نقل بين المطار والفندق في وقت قصير؟",
+      "name": "هل يمكنني حجز خدمة التوصيل بشكل عاجل؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نعم، غالبًا ما تكون الحجوزات القصيرة ممكنة. للرحلات الفورية، نوصي بالتواصل عبر الهاتف أو واتساب حتى نتمكن من الاستجابة مباشرة."
+        "text": "نعم، غالبًا ما يمكننا قبول الحجوزات العاجلة.  \n          وللرحلات الفورية نوصي بالتواصل عبر الهاتف أو واتساب لضمان سرعة الاستجابة."
       }
     },
     {
       "@type": "Question",
-      "name": "ما هي المركبات المتوفرة لخدمة النقل بين المطار والفندق؟",
+      "name": "ما هي السيارات المتوفرة لخدمة التوصيل من وإلى المطار والفنادق؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "مرسيدس S-Class، E-Class، V-Class، سيارات الدفع الرباعي مثل GLS أو GLE، بالإضافة إلى مركبات Sprinter للمجموعات. جميع السيارات حديثة، نظيفة، ومجهزة بالكامل."
+        "text": "سيارات مرسيدس S-Class, E-Class, V-Class ،  \n          وسيارات دفع رباعي مثل GLS / GLE ،  \n          بالإضافة إلى Sprinter للمجموعات.  \n          جميع السيارات حديثة، نظيفة، ومجهزة بالكامل."
       }
     },
     {
       "@type": "Question",
-      "name": "هل تقدمون خدمة مناولة الأمتعة؟",
+      "name": "هل تقدمون خدمة المساعدة في حمل الأمتعة؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نعم. يساعدك السائق في تحميل وتنزيل جميع أنواع الأمتعة — بما في ذلك الحقائب الكبيرة وحقائب الأعمال والمعدات الرياضية."
+        "text": "نعم، يساعدك السائق في تحميل وإنزال الأمتعة —  \n          بما في ذلك الحقائب الكبيرة، حقائب الأعمال، والمعدات الرياضية."
       }
     },
     {
@@ -211,15 +204,15 @@
       "name": "كيف تتم عملية الاستقبال في الفندق؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ينتظرك السائق أمام الفندق أو — إذا كان مسموحًا — مباشرة عند المدخل. وفي الفنادق الفاخرة، يمكننا مرافقتك حتى اللوبي أو مكتب الاستقبال."
+        "text": "ينتظر السائق أمام الفندق أو — عند السماح — مباشرة عند المدخل.  \n          وفي الفنادق الفاخرة يمكنه مرافقتك إلى الردهة أو مكتب الاستقبال عند الطلب."
       }
     },
     {
       "@type": "Question",
-      "name": "كم عدد الركاب الذين يمكنهم السفر؟",
+      "name": "كم عدد الركاب الذين يمكن نقلهم؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "من شخص واحد حتى 16 راكبًا. سيارات الليموزين للأفراد أو الأزواج، سيارات الفان للعائلات أو فرق العمل، ومركبات Sprinter للمجموعات والفعاليات."
+        "text": "من راكب واحد حتى 16 راكبًا.  \n          سيارات ليموزين للأفراد أو الأزواج،  \n          وفانات للعائلات أو فرق العمل،  \n          وسيارات Sprinter للمجموعات والفعاليات."
       }
     },
     {
@@ -227,134 +220,128 @@
       "name": "ما هي طرق الدفع المتاحة؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نقبل بطاقات الائتمان، Twint، الدفع نقدًا، Apple Pay، Google Pay، بالإضافة إلى الفواتير للشركات."
+        "text": "نقبل البطاقات الائتمانية، Twint، الدفع النقدي، Apple Pay، Google Pay بالإضافة إلى الدفع على الفاتورة لعملاء الشركات."
       }
     }
   ]
 }
 </script>
 
-
 <link rel="stylesheet" href="footer.css" />
-</head>
-   <link rel="stylesheet" href="general.css"> 
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
-</head>
 
-<body>
-  
-<div id="navbar"></div>
+   <link rel="stylesheet" href="general.css">
 
-<script>
-  fetch("navbar_ar.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("navbar").innerHTML = html;
+  <link rel="stylesheet" href="/assets/vendor/aos-2.3.4.css">
 
-      const script = document.createElement("script");
-      script.src = "navbar.js";
-      script.onload = () => {
-        initNavbar();
-      };
-      document.body.appendChild(script);
-    });
-</script>
-<script>
-(function() {
+<link rel="stylesheet" href="/seo.css" />
+<noscript><style>[data-aos]{opacity:1!important;transform:none!important;pointer-events:auto!important}</style></noscript>
 
-  const bc = document.getElementById("breadcrumbs");
-  if (!bc) return;
-
-  const page = window.location.pathname.split("/").pop();
-  const lang = document.documentElement.lang || "de";
-  const rtl = lang === "ar";
-
-  const names = {
-    "index.html":       {de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"},
-    "index_en.html":    {en:"Home"},
-    "index_id.html":    {id:"Beranda"},
-    "index_ar.html":    {ar:"الرئيسية"},
-
-    "ueberuns.html":    {de:"Über uns", en:"About us", id:"Tentang kami", ar:"معلومات عنا"},
-    "kontakt.html":     {de:"Kontakt", en:"Contact", id:"Kontak", ar:"اتصل بنا"},
-    "ski.html":         {de:"Ski Transfers", en:"Ski Transfers", id:"Transfer Ski", ar:"نقل التزلج"},
-    "tour.html":        {de:"Sightseeing", en:"Tours", id:"Wisata", ar:"جولات"},
-    "vip.html":         {de:"VIP Chauffeur", en:"VIP Chauffeur", id:"Sopir VIP", ar:"سائق VIP"},
-    "wef.html":         {de:"WEF Davos", en:"WEF Davos", id:"WEF Davos", ar:"WEF دافوس"},
-    "event.html":       {de:"Event Transfers", en:"Event Transfers", id:"Transfer Acara", ar:"نقل الفعاليات"},
-    "hotel-airport-luggage-transfers.html": {
-      de:"Hotel–Airport", en:"Hotel–Airport", id:"Hotel–Bandara", ar:"الفندق – المطار"
-    }
-  };
-
-  function t(file) {
-    return names[file]?.[lang] || file;
-  }
-
-  const home = {
-    de:"index.html",
-    en:"index_en.html",
-    id:"index_id.html",
-    ar:"index_ar.html"
-  }[lang];
-
-  const homeName = {
-    de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"
-  }[lang];
-
-  // Breadcrumb HTML
-  bc.innerHTML = `
-    <a href="${home}">${homeName}</a>
-    <span>${rtl ? "‹" : "›"}</span>
-    <span>${t(page)}</span>
-  `;
-
-  // Breadcrumb Schema
-  const schema = {
-    "@context": "https://schema.org",
+<link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers" />
+<link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar" />
+<link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_en" />
+<link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_id" />
+<link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers" />
+<script type="application/ld+json" data-seo="page">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar#webpage",
+  "url": "https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar",
+  "name": "خدمات النقل بين الفنادق والمطارات",
+  "description": "خدمة نقل فاخرة من وإلى مطار زيورخ والفنادق. استقبال Meet & Greet، تتبع الرحلات، نقل الأمتعة وخدمة سائق 24/7. مريحة، آمنة وموثوقة.",
+  "inLanguage": "ar",
+  "isPartOf": {
+    "@id": "https://www.velouratransfers.ch/#website"
+  },
+  "breadcrumb": {
     "@type": "BreadcrumbList",
+    "@id": "https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar#breadcrumbs",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "item": {
-          "@id": window.location.origin + "/" + home,
-          "name": homeName
-        }
+        "name": "الرئيسية",
+        "item": "https://www.velouratransfers.ch/index_ar"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "item": {
-          "@id": window.location.href,
-          "name": t(page)
-        }
+        "name": "خدمات النقل بين الفنادق والمطارات",
+        "item": "https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar"
       }
     ]
-  };
-
-  const s = document.createElement("script");
-  s.type = "application/ld+json";
-  s.textContent = JSON.stringify(schema);
-  document.head.appendChild(s);
-
-})();
+  }
+}
 </script>
+</head>
+
+<body>
+
+<div id="navbar">
+<!-- ============ NAVBAR ============ -->
+<header class="ct-header">
+  <div class="ct-nav-container">
+
+    <!-- LOGO -->
+    <div class="ct-logo">
+      <a href="index_ar">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="شعار كراون ترانسفيرز – خدمة سائق فاخرة في سويسرا" width="600" height="135">
+      </a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="ct-navbar" id="primary-navigation" aria-label="التنقل الرئيسي">
+      <ul>
+
+        <li><a href="index_ar">الرئيسية</a></li>
+
+        <!-- SERVICES DROPDOWN -->
+        <li class="ct-dropdown">
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">الخدمات ▾</button>
+
+          <div class="ct-dropdown-menu" id="services-menu">
+            <a href="hotel-airport-luggage-transfers_ar">خدمات التوصيل إلى الفندق والمطار</a>
+            <a href="wef_ar">خدمة نقل WEF دافوس 2027</a>
+            <a href="vip_ar">خدمة سائق لرجال الأعمال وكبار الشخصيات</a>
+            <a href="event_ar">خدمات النقل للفعاليات والمجموعات</a>
+            <a href="ski_ar">خدمات التوصيل لمنتجعات التزلج</a>
+            <a href="tour_ar">جولات سياحية حصرية</a>
+          </div>
+        </li>
+
+        <li><a href="index_ar#limousinecars">الأسطول</a></li>
+        <li><a href="ueberuns_ar">من نحن</a></li>
+        <li><a href="kontakt_ar">اتصل بنا</a></li>
+
+        <!-- LANGUAGE SWITCH -->
+        <li class="ct-lang"><a href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers" hreflang="de" lang="de">DE</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_en" hreflang="en" lang="en">EN</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_id" hreflang="id" lang="id">ID</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar" hreflang="ar" lang="ar" aria-current="page">AR</a></li>
+
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <button type="button" class="ct-hamburger" aria-label="فتح قائمة التنقل" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+</header>
+</div>
+<nav class="seo-breadcrumbs" aria-label="مسار التنقل"><a href="https://www.velouratransfers.ch/index_ar">الرئيسية</a><span aria-hidden="true"> / </span><span aria-current="page">خدمات النقل بين الفنادق والمطارات</span></nav>
 
 <!-- HERO -->
 <section class="a2-hero" data-aos="fade-up">
-  <img class="a2-hero-bg" src="img/index/airporttransfer.webp" width="5972" height="3981" fetchpriority="high" decoding="async" alt="Veloura Transfers – خدمات النقل من وإلى الفنادق والمطارات">
+  <img class="a2-hero-bg" src="img/index/airporttransfer.webp" fetchpriority="high" decoding="async" alt="Veloura Transfers – خدمات النقل من وإلى الفنادق والمطارات" width="1920" height="1280" srcset="img/index/airporttransfer-480.webp 480w, img/index/airporttransfer-960.webp 960w, img/index/airporttransfer.webp 1920w" sizes="100vw">
   <div class="a2-hero-glass" data-aos="zoom-in" data-aos-delay="120">
     <h1>خدمات النقل بين الفنادق والمطارات</h1>
     <p>خدمة نقل موثوقة بين مطار زيورخ والفنادق والمواقع التجارية.</p>
     <div class="a2-hero-actions">
-      <a href="servkontakt_ar.html" class="a2-btn a2-btn-gold">احجز الآن</a>
-      <a href="kontakt_ar.html" class="a2-btn a2-btn-ghost">اتصال</a>
+      <a href="servkontakt_ar" class="a2-btn a2-btn-gold">احجز الآن</a>
+      <a href="kontakt_ar" class="a2-btn a2-btn-ghost">اتصال</a>
     </div>
   </div>
 </section>
-
 
 <!-- قسم نقل الأمتعة -->
 <section class="ct-luggage">
@@ -379,8 +366,8 @@
       <!-- IMAGE -->
       <div class="ct-lug-image" data-aos="fade-right">
         <div class="ct-lug-img-inner">
-          <img src="img/services/hotel.webp" width="1200" height="1200" loading="lazy" decoding="async" 
-               alt="نقل الأمتعة الدولي – Veloura Transfers زيورخ">
+          <img src="img/services/hotel.webp" loading="lazy" decoding="async"
+               alt="نقل الأمتعة الدولي – Veloura Transfers زيورخ" width="1200" height="1200" srcset="img/services/hotel-480.webp 480w, img/services/hotel-960.webp 960w, img/services/hotel.webp 1200w" sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 700px">
         </div>
       </div>
 
@@ -431,7 +418,6 @@
   </div>
 </section>
 
-
 <!-- CTA SECTION -->
 <section class="ct-cta">
   <div class="ct-cta-container" data-aos="fade-up">
@@ -444,14 +430,12 @@
     </p>
 
     <div class="ct-cta-actions">
-      <a href="servkontakt_ar.html" class="ct-cta-btn ct-cta-gold">طلب الحجز</a>
+      <a href="servkontakt_ar" class="ct-cta-btn ct-cta-gold">طلب الحجز</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">واتساب</a>
     </div>
 
   </div>
 </section>
-
-
 
 <!-- ================================
    👑 LUXURY CARS SECTION (ARABIC + RTL)
@@ -506,7 +490,6 @@
   }
 </style>
 
-
 <!-- 🚘 LUXUSFLOTTE -->
 <section class="limousine-cars" id="limousinecars" data-aos="fade-up">
 
@@ -514,7 +497,7 @@
     <h2>أسطولنا الفاخر</h2>
     <div class="underline"></div>
     <p>
-      فخامة، راحة وأناقة — اكتشف سيارات مرسيدس الحصرية  
+      فخامة، راحة وأناقة — اكتشف سيارات مرسيدس الحصرية
       المثالية للأعمال والفعاليات والتنقلات الخاصة.
     </p>
   </div>
@@ -529,7 +512,7 @@
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sklass.webp" width="1206" height="783" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sklass-480.webp 480w, img/limousinetransfersimg/sklass-960.webp 960w, img/limousinetransfersimg/sklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة S</h4>
             <p>أناقة خالصة لأعلى مستوى من التميز — مثالية لكبار الشخصيات ورجال الأعمال.</p>
@@ -538,7 +521,7 @@
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sclassnew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sclassnew.webp" width="1440" height="1920" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sclassnew-480.webp 480w, img/limousinetransfersimg/sclassnew-960.webp 960w, img/limousinetransfersimg/sclassnew.webp 1440w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة S موديل 2024</h4>
             <p>تكنولوجيا حديثة، راحة فائقة وتجربة قيادة أكثر هدوءًا.</p>
@@ -547,7 +530,7 @@
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/benz-e-class.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/benz-e-class.webp" width="700" height="374" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/benz-e-class-480.webp 480w, img/limousinetransfersimg/benz-e-class.webp 700w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة E</h4>
             <p>المزيج المثالي بين الراحة والأداء والأناقة — مثالية للرحلات العملية.</p>
@@ -556,7 +539,7 @@
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/vklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/vklass.webp" width="1206" height="631" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/vklass-480.webp 480w, img/limousinetransfersimg/vklass-960.webp 960w, img/limousinetransfersimg/vklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة V</h4>
             <p>فاخرة وواسعة — مثالية للعائلات والمجموعات وتنقلات المطار.</p>
@@ -565,7 +548,7 @@
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinter.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinter.webp" width="1206" height="770" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinter-480.webp 480w, img/limousinetransfersimg/sprinter-960.webp 960w, img/limousinetransfersimg/sprinter.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز سبرنتر</h4>
             <p>أقصى درجات الراحة والمساحة — مثالية للفعاليات والمجموعات الكبيرة.</p>
@@ -574,7 +557,7 @@
 
         <!-- 6 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinternew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinternew.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinternew-480.webp 480w, img/limousinetransfersimg/sprinternew-960.webp 960w, img/limousinetransfersimg/sprinternew.webp 1600w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز سبرنتر إكزكيوتيف 2024</h4>
             <p>مقصورة حديثة ومقاعد جلدية وواي-فاي — أعلى جودة فاخرة على الإطلاق.</p>
@@ -591,8 +574,6 @@
 
 </section>
 
-
-
 <!-- ================================
    👑 ECO FLOTTE (ARABIC)
 ================================ -->
@@ -602,7 +583,7 @@
     <h2>أسطول الاقتصاد</h2>
     <div class="underline"></div>
     <p>
-      الراحة ليست غالية — اكتشف أسطولنا الاقتصادي  
+      الراحة ليست غالية — اكتشف أسطولنا الاقتصادي
       للرحلات الآمنة والمريحة في جميع أنحاء سويسرا.
     </p>
   </div>
@@ -616,7 +597,7 @@
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/vito.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/vito.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
            <h4>مرسيدس-بنز فيتو</h4>
            <p>مثالية للمجموعات والعائلات — واسعة ومريحة وموفرة.</p>
@@ -625,7 +606,7 @@
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/reanultmaster.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/reanultmaster.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>رينولت ماستر</h4>
             <p>شاحنة عملية وفسيحة — ممتازة للمجموعات والفعاليات ونقل الأمتعة.</p>
@@ -634,7 +615,7 @@
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/stariawhite.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/stariawhite.webp" width="612" height="408" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>هيونداي ستاريا</h4>
             <p>تصميم أنيق ووظائف عملية — تتسع لسبعة ركاب مع الأمتعة.</p>
@@ -643,7 +624,7 @@
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/bklass.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/bklass.webp" width="1000" height="900" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة B</h4>
             <p>الخيار الذكي للمسافرين — مدمجة ومريحة وفعّالة.</p>
@@ -652,7 +633,7 @@
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/eklasstransp.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/eklasstransp.webp" width="1000" height="750" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة E</h4>
             <p>راحة درجة رجال الأعمال بسعر مناسب — أنيقة وهادئة وموثوقة.</p>
@@ -667,11 +648,11 @@
   </div>
 
   <p class="eco-note" data-aos="fade-up">
-    تقدم <strong>سيارات الاقتصاد</strong> نفس الدقة والجودة مثل سيارات الليموزين —  
+    تقدم <strong>سيارات الاقتصاد</strong> نفس الدقة والجودة مثل سيارات الليموزين —
     ولكن بسعر <strong>أكثر توفيرًا</strong>، مثالية للمسافرين، العائلات وكل من يريد الادخار بذكاء.
   </p>
     <div class="ct-cta-actions">
-      <a href="servkontakt_ar.html" class="ct-cta-btn ct-cta-gold">طلب الحجز</a>
+      <a href="servkontakt_ar" class="ct-cta-btn ct-cta-gold">طلب الحجز</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">واتساب</a>
     </div>
 </section>
@@ -726,7 +707,6 @@ function initCarSlider(prevBtnId, nextBtnId, trackClass) {
 initCarSlider("carPrev", "carNext", ".premium-track");
 initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 </script>
-
 
 <!-- VORTEILE SECTION -->
 <section class="ct-uspgrid">
@@ -889,7 +869,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
   </div>
 </section>
 
-
 <section class="ct-hotels">
   <div class="ct-hotels-container">
 
@@ -932,7 +911,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
   </div>
 </section>
-
 
 <!--slider HOTEL-->
 
@@ -991,9 +969,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="100">
         <summary>كيف تتم عملية الاستقبال في مطار زيورخ (ZRH)؟</summary>
         <p>
-          ينتظرك السائق في <strong>نقطة اللقاء الرسمية</strong> داخل صالة الوصول.  
-          أما رحلات الطيران الخاص فيتم استقبالكم مباشرة في  
-          <strong>مركز الطيران العام GAC</strong>.  
+          ينتظرك السائق في <strong>نقطة اللقاء الرسمية</strong> داخل صالة الوصول.
+          أما رحلات الطيران الخاص فيتم استقبالكم مباشرة في
+          <strong>مركز الطيران العام GAC</strong>.
           تشمل الخدمة: استقبال شخصي، تتبع الرحلة، ومساعدة في حمل الأمتعة.
         </p>
       </details>
@@ -1002,8 +980,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="180">
         <summary>هل يتم تتبع رحلتي الجوية؟</summary>
         <p>
-          نعم، نقوم بتتبع رحلتك في الوقت الحقيقي.  
-          إذا وصلت الرحلة مبكرًا أو متأخرة، يعدّل السائق وقت الحضور تلقائيًا  
+          نعم، نقوم بتتبع رحلتك في الوقت الحقيقي.
+          إذا وصلت الرحلة مبكرًا أو متأخرة، يعدّل السائق وقت الحضور تلقائيًا
           دون أي رسوم إضافية.
         </p>
       </details>
@@ -1012,7 +990,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="260">
         <summary>هل يمكنني حجز خدمة التوصيل بشكل عاجل؟</summary>
         <p>
-          نعم، غالبًا ما يمكننا قبول الحجوزات العاجلة.  
+          نعم، غالبًا ما يمكننا قبول الحجوزات العاجلة.
           وللرحلات الفورية نوصي بالتواصل عبر <strong>الهاتف أو واتساب</strong> لضمان سرعة الاستجابة.
         </p>
       </details>
@@ -1021,9 +999,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="340">
         <summary>ما هي السيارات المتوفرة لخدمة التوصيل من وإلى المطار والفنادق؟</summary>
         <p>
-          سيارات مرسيدس <strong>S-Class, E-Class, V-Class</strong>،  
-          وسيارات دفع رباعي مثل <strong>GLS / GLE</strong>،  
-          بالإضافة إلى <strong>Sprinter</strong> للمجموعات.  
+          سيارات مرسيدس <strong>S-Class, E-Class, V-Class</strong>،
+          وسيارات دفع رباعي مثل <strong>GLS / GLE</strong>،
+          بالإضافة إلى <strong>Sprinter</strong> للمجموعات.
           جميع السيارات حديثة، نظيفة، ومجهزة بالكامل.
         </p>
       </details>
@@ -1032,7 +1010,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="420">
         <summary>هل تقدمون خدمة المساعدة في حمل الأمتعة؟</summary>
         <p>
-          نعم، يساعدك السائق في تحميل وإنزال الأمتعة —  
+          نعم، يساعدك السائق في تحميل وإنزال الأمتعة —
           بما في ذلك الحقائب الكبيرة، حقائب الأعمال، والمعدات الرياضية.
         </p>
       </details>
@@ -1041,7 +1019,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="500">
         <summary>كيف تتم عملية الاستقبال في الفندق؟</summary>
         <p>
-          ينتظر السائق أمام الفندق أو — عند السماح — مباشرة عند المدخل.  
+          ينتظر السائق أمام الفندق أو — عند السماح — مباشرة عند المدخل.
           وفي الفنادق الفاخرة يمكنه مرافقتك إلى الردهة أو مكتب الاستقبال عند الطلب.
         </p>
       </details>
@@ -1050,9 +1028,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="580">
         <summary>كم عدد الركاب الذين يمكن نقلهم؟</summary>
         <p>
-          من راكب واحد حتى 16 راكبًا.  
-          سيارات ليموزين للأفراد أو الأزواج،  
-          وفانات للعائلات أو فرق العمل،  
+          من راكب واحد حتى 16 راكبًا.
+          سيارات ليموزين للأفراد أو الأزواج،
+          وفانات للعائلات أو فرق العمل،
           وسيارات Sprinter للمجموعات والفعاليات.
         </p>
       </details>
@@ -1061,7 +1039,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="660">
         <summary>ما هي طرق الدفع المتاحة؟</summary>
         <p>
-          نقبل <strong>البطاقات الائتمانية، Twint، الدفع النقدي، Apple Pay، Google Pay</strong>  
+          نقبل <strong>البطاقات الائتمانية، Twint، الدفع النقدي، Apple Pay، Google Pay</strong>
           بالإضافة إلى <strong>الدفع على الفاتورة</strong> لعملاء الشركات.
         </p>
       </details>
@@ -1069,8 +1047,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     </div>
   </div>
 </section>
-
-
 
 <section class="ct-premium-seo">
   <div class="ct-premium-container">
@@ -1101,7 +1077,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       </div>
 
     </div>
-
 
     <!-- LONGFORM SEO -->
     <div class="ct-premium-seo-text">
@@ -1169,25 +1144,68 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
   </div>
 </section>
 
-
 <!-- Footer -->
-<div id="footer"></div>
+<div id="footer">
+<footer class="site-footer" dir="rtl">
+  <div class="footer-wrap">
+
+    <div class="footer-about">
+      <h4>من نحن</h4>
+      <p>
+        تُعد Veloura Transfers من أبرز خدمات السائقين الحصرية في سويسرا.
+        نقدم نقلًا أنيقًا وآمنًا وموثوقًا للعملاء من رجال الأعمال
+        والأفراد – من سيارات الليموزين إلى فئة V-Class.
+      </p>
+      <div class="footer-legal">
+        <a href="impressum_ar">البيانات القانونية</a> |
+        <a href="datenschutz_ar">سياسة الخصوصية</a>
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <h4>التنقل</h4>
+      <ul>
+        <li><a href="index_ar">الصفحة الرئيسية</a></li>
+        <li><a href="index_ar#service">الخدمات</a></li>
+        <li><a href="index_ar#limousinecars">الأسطول</a></li>
+        <li><a href="ueberuns_ar">من نحن</a></li>
+        <li><a href="kontakt_ar">اتصل بنا</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>التواصل</h4>
+      <p><a href="tel:+41793288007">+41 79 328 80 07</a></p>
+      <p><a href="mailto:info@velouratransfers.ch">info@velouratransfers.ch</a></p>
+    </div>
+
+    <div class="footer-socials">
+      <h4>تابعنا</h4>
+
+      <a href="https://www.facebook.com/profile.php?id=61584325977990" aria-label="Facebook">
+        <svg viewBox="0 0 24 24">
+          <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5a3.5 3.5 0 0 1 3.8-3.9 15.6 15.6 0 0 1 2.2.2v2.5h-1.3c-1.3 0-1.7.8-1.7 1.6V12h3l-.5 3h-2.5v7A10 10 0 0 0 22 12Z"/>
+        </svg>
+      </a>
+
+      <a href="https://www.instagram.com/velouratransfers" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+          <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm6.5-.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Veloura Transfers. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+</div>
 
 <script src="footer.js"></script>
-<script>
-  // Footer laden
-  fetch("footer_ar.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("footer").innerHTML = html;
-    });
-</script>
 
-
-
-
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="/assets/vendor/aos-2.3.4.js"></script>
 <script>
   AOS.init({
     once: true,          // Animation nur einmal
@@ -1196,4 +1214,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
   });
 </script>
 
+<script src="navbar.js"></script>
+<script>initNavbar();</script>
 </body>

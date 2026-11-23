@@ -49,18 +49,10 @@
   <meta name="author" content="Veloura Transfers" />
   <meta name="theme-color" content="#c7a347" />
 
-
   <!-- ==========================================
        🔗 Canonical + Hreflang
   =========================================== -->
-  <link rel="canonical" href="https://www.velouratransfers.ch/tour.html" />
-
-  <link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/tour.html" />
-  <link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/tour_en.html" />
-  <link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/tour_id.html" />
-  <link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/tour_ar.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/tour.html" />
-
+  <link rel="canonical" href="https://www.velouratransfers.ch/tour" />
 
   <!-- ==========================================
        📣 OPEN GRAPH (Social Preview)
@@ -68,12 +60,11 @@
   <meta property="og:title" content="Sightseeing Touren Schweiz – Private Chauffeurservice" />
   <meta property="og:description" content="Private Touren zu Zürich, Luzern, Interlaken, Zermatt, Jungfrau & Rheinfall. Premium & individuell." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.velouratransfers.ch/tour.html" />
+  <meta property="og:url" content="https://www.velouratransfers.ch/tour" />
   <meta property="og:image" content="https://www.velouratransfers.ch/img/index/sightseeing.webp" />
   <meta property="og:image:alt" content="Veloura Transfers – Sightseeing Tour Schweiz" />
   <meta property="og:site_name" content="Veloura Transfers" />
   <meta property="og:locale" content="de_CH" />
-
 
   <!-- ==========================================
        🐦 Twitter Cards
@@ -84,7 +75,6 @@
   <meta name="twitter:image" content="https://www.velouratransfers.ch/img/index/sightseeing.webp" />
   <meta name="twitter:image:alt" content="Veloura Transfers – Schweiz Rundfahrt" />
 
-
   <!-- ==========================================
        ⚡ Performance Optimierung
   =========================================== -->
@@ -94,292 +84,279 @@
 
   <link rel="stylesheet" href="general.css" />
   <link rel="stylesheet" href="tour.css" />
-  <link rel="preconnect" href="https://unpkg.com" crossorigin />
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
+<link rel="stylesheet" href="/assets/vendor/aos-2.3.4.css" />
 
   <!-- ==========================================
        📘 LocalBusiness Schema (Google Boost)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Veloura Transfers",
-    "@id": "https://www.velouratransfers.ch/",
-    "url": "https://www.velouratransfers.ch/",
-    "image": "https://www.velouratransfers.ch/img/index/sightseeing.webp",
-    "telephone": "+41 79 328 80 07",
-    "email": "info@velouratransfers.ch",
-    "priceRange": "CHF 80 - 1200",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Flurstrasse 10",
-      "addressLocality": "Kloten",
-      "postalCode": "8302",
-      "addressCountry": "CH"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 47.44870,
-      "longitude": 8.58325
-    },
-    "openingHours": "Mo-So 00:00-23:59",
-    "sameAs": [
-      "https://www.instagram.com/velouratransfers",
-      "https://www.facebook.com/velouratransfers"
-    ]
-  }
-  </script>
-
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Veloura Transfers",
+  "@id": "https://www.velouratransfers.ch/#business",
+  "url": "https://www.velouratransfers.ch/",
+  "image": "https://www.velouratransfers.ch/img/index/sightseeing.webp",
+  "telephone": "+41 79 328 80 07",
+  "email": "info@velouratransfers.ch",
+  "priceRange": "CHF 80 - 1200",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Flurstrasse 10",
+    "addressLocality": "Kloten",
+    "postalCode": "8302",
+    "addressCountry": "CH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.4487,
+    "longitude": 8.58325
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "sameAs": [
+    "https://www.instagram.com/velouratransfers",
+    "https://www.facebook.com/profile.php?id=61584325977990"
+  ]
+}
+</script>
 
   <!-- ==========================================
        🚘 ChauffeurService Schema (Sightseeing-spezifisch)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LimousineService",
-    "name": "Veloura Transfers – Sightseeing Touren Schweiz",
-    "serviceType": [
-      "Sightseeing Tour Zürich",
-      "Sightseeing Tour Luzern",
-      "Sightseeing Tour Interlaken",
-      "Sightseeing Tour Zermatt",
-      "Jungfraujoch Tour",
-      "Rheinfall Tour",
-      "Private Schweiz Tour",
-      "Geführte Chauffeur Tour",
-      "Premium Sightseeing Tour Schweiz"
-    ],
-    "areaServed": "Switzerland",
-    "url": "https://www.velouratransfers.ch/tour.html",
-    "description": "Private Chauffeur-Sightseeing-Touren durch die Schweiz: Zürich, Luzern, Interlaken, Zermatt, Jungfraujoch, Bern, Genf und weitere Highlights."
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Veloura Transfers – Sightseeing Touren Schweiz",
+  "serviceType": [
+    "Sightseeing Tour Zürich",
+    "Sightseeing Tour Luzern",
+    "Sightseeing Tour Interlaken",
+    "Sightseeing Tour Zermatt",
+    "Jungfraujoch Tour",
+    "Rheinfall Tour",
+    "Private Schweiz Tour",
+    "Geführte Chauffeur Tour",
+    "Premium Sightseeing Tour Schweiz"
+  ],
+  "areaServed": "Switzerland",
+  "url": "https://www.velouratransfers.ch/tour",
+  "description": "Private Chauffeur-Sightseeing-Touren durch die Schweiz: Zürich, Luzern, Interlaken, Zermatt, Jungfraujoch, Bern, Genf und weitere Highlights.",
+  "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.velouratransfers.ch/#business",
+    "name": "Veloura Transfers",
+    "url": "https://www.velouratransfers.ch/"
   }
-  </script>
+}
+</script>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-
     {
       "@type": "Question",
       "name": "Was beinhaltet eine private Sightseeing Tour mit Chauffeur in der Schweiz?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Die Tour beinhaltet Hotelabholung, eine flexible Route nach Wunsch, Foto-Stopps, Premium- oder Economy-Fahrzeuge, lokales Insider-Wissen, kostenloses Wasser, komfortables Reisen und eine individuell abgestimmte Reiseplanung."
+        "text": "Unsere Sightseeing Touren beinhalten Hotelabholung, flexible Route nach Wunsch,\n          Foto-Stopps, Premium-Fahrzeuge (Luxury & Economy Flotte), lokales Insider-Wissen,\n          kostenloses Wasser, komfortables Reisen und eine individuell abgestimmte Reiseplanung."
       }
     },
-
     {
       "@type": "Question",
       "name": "Welche Sightseeing Touren sind in der Schweiz am beliebtesten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Zu den beliebtesten Touren gehören die Zürich City Tour, Luzern & Vierwaldstättersee, Interlaken – Lauterbrunnen – Jungfrau Region, Zermatt & Matterhorn, Geneva Lake Tour sowie Rheinfall – Stein am Rhein. Jede Tour wird individuell nach den Interessen der Gäste gestaltet."
+        "text": "Besonders gefragt sind: Zürich City Tour , Luzern & Vierwaldstättersee , Interlaken – Lauterbrunnen – Jungfrau Region , Zermatt & Matterhorn , Geneva Lake Tour und Rheinfall – Stein am Rhein . \n          Wir erstellen jede Tour individuell nach Ihren Interessen."
       }
     },
-
     {
       "@type": "Question",
       "name": "Können wir eigene Stopps und Orte für die Sightseeing Tour bestimmen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Jede private Tour kann vollständig an Ihre Wünsche angepasst werden, inklusive Restaurants, Aussichtspunkten, Seen, Dörfern, Museen oder spontanen Foto-Stopps."
+        "text": "Ja. Jede private Tour kann vollständig an Ihre Wünsche angepasst werden – \n          inklusive Restaurants, Aussichtspunkten, Seen, Dörfern, Museen oder spontanen Foto-Stopps."
       }
     },
-
     {
       "@type": "Question",
       "name": "Wie lange dauert eine private Sightseeing Tour in der Schweiz?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Typische Touren dauern zwischen 3 und 10 Stunden. Ganztages-Touren, Mehrtagestouren oder individuell abgestimmte Programme sind jederzeit möglich."
+        "text": "Typische Touren dauern zwischen 3 und 10 Stunden . Ganztages-Touren,\n          Mehrtagestouren oder individuell abgestimmte Programme sind jederzeit möglich."
       }
     },
-
     {
       "@type": "Question",
       "name": "Welche Fahrzeuge eignen sich am besten für Sightseeing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Für Paare eignet sich die Mercedes S-Klasse, für Familien die V-Klasse und für grössere Gruppen der Executive Sprinter. Zusätzlich steht eine Economy-Flotte für preisbewusste Gäste zur Verfügung."
+        "text": "Für Paare empfehlen wir die Mercedes S-Klasse , für Familien die V-Klasse und für grössere Gruppen den Executive Sprinter .  \n          Zusätzlich bieten wir eine Economy-Flotte für preisbewusste Gäste."
       }
     },
-
     {
       "@type": "Question",
       "name": "Was kostet eine private Sightseeing Tour in der Schweiz?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Der Preis richtet sich nach Dauer, Distanz, Fahrzeugkategorie und Anzahl der Gäste. Jede Tour wird individuell berechnet und es gibt keine versteckten Gebühren. Ein unverbindliches Angebot ist in wenigen Minuten verfügbar."
+        "text": "Der Preis hängt ab von Dauer, Distanz, Fahrzeugkategorie und Anzahl Gäste .\n          Jede Tour wird individuell berechnet – ganz ohne versteckte Gebühren.\n          Ein unverbindliches Angebot erhalten Sie in wenigen Minuten."
       }
     },
-
     {
       "@type": "Question",
       "name": "Finden die Touren auch bei schlechtem Wetter statt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Auch bei Regen können alle Touren stattfinden. Bei extremem Wetter wird die Route sicherheitsorientiert angepasst oder es werden alternative Optionen angeboten."
+        "text": "Ja. Auch bei Regen können alle Touren durchgeführt werden.  \n          Bei extremem Wetter passen wir die Route sicherheitsorientiert an oder bieten Alternativen an."
       }
     },
-
     {
       "@type": "Question",
       "name": "Sind die Sightseeing Touren für Kinder und Senioren geeignet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Es stehen Kindersitze, seniorenfreundliche Ein- und Ausstiegshöhen, eine ruhige Fahrweise, Getränke, Pausen und flexible Stopps für alle Altersgruppen zur Verfügung."
+        "text": "Ja. Wir bieten Kindersitze, seniorenfreundliche Ein- und Ausstiegshöhen,\n          ruhige Fahrweise, Getränke, Pausen und flexible Stopps für jede Altersgruppe."
       }
     },
-
     {
       "@type": "Question",
       "name": "Können wir die Tour spontan verlängern oder unterwegs anpassen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Die Dauer kann verlängert und die Route flexibel angepasst werden, solange die Tourzeit dies zulässt. Zusätzliche Orte können jederzeit besucht werden."
+        "text": "Absolut. Unsere Chauffeure sind flexibel – Sie können die Dauer verlängern,\n          Ziele ändern oder zusätzliche Orte besuchen, solange die Tourzeit dies erlaubt."
       }
     },
-
     {
       "@type": "Question",
-      "name": "Ab wo starten die Sightseeing Touren?",
+      "name": "Ab wo starten die Sightseeing Touren? Hotel, Flughafen oder Stadtzentrum?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Die Abholung erfolgt überall: Hotel, Flughafen Zürich/Genf/Basel, Bahnhof oder Privatadresse. Die Tour startet und endet an dem Ort, den Sie wünschen."
+        "text": "Wir holen Sie überall ab: Hotel, Flughafen Zürich/Genf/Basel, Bahnhof oder Privatadresse.  \n          Die komplette Tour beginnt und endet an Ihrem gewünschten Ort."
       }
     }
-
   ]
 }
 </script>
 
-
 <link rel="stylesheet" href="footer.css" />
-</head>
 
+<link rel="stylesheet" href="/seo.css" />
+<noscript><style>[data-aos]{opacity:1!important;transform:none!important;pointer-events:auto!important}</style></noscript>
 
-<body>
-  
-<div id="navbar"></div>
-
-<script>
-  fetch("navbar.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("navbar").innerHTML = html;
-
-      const script = document.createElement("script");
-      script.src = "navbar.js";
-      script.onload = () => {
-        initNavbar();
-      };
-      document.body.appendChild(script);
-    });
-</script>
-<script>
-(function() {
-
-  const bc = document.getElementById("breadcrumbs");
-  if (!bc) return;
-
-  const page = window.location.pathname.split("/").pop();
-  const lang = document.documentElement.lang || "de";
-  const rtl = lang === "ar";
-
-  const names = {
-    "index.html":       {de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"},
-    "index_en.html":    {en:"Home"},
-    "index_id.html":    {id:"Beranda"},
-    "index_ar.html":    {ar:"الرئيسية"},
-
-    "ueberuns.html":    {de:"Über uns", en:"About us", id:"Tentang kami", ar:"معلومات عنا"},
-    "kontakt.html":     {de:"Kontakt", en:"Contact", id:"Kontak", ar:"اتصل بنا"},
-    "ski.html":         {de:"Ski Transfers", en:"Ski Transfers", id:"Transfer Ski", ar:"نقل التزلج"},
-    "tour.html":        {de:"Sightseeing", en:"Tours", id:"Wisata", ar:"جولات"},
-    "vip.html":         {de:"VIP Chauffeur", en:"VIP Chauffeur", id:"Sopir VIP", ar:"سائق VIP"},
-    "wef.html":         {de:"WEF Davos", en:"WEF Davos", id:"WEF Davos", ar:"WEF دافوس"},
-    "event.html":       {de:"Event Transfers", en:"Event Transfers", id:"Transfer Acara", ar:"نقل الفعاليات"},
-    "hotel-airport-luggage-transfers.html": {
-      de:"Hotel–Airport", en:"Hotel–Airport", id:"Hotel–Bandara", ar:"الفندق – المطار"
-    }
-  };
-
-  function t(file) {
-    return names[file]?.[lang] || file;
-  }
-
-  const home = {
-    de:"index.html",
-    en:"index_en.html",
-    id:"index_id.html",
-    ar:"index_ar.html"
-  }[lang];
-
-  const homeName = {
-    de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"
-  }[lang];
-
-  // Breadcrumb HTML
-  bc.innerHTML = `
-    <a href="${home}">${homeName}</a>
-    <span>${rtl ? "‹" : "›"}</span>
-    <span>${t(page)}</span>
-  `;
-
-  // Breadcrumb Schema
-  const schema = {
-    "@context": "https://schema.org",
+<link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/tour" />
+<link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/tour_ar" />
+<link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/tour_en" />
+<link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/tour_id" />
+<link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/tour" />
+<script type="application/ld+json" data-seo="page">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.velouratransfers.ch/tour#webpage",
+  "url": "https://www.velouratransfers.ch/tour",
+  "name": "Private Sightseeing-Touren in der ganzen Schweiz",
+  "description": "Private Sightseeing Touren in der Schweiz. Zürich, Luzern, Interlaken, Jungfraujoch, Zermatt & Rheinfall. Premium Chauffeur & individuelle Tourplanung.",
+  "inLanguage": "de",
+  "isPartOf": {
+    "@id": "https://www.velouratransfers.ch/#website"
+  },
+  "breadcrumb": {
     "@type": "BreadcrumbList",
+    "@id": "https://www.velouratransfers.ch/tour#breadcrumbs",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "item": {
-          "@id": window.location.origin + "/" + home,
-          "name": homeName
-        }
+        "name": "Startseite",
+        "item": "https://www.velouratransfers.ch/"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "item": {
-          "@id": window.location.href,
-          "name": t(page)
-        }
+        "name": "Private Sightseeing-Touren in der ganzen Schweiz",
+        "item": "https://www.velouratransfers.ch/tour"
       }
     ]
-  };
-
-  const s = document.createElement("script");
-  s.type = "application/ld+json";
-  s.textContent = JSON.stringify(schema);
-  document.head.appendChild(s);
-
-})();
+  }
+}
 </script>
+</head>
+
+<body>
+
+<div id="navbar">
+<!-- ============ NAVBAR ============ -->
+<header class="ct-header">
+  <div class="ct-nav-container">
+
+    <!-- LOGO -->
+    <div class="ct-logo">
+      <a href="/">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="Veloura Transfers Logo – Premium Chauffeurservice Schweiz" width="600" height="135">
+      </a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="ct-navbar" id="primary-navigation" aria-label="Hauptnavigation">
+      <ul>
+
+        <li><a href="/">Home</a></li>
+
+        <!-- SERVICES DROPDOWN -->
+        <li class="ct-dropdown">
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">Services ▾</button>
+
+          <div class="ct-dropdown-menu" id="services-menu">
+            <a href="hotel-airport-luggage-transfers">Hotel & Flughafen Transfers</a>
+            <a href="wef">WEF Davos 2027 Shuttle</a>
+            <a href="g7">Évian & Genfersee Transfers</a>
+            <a href="vip">Business & VIP Chauffeurservice</a>
+            <a href="event">Event- & Gruppenfahrten</a>
+            <a href="ski">Ski Resort Transfers</a>
+            <a href="tour">Exklusive Sightseeing-Touren</a>
+          </div>
+        </li>
+
+        <li><a href="/#limousinecars">Flotte</a></li>
+        <li><a href="ueberuns">Über Uns</a></li>
+        <li><a href="kontakt">Kontakt</a></li>
+
+        <!-- LANGUAGE SWITCH -->
+        <li class="ct-lang"><a href="https://www.velouratransfers.ch/tour" hreflang="de" lang="de" aria-current="page">DE</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/tour_en" hreflang="en" lang="en">EN</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/tour_id" hreflang="id" lang="id">ID</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/tour_ar" hreflang="ar" lang="ar">AR</a></li>
+
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <button type="button" class="ct-hamburger" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+</header>
+</div>
+<nav class="seo-breadcrumbs" aria-label="Seitenpfad"><a href="https://www.velouratransfers.ch/">Startseite</a><span aria-hidden="true"> / </span><span aria-current="page">Private Sightseeing-Touren in der ganzen Schweiz</span></nav>
 
 <!-- HERO -->
 <section class="a2-hero" data-aos="fade-up">
-  <img class="a2-hero-bg" src="img/index/sightseeing.webp" width="3648" height="3648" fetchpriority="high" decoding="async" alt="Veloura Transfers – Sightseeing-Touren" >
+  <img class="a2-hero-bg" src="img/index/sightseeing.webp" fetchpriority="high" decoding="async" alt="Veloura Transfers – Sightseeing-Touren"  width="1920" height="1920" srcset="img/index/sightseeing-480.webp 480w, img/index/sightseeing-960.webp 960w, img/index/sightseeing.webp 1920w" sizes="100vw">
   <div class="a2-hero-glass" data-aos="zoom-in" data-aos-delay="120">
-    
+
     <h1>Private Sightseeing-Touren in der ganzen Schweiz</h1>
 
     <p>Luxuriöse Tagesausflüge zu den schönsten Orten der Schweiz – individuell geplant, komfortabel chauffiert und perfekt organisiert für ein exklusives Reiseerlebnis.</p>
 
     <div class="a2-hero-actions">
-      <a href="servkontakt.html" class="a2-btn a2-btn-gold">Jetzt buchen</a>
-      <a href="kontakt.html" class="a2-btn a2-btn-ghost">Kontakt</a>
+      <a href="servkontakt" class="a2-btn a2-btn-gold">Jetzt buchen</a>
+      <a href="kontakt" class="a2-btn a2-btn-ghost">Kontakt</a>
     </div>
 
   </div>
 </section>
-
 
 <!-- ================================
      👑 Veloura Transfers – SERVICE SLIDER
@@ -403,82 +380,82 @@
 
   <!-- 1 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/zurich.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/zurich.webp" width="720" height="480" alt="" loading="lazy" decoding="async">
     <h3>Zürich – City Highlights Tour</h3>
     <p>Altstadt, Zürichsee, Bahnhofstrasse & Lindenhof – perfekte City-Entdeckung.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetzt Buchen</a>
   </article>
 
   <!-- 2 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/luzern.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/luzern.webp" width="1400" height="928" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/luzern-480.webp 480w, img/sightseeing/luzern-960.webp 960w, img/sightseeing/luzern.webp 1400w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Luzern & Vierwaldstättersee</h3>
     <p>Kapellbrücke, Altstadt, Löwendenkmal & Panorama-Seeufer.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetzt Buchen</a>
   </article>
 
   <!-- 3 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/interlaken.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/interlaken.webp" width="1920" height="1279" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/interlaken-480.webp 480w, img/sightseeing/interlaken-960.webp 960w, img/sightseeing/interlaken.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Interlaken & Jungfraujoch</h3>
     <p>Top of Europe: Berner Alpen, Lauterbrunnen & Jungfraujoch-Bahn.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetzt Buchen</a>
   </article>
 
   <!-- 4 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/matterhorn.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/matterhorn.webp" width="1199" height="800" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/matterhorn-480.webp 480w, img/sightseeing/matterhorn-960.webp 960w, img/sightseeing/matterhorn.webp 1199w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Zermatt & Matterhorn</h3>
     <p>Luxus-Ausflug zum ikonischen Matterhorn & autofreien Zermatt.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetzt Buchen</a>
   </article>
 
   <!-- 5 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/rheinfall.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/rheinfall.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/rheinfall-480.webp 480w, img/sightseeing/rheinfall-960.webp 960w, img/sightseeing/rheinfall.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Rheinfall – Schaffhausen</h3>
     <p>Europas grösster Wasserfall – spektakuläre Naturkulisse.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetzt Buchen</a>
   </article>
 
   <!-- 6 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/bern.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/bern.webp" width="1200" height="800" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/bern-480.webp 480w, img/sightseeing/bern-960.webp 960w, img/sightseeing/bern.webp 1200w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Bern – UNESCO Altstadt</h3>
     <p>Bundeshaus, Zytglogge & historische Lauben.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetzt Buchen</a>
   </article>
 
   <!-- 7 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/basel.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/basel.webp" width="1280" height="720" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/basel-480.webp 480w, img/sightseeing/basel-960.webp 960w, img/sightseeing/basel.webp 1280w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Basel – Kultur & Architektur</h3>
     <p>Altstadt, Kunstmuseum & Rheinpromenade.</p>
-    <a href="servkontakt.html" class="svc-btn">jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">jetzt Buchen</a>
   </article>
 
   <!-- 8 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/montreux.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/montreux.webp" width="1300" height="700" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/montreux-480.webp 480w, img/sightseeing/montreux-960.webp 960w, img/sightseeing/montreux.webp 1300w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Genfersee – Montreux & Chillon</h3>
     <p>Riviera-Feeling: Lavaux, Montreux & Schloss Chillon.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetzt Buchen</a>
   </article>
 
   <!-- 9 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/appenzell.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/appenzell.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/appenzell-480.webp 480w, img/sightseeing/appenzell-960.webp 960w, img/sightseeing/appenzell.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Appenzell & Säntis</h3>
     <p>Tradition, Alpenpanorama & 360°-Aussicht vom Säntis.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetz Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetz Buchen</a>
   </article>
 
   <!-- 10 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/grindelwald.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/grindelwald.webp" width="1024" height="576" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/grindelwald-480.webp 480w, img/sightseeing/grindelwald-960.webp 960w, img/sightseeing/grindelwald.webp 1024w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>Grindelwald – First & Eiger</h3>
     <p>Eiger, Mönch & Jungfrau – ultimatives Alpenpanorama.</p>
-    <a href="servkontakt.html" class="svc-btn">Jetzt Buchen</a>
+    <a href="servkontakt" class="svc-btn">Jetzt Buchen</a>
   </article>
 
       </div>
@@ -490,7 +467,6 @@
   </div>
 
 </section>
-
 
 <script>
 const track = document.getElementById("svcTrack");
@@ -568,7 +544,6 @@ next.addEventListener("click", slideNext);
 prev.addEventListener("click", slidePrev);
 </script>
 
-
 <!-- =============================================
      👑 WHY SIGHTSEEING WITH Veloura TRANSFERS – PREMIUM
 ============================================= -->
@@ -582,9 +557,9 @@ prev.addEventListener("click", slidePrev);
       <span class="ct-sb-goldline"></span>
 
       <p>
-        Private, flexible und luxuriöse Sightseeing-Touren – perfekt für Gäste, 
-        die die Schweiz auf höchstem Niveau entdecken möchten. 
-        Unsere Chauffeure bieten erstklassige Ortskenntnis, Premium-Komfort 
+        Private, flexible und luxuriöse Sightseeing-Touren – perfekt für Gäste,
+        die die Schweiz auf höchstem Niveau entdecken möchten.
+        Unsere Chauffeure bieten erstklassige Ortskenntnis, Premium-Komfort
         und maximale Flexibilität.
       </p>
     </div>
@@ -703,7 +678,7 @@ prev.addEventListener("click", slidePrev);
 
   <!-- CTA -->
   <div class="ct-price-cta">
-    <a href="servkontakt.html" class="ct-price-btn">Anfrage senden</a>
+    <a href="servkontakt" class="ct-price-btn">Anfrage senden</a>
   </div>
 </section>
 
@@ -714,7 +689,7 @@ prev.addEventListener("click", slidePrev);
     <h2>Unsere Premium-Flotte</h2>
     <div class="underline"></div>
     <p>
-      Luxus, Komfort und Stil – entdecken Sie unsere exklusiven Mercedes-Modelle 
+      Luxus, Komfort und Stil – entdecken Sie unsere exklusiven Mercedes-Modelle
       für Business, Events und private Transfers.
     </p>
   </div>
@@ -728,7 +703,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sklass.webp" width="1206" height="783" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sklass-480.webp 480w, img/limousinetransfersimg/sklass-960.webp 960w, img/limousinetransfersimg/sklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz S-Klasse</h4>
             <p>Pure Eleganz für höchste Ansprüche – ideal für VIP-Transfers, Geschäftsreisen und exklusive Auftritte.</p>
@@ -737,7 +712,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sclassnew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sclassnew.webp" width="1440" height="1920" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sclassnew-480.webp 480w, img/limousinetransfersimg/sclassnew-960.webp 960w, img/limousinetransfersimg/sclassnew.webp 1440w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz S-Klasse 2024</h4>
             <p>Modernste Technologie, höchster Komfort und ein ruhigeres Fahrgefühl.</p>
@@ -746,7 +721,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/benz-e-class.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/benz-e-class.webp" width="700" height="374" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/benz-e-class-480.webp 480w, img/limousinetransfersimg/benz-e-class.webp 700w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz E-Klasse</h4>
             <p>Die perfekte Mischung aus Komfort, Leistung und Stil – für Business-Fahrten.</p>
@@ -755,7 +730,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/vklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/vklass.webp" width="1206" height="631" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/vklass-480.webp 480w, img/limousinetransfersimg/vklass-960.webp 960w, img/limousinetransfersimg/vklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz V-Klasse</h4>
             <p>Luxuriös und geräumig – ideal für Familien, Gruppen oder Airport-Shuttles.</p>
@@ -764,7 +739,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinter.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinter.webp" width="1206" height="770" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinter-480.webp 480w, img/limousinetransfersimg/sprinter-960.webp 960w, img/limousinetransfersimg/sprinter.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz Sprinter</h4>
             <p>Maximaler Platz und Komfort – perfekt für Events und grössere Gruppen.</p>
@@ -773,7 +748,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 6 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinternew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinternew.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinternew-480.webp 480w, img/limousinetransfersimg/sprinternew-960.webp 960w, img/limousinetransfersimg/sprinternew.webp 1600w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz Sprinter Executive 2024</h4>
             <p>Neuster Innenraum, Ledersitze und WLAN – Premiumqualität auf höchstem Niveau.</p>
@@ -809,7 +784,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/vito.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/vito.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
            <h4>Mercedes-Benz Vito</h4>
            <p>Ideal für Gruppen oder Familien – geräumig, bequem und trotzdem budgetfreundlich.</p>
@@ -818,7 +793,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/reanultmaster.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/reanultmaster.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Renault Master</h4>
             <p>Praktischer und grosszügiger Transporter – perfekt für grössere Gruppen, Events oder Gepäcktransporte.</p>
@@ -827,7 +802,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/stariawhite.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/stariawhite.webp" width="612" height="408" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Hyundai Staria</h4>
             <p>Elegantes Design trifft auf Funktionalität – Platz für bis zu 7 Personen und Gepäck.</p>
@@ -836,7 +811,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/bklass.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/bklass.webp" width="1000" height="900" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz B-Klasse</h4>
             <p>Die clevere Wahl für Alleinreisende oder Paare – kompakt, komfortabel und effizient.</p>
@@ -845,7 +820,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/eklasstransp.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/eklasstransp.webp" width="1000" height="750" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz E-Klasse</h4>
             <p>Business-Class Komfort zum fairen Preis – stilvoll, ruhig und zuverlässig für Ihre Transfers.</p>
@@ -860,12 +835,12 @@ prev.addEventListener("click", slidePrev);
   </div>
 
   <p class="eco-note" data-aos="fade-up">
-    Unsere <strong>Economy-Fahrzeuge</strong> bieten dieselbe Pünktlichkeit und Qualität wie unsere Limousinen,  
+    Unsere <strong>Economy-Fahrzeuge</strong> bieten dieselbe Pünktlichkeit und Qualität wie unsere Limousinen,
     nur zu einem <strong>günstigeren Preis</strong> – perfekt für Geschäftsreisende, Familien und alle, die klug sparen wollen.
   </p>
 
    <div class="ct-cta-actions">
-      <a href="servkontakt.html" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
+      <a href="servkontakt" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">WhatsApp</a>
     </div>
 
@@ -946,7 +921,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
         <p>
           Besonders gefragt sind: <strong>Zürich City Tour</strong>, <strong>Luzern & Vierwaldstättersee</strong>,
           <strong>Interlaken – Lauterbrunnen – Jungfrau Region</strong>, <strong>Zermatt & Matterhorn</strong>,
-          <strong>Geneva Lake Tour</strong> und <strong>Rheinfall – Stein am Rhein</strong>. 
+          <strong>Geneva Lake Tour</strong> und <strong>Rheinfall – Stein am Rhein</strong>.
           Wir erstellen jede Tour individuell nach Ihren Interessen.
         </p>
       </details>
@@ -955,7 +930,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="220">
         <summary>Können wir eigene Stopps und Orte für die Sightseeing Tour bestimmen?</summary>
         <p>
-          Ja. Jede private Tour kann vollständig an Ihre Wünsche angepasst werden – 
+          Ja. Jede private Tour kann vollständig an Ihre Wünsche angepasst werden –
           inklusive Restaurants, Aussichtspunkten, Seen, Dörfern, Museen oder spontanen Foto-Stopps.
         </p>
       </details>
@@ -974,7 +949,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
         <summary>Welche Fahrzeuge eignen sich am besten für Sightseeing?</summary>
         <p>
           Für Paare empfehlen wir die <strong>Mercedes S-Klasse</strong>, für Familien die
-          <strong>V-Klasse</strong> und für grössere Gruppen den <strong>Executive Sprinter</strong>.  
+          <strong>V-Klasse</strong> und für grössere Gruppen den <strong>Executive Sprinter</strong>.
           Zusätzlich bieten wir eine <strong>Economy-Flotte</strong> für preisbewusste Gäste.
         </p>
       </details>
@@ -993,7 +968,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="460">
         <summary>Finden die Touren auch bei schlechtem Wetter statt?</summary>
         <p>
-          Ja. Auch bei Regen können alle Touren durchgeführt werden.  
+          Ja. Auch bei Regen können alle Touren durchgeführt werden.
           Bei extremem Wetter passen wir die Route sicherheitsorientiert an oder bieten Alternativen an.
         </p>
       </details>
@@ -1020,7 +995,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="640">
         <summary>Ab wo starten die Sightseeing Touren? Hotel, Flughafen oder Stadtzentrum?</summary>
         <p>
-          Wir holen Sie überall ab: Hotel, Flughafen Zürich/Genf/Basel, Bahnhof oder Privatadresse.  
+          Wir holen Sie überall ab: Hotel, Flughafen Zürich/Genf/Basel, Bahnhof oder Privatadresse.
           Die komplette Tour beginnt und endet an Ihrem gewünschten Ort.
         </p>
       </details>
@@ -1042,7 +1017,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     </p>
 
     <div class="ct-cta-actions">
-      <a href="servkontakt.html" class="ct-cta-btn ct-cta-gold">Sightseeing Anfrage</a>
+      <a href="servkontakt" class="ct-cta-btn ct-cta-gold">Sightseeing Anfrage</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">WhatsApp</a>
     </div>
 
@@ -1069,8 +1044,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
     <p>
       Die Schweiz bietet eine aussergewöhnliche Vielfalt an Sehenswürdigkeiten. Zu den beliebtesten Routen
-      gehören die Zürich City Tour mit Altstadt, Lindenhof und Uetliberg, die malerische Luzern–Vierwaldstättersee 
-      Tour, Interlaken mit Lauterbrunnen und Jungfrau Region sowie ikonische Destinationen wie Zermatt und das 
+      gehören die Zürich City Tour mit Altstadt, Lindenhof und Uetliberg, die malerische Luzern–Vierwaldstättersee
+      Tour, Interlaken mit Lauterbrunnen und Jungfrau Region sowie ikonische Destinationen wie Zermatt und das
       Matterhorn. Unsere Fahrer kennen alle Highlights, Aussichtspunkte, Foto-Locations und versteckten Orte.
     </p>
 
@@ -1079,8 +1054,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     <span class="ct-seo-line-sm"></span>
 
     <p>
-      Im Unterschied zu Gruppenreisen profitieren Sie bei einer privaten Chauffeur-Tour von völliger 
-      Flexibilität: Sie bestimmen Route, Stopps und Zeitplan. Unsere Gäste schätzen insbesondere die 
+      Im Unterschied zu Gruppenreisen profitieren Sie bei einer privaten Chauffeur-Tour von völliger
+      Flexibilität: Sie bestimmen Route, Stopps und Zeitplan. Unsere Gäste schätzen insbesondere die
       komfortablen Fahrzeuge, Foto-Stopps, persönliche Empfehlungen, lokale Einblicke und stressfreies Reisen.
     </p>
 
@@ -1089,8 +1064,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     <span class="ct-seo-line-sm"></span>
 
     <p>
-      Ob luxuriöse Mercedes S-Klasse für Paare, V-Klasse für Familien oder der komfortable Sprinter für 
-      Gruppen – unsere Flotte bietet für jede Tour das passende Fahrzeug. Zusätzlich steht eine 
+      Ob luxuriöse Mercedes S-Klasse für Paare, V-Klasse für Familien oder der komfortable Sprinter für
+      Gruppen – unsere Flotte bietet für jede Tour das passende Fahrzeug. Zusätzlich steht eine
       Economy-Flotte für preisbewusste Reisende zur Verfügung.
     </p>
 
@@ -1099,35 +1074,76 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     <span class="ct-seo-line-sm"></span>
 
     <p>
-      Jede Tour wird individuell geplant: Von kurzen 3–4-Stunden-City-Tours bis zu 10-Stunden-Tagesausflügen 
-      oder mehrtägigen Touren durch mehrere Kantone. Unsere Chauffeure passen die Route spontan an – 
+      Jede Tour wird individuell geplant: Von kurzen 3–4-Stunden-City-Tours bis zu 10-Stunden-Tagesausflügen
+      oder mehrtägigen Touren durch mehrere Kantone. Unsere Chauffeure passen die Route spontan an –
       abhängig vom Wetter, persönlichen Interessen oder spontanen Stopps.
     </p>
 
   </div>
 </section>
 
-
 <!-- Footer -->
-<div id="footer"></div>
+<div id="footer">
+<footer class="site-footer">
+  <div class="footer-wrap">
+
+    <div class="footer-about">
+      <h4>Über uns</h4>
+      <p>
+        Veloura Transfers steht für exklusive Chauffeurdienste in der Schweiz.
+        Wir bieten stilvolle, sichere und zuverlässige Transfers für Geschäfts-
+        und Privatkunden – von der Limousine bis zur V-Klasse.
+      </p>
+      <div class="footer-legal">
+        <a href="impressum">Impressum</a> |
+        <a href="datenschutz">Datenschutz</a>
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#service">Services</a></li>
+        <li><a href="/#limousinecars">Flotte</a></li>
+        <li><a href="ueberuns">Über uns</a></li>
+        <li><a href="kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Kontakt</h4>
+      <p><a href="tel:+41793288007">+41 79 328 80 07</a></p>
+      <p><a href="mailto:info@velouratransfers.ch">info@velouratransfers.ch</a></p>
+    </div>
+
+    <div class="footer-socials">
+      <h4>Folgen Sie uns</h4>
+
+      <a href="https://www.facebook.com/profile.php?id=61584325977990" aria-label="Facebook">
+        <svg viewBox="0 0 24 24">
+          <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5a3.5 3.5 0 0 1 3.8-3.9 15.6 15.6 0 0 1 2.2.2v2.5h-1.3c-1.3 0-1.7.8-1.7 1.6V12h3l-.5 3h-2.5v7A10 10 0 0 0 22 12Z"/>
+        </svg>
+      </a>
+
+      <a href="https://www.instagram.com/velouratransfers" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+          <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm6.5-.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Veloura Transfers. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+</div>
 
 <script src="footer.js"></script>
-<script>
-  // Footer laden
-  fetch("footer_de.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("footer").innerHTML = html;
-    });
-</script>
 
-
-
-
-
-
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="/assets/vendor/aos-2.3.4.js"></script>
 <script>
   AOS.init({
     once: true,          // Animation nur einmal
@@ -1136,4 +1152,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
   });
 </script>
 
+<script src="navbar.js"></script>
+<script>initNavbar();</script>
 </body>

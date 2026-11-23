@@ -1,3 +1,5 @@
+# Public search engines may crawl pages and all rendering assets.
+# Bot-specific restrictions below preserve the existing owner policy.
 User-agent: *
 Allow: /
 Disallow: /cgi-bin/

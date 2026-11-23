@@ -35,7 +35,6 @@
 <!-- App Name -->
 <meta name="apple-mobile-web-app-title" content="Veloura">
 
-  
   <!-- ==========================================
        🔧 Grundeinstellungen
   =========================================== -->
@@ -52,18 +51,10 @@
   <!-- Optional: Google Search Console -->
   <!-- <meta name="google-site-verification" content="DEIN-CODE-HIER" /> -->
 
-
   <!-- ==========================================
        🔗 Canonical + Hreflang (4 Sprachen)
   =========================================== -->
-  <link rel="canonical" href="https://www.velouratransfers.ch/index.html" />
-
-  <link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/index.html" />
-  <link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/index_en.html" />
-  <link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/index_id.html" />
-  <link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/index_ar.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/index.html" />
-
+  <link rel="canonical" href="https://www.velouratransfers.ch/" />
 
   <!-- ==========================================
        📣 OPEN GRAPH (Social + WhatsApp Preview)
@@ -77,7 +68,6 @@
   <meta property="og:site_name" content="Veloura Transfers" />
   <meta property="og:locale" content="de_CH" />
 
-
   <!-- ==========================================
        🐦 Twitter Cards
   =========================================== -->
@@ -87,154 +77,179 @@
   <meta name="twitter:image" content="https://www.velouratransfers.ch/img/index/indexhero.webp" />
   <meta name="twitter:image:alt" content="Veloura Transfers – Premium Chauffeurservice Schweiz" />
 
-
   <!-- ==========================================
        ⚡ Performance (Ladezeit optimieren)
   =========================================== -->
   <link rel="preload" href="index.css" as="style" />
   <link rel="preload" href="general.css" as="style" />
-  <link rel="preload" href="img/index/indexhero.webp" as="image" />
+  <link rel="preload" as="image" fetchpriority="high" href="img/index/indexhero-480.webp" imagesrcset="img/index/indexhero-480.webp 1x, img/index/indexhero-960.webp 2x" media="(max-width: 700px)" />
+  <link rel="preload" as="image" fetchpriority="high" href="img/index/indexhero-960.webp" imagesrcset="img/index/indexhero-960.webp 1x, img/index/indexhero.webp 2x" media="(min-width: 701px) and (max-width: 1200px)" />
+  <link rel="preload" as="image" fetchpriority="high" href="img/index/indexhero.webp" media="(min-width: 1201px)" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="index.css" />
   <link rel="stylesheet" href="general.css" />
-  <link rel="preconnect" href="https://unpkg.com" crossorigin />
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
+<link rel="stylesheet" href="/assets/vendor/aos-2.3.4.css" />
 
   <!-- ==========================================
        📘 LocalBusiness (Google Ranking Boost)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Veloura Transfers",
-    "@id": "https://www.velouratransfers.ch/",
-    "url": "https://www.velouratransfers.ch/",
-    "image": "https://www.velouratransfers.ch/img/index/indexhero.webp",
-    "telephone": "+41 79 328 80 07",
-    "email": "info@velouratransfers.ch",
-    "priceRange": "CHF 80 - 1200",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Flurstrasse 10",
-      "addressLocality": "Kloten",
-      "postalCode": "8302",
-      "addressCountry": "CH"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 47.44870,
-      "longitude": 8.58325
-    },
-    "openingHours": "Mo-So 00:00-23:59",
-    "sameAs": [
-      "https://www.instagram.com/velouratransfers",
-      "https://www.facebook.com/velouratransfers"
-    ]
-  }
-  </script>
-
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Veloura Transfers",
+  "@id": "https://www.velouratransfers.ch/#business",
+  "url": "https://www.velouratransfers.ch/",
+  "image": "https://www.velouratransfers.ch/img/index/indexhero.webp",
+  "telephone": "+41 79 328 80 07",
+  "email": "info@velouratransfers.ch",
+  "priceRange": "CHF 80 - 1200",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Flurstrasse 10",
+    "addressLocality": "Kloten",
+    "postalCode": "8302",
+    "addressCountry": "CH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.4487,
+    "longitude": 8.58325
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "sameAs": [
+    "https://www.instagram.com/velouratransfers",
+    "https://www.facebook.com/profile.php?id=61584325977990"
+  ]
+}
+</script>
 
   <!-- ==========================================
        🚘 Chauffeur- & Limousinenservice Schema
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org/",
-    "@type": "LimousineService",
-    "name": "Veloura Transfers Chauffeur & Limousinenservice",
-    "serviceType": [
-      "Airport Transfer Zürich",
-      "WEF Davos Chauffeur",
-      "Business Chauffeurservice",
-      "VIP Limousine Service",
-      "Event Transfers",
-      "Gruppenfahrten",
-      "Ski Resort Transfers",
-      "Private Sightseeing Tours"
-    ],
-    "areaServed": "Switzerland",
+{
+  "@context": "https://schema.org/",
+  "@type": "Service",
+  "name": "Veloura Transfers Chauffeur & Limousinenservice",
+  "serviceType": [
+    "Airport Transfer Zürich",
+    "WEF Davos Chauffeur",
+    "Business Chauffeurservice",
+    "VIP Limousine Service",
+    "Event Transfers",
+    "Gruppenfahrten",
+    "Ski Resort Transfers",
+    "Private Sightseeing Tours"
+  ],
+  "areaServed": "Switzerland",
+  "url": "https://www.velouratransfers.ch/",
+  "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.velouratransfers.ch/#business",
+    "name": "Veloura Transfers",
     "url": "https://www.velouratransfers.ch/"
   }
-  </script>
+}
+</script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Veloura Transfers",
-    "url": "https://www.velouratransfers.ch/",
-    "inLanguage": "de-CH",
-    "potentialAction": {
-      "@type": "ReserveAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://www.velouratransfers.ch/servkontakt.html",
-        "actionPlatform": [
-          "https://schema.org/DesktopWebPlatform",
-          "https://schema.org/MobileWebPlatform"
-        ]
-      },
-      "result": {
-        "@type": "Reservation",
-        "name": "Chauffeurservice Anfrage"
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Veloura Transfers",
+  "url": "https://www.velouratransfers.ch/",
+  "inLanguage": "de-CH",
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://www.velouratransfers.ch/servkontakt",
+      "actionPlatform": [
+        "https://schema.org/DesktopWebPlatform",
+        "https://schema.org/MobileWebPlatform"
+      ]
+    },
+    "result": {
+      "@type": "Reservation",
+      "name": "Chauffeurservice Anfrage"
+    }
+  },
+  "@id": "https://www.velouratransfers.ch/#website"
+}
+</script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  "name": "Veloura Transfers Chauffeurservices",
+  "itemListElement": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Flughafen Transfer Zürich",
+        "areaServed": [
+          "Zürich",
+          "Kloten",
+          "Schweiz"
+        ],
+        "url": "https://www.velouratransfers.ch/hotel-airport-luggage-transfers"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Business & VIP Chauffeurservice Zürich",
+        "areaServed": [
+          "Zürich",
+          "Zug",
+          "Genf",
+          "Basel",
+          "Schweiz"
+        ],
+        "url": "https://www.velouratransfers.ch/vip"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "WEF Davos Chauffeurservice",
+        "areaServed": [
+          "Davos",
+          "Klosters",
+          "Zürich Airport"
+        ],
+        "url": "https://www.velouratransfers.ch/wef"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Ski Resort Transfers Schweiz",
+        "areaServed": [
+          "St. Moritz",
+          "Zermatt",
+          "Davos",
+          "Verbier"
+        ],
+        "url": "https://www.velouratransfers.ch/ski"
       }
     }
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "OfferCatalog",
-    "name": "Veloura Transfers Chauffeurservices",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Flughafen Transfer Zürich",
-          "areaServed": ["Zürich", "Kloten", "Schweiz"],
-          "url": "https://www.velouratransfers.ch/hotel-airport-luggage-transfers.html"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Business & VIP Chauffeurservice Zürich",
-          "areaServed": ["Zürich", "Zug", "Genf", "Basel", "Schweiz"],
-          "url": "https://www.velouratransfers.ch/vip.html"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "WEF Davos Chauffeurservice",
-          "areaServed": ["Davos", "Klosters", "Zürich Airport"],
-          "url": "https://www.velouratransfers.ch/wef.html"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Ski Resort Transfers Schweiz",
-          "areaServed": ["St. Moritz", "Zermatt", "Davos", "Verbier"],
-          "url": "https://www.velouratransfers.ch/ski.html"
-        }
-      }
-    ]
-  }
-  </script>
+  ]
+}
+</script>
 
   <script type="application/ld+json">
 {
@@ -293,137 +308,108 @@
 }
 </script>
 
-
 <link rel="stylesheet" href="footer.css" />
-</head>
 
+<link rel="stylesheet" href="/seo.css" />
+<noscript><style>[data-aos]{opacity:1!important;transform:none!important;pointer-events:auto!important}</style></noscript>
+
+<link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/" />
+<link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/index_ar" />
+<link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/index_en" />
+<link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/index_id" />
+<link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/" />
+<script type="application/ld+json" data-seo="page">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.velouratransfers.ch/#webpage",
+  "url": "https://www.velouratransfers.ch/",
+  "name": "Luxuriöser Limousinen- & Chauffeurservice in der Schweiz",
+  "description": "24/7 Chauffeurservice in Zürich und der Schweiz: Flughafen Transfer Zürich, VIP Fahrer, Business Limousine, WEF Davos, Ski- und Event Transfers. Jetzt Anfrage senden.",
+  "inLanguage": "de",
+  "isPartOf": {
+    "@id": "https://www.velouratransfers.ch/#website"
+  }
+}
+</script>
+</head>
 
 <body>
 
-<div id="navbar"></div>
+<div id="navbar">
+<!-- ============ NAVBAR ============ -->
+<header class="ct-header">
+  <div class="ct-nav-container">
 
-<script>
-  fetch("navbar.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("navbar").innerHTML = html;
+    <!-- LOGO -->
+    <div class="ct-logo">
+      <a href="/">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="Veloura Transfers Logo – Premium Chauffeurservice Schweiz" width="600" height="135">
+      </a>
+    </div>
 
-      const script = document.createElement("script");
-      script.src = "navbar.js";
-      script.onload = () => {
-        initNavbar();
-      };
-      document.body.appendChild(script);
-    });
-</script>
+    <!-- NAVIGATION -->
+    <nav class="ct-navbar" id="primary-navigation" aria-label="Hauptnavigation">
+      <ul>
 
+        <li><a href="/">Home</a></li>
 
-<script>
-(function() {
+        <!-- SERVICES DROPDOWN -->
+        <li class="ct-dropdown">
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">Services ▾</button>
 
-  const bc = document.getElementById("breadcrumbs");
-  if (!bc) return;
+          <div class="ct-dropdown-menu" id="services-menu">
+            <a href="hotel-airport-luggage-transfers">Hotel & Flughafen Transfers</a>
+            <a href="wef">WEF Davos 2027 Shuttle</a>
+            <a href="g7">Évian & Genfersee Transfers</a>
+            <a href="vip">Business & VIP Chauffeurservice</a>
+            <a href="event">Event- & Gruppenfahrten</a>
+            <a href="ski">Ski Resort Transfers</a>
+            <a href="tour">Exklusive Sightseeing-Touren</a>
+          </div>
+        </li>
 
-  const page = window.location.pathname.split("/").pop();
-  const lang = document.documentElement.lang || "de";
-  const rtl = lang === "ar";
+        <li><a href="/#limousinecars">Flotte</a></li>
+        <li><a href="ueberuns">Über Uns</a></li>
+        <li><a href="kontakt">Kontakt</a></li>
 
-  const names = {
-    "index.html":       {de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"},
-    "index_en.html":    {en:"Home"},
-    "index_id.html":    {id:"Beranda"},
-    "index_ar.html":    {ar:"الرئيسية"},
+        <!-- LANGUAGE SWITCH -->
+        <li class="ct-lang"><a href="https://www.velouratransfers.ch/" hreflang="de" lang="de" aria-current="page">DE</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/index_en" hreflang="en" lang="en">EN</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/index_id" hreflang="id" lang="id">ID</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/index_ar" hreflang="ar" lang="ar">AR</a></li>
 
-    "ueberuns.html":    {de:"Über uns", en:"About us", id:"Tentang kami", ar:"معلومات عنا"},
-    "kontakt.html":     {de:"Kontakt", en:"Contact", id:"Kontak", ar:"اتصل بنا"},
-    "ski.html":         {de:"Ski Transfers", en:"Ski Transfers", id:"Transfer Ski", ar:"نقل التزلج"},
-    "tour.html":        {de:"Sightseeing", en:"Tours", id:"Wisata", ar:"جولات"},
-    "vip.html":         {de:"VIP Chauffeur", en:"VIP Chauffeur", id:"Sopir VIP", ar:"سائق VIP"},
-    "wef.html":         {de:"WEF Davos", en:"WEF Davos", id:"WEF Davos", ar:"WEF دافوس"},
-    "event.html":       {de:"Event Transfers", en:"Event Transfers", id:"Transfer Acara", ar:"نقل الفعاليات"},
-    "hotel-airport-luggage-transfers.html": {
-      de:"Hotel–Airport", en:"Hotel–Airport", id:"Hotel–Bandara", ar:"الفندق – المطار"
-    }
-  };
+      </ul>
+    </nav>
 
-  function t(file) {
-    return names[file]?.[lang] || file;
-  }
+    <!-- HAMBURGER -->
+    <button type="button" class="ct-hamburger" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 
-  const home = {
-    de:"index.html",
-    en:"index_en.html",
-    id:"index_id.html",
-    ar:"index_ar.html"
-  }[lang];
-
-  const homeName = {
-    de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"
-  }[lang];
-
-  // Breadcrumb HTML
-  bc.innerHTML = `
-    <a href="${home}">${homeName}</a>
-    <span>${rtl ? "‹" : "›"}</span>
-    <span>${t(page)}</span>
-  `;
-
-  // Breadcrumb Schema
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "item": {
-          "@id": window.location.origin + "/" + home,
-          "name": homeName
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "item": {
-          "@id": window.location.href,
-          "name": t(page)
-        }
-      }
-    ]
-  };
-
-  const s = document.createElement("script");
-  s.type = "application/ld+json";
-  s.textContent = JSON.stringify(schema);
-  document.head.appendChild(s);
-
-})();
-</script>
-
-
-  
+</header>
+</div>
 
   <!--section header-->
    <section id="header">
   <div class="overlay"></div>
   <div class="container">
-    <div class="content" data-aos="fade-up" data-aos-duration="1000">
+    <div class="content">
       <p class="minititle">Reisen leicht gemacht</p>
       <h1>Luxuriöser Limousinen- & Chauffeurservice in der Schweiz</h1>
       <p>Erleben Sie Transfers, die Eleganz, Sicherheit und Komfort vereinen. Genießen Sie erstklassigen Service – ob geschäftlich oder privat – und lassen Sie sich stilvoll an Ihr Ziel bringen.</p>
-      <a href="kontakt.html" class="cta-btn">Kontakt aufnehmen</a>
+      <a href="kontakt" class="cta-btn">Kontakt aufnehmen</a>
     </div>
   </div>
 </section>
 
-<section class="ct-g7-home" aria-label="G7 Évian 2026 Chauffeurservice">
+<section class="ct-g7-home" aria-label="Évian & Genfersee Transfersservice">
   <div class="ct-g7-home-wrap">
     <div class="ct-g7-home-copy">
-      <span>G7 Évian 2026</span>
+      <span>Évian & Genfersee</span>
       <h2>Chauffeurservice für Delegationen, VIPs & Events</h2>
-      <p>Premium Transfers ab Genf, Zürich, Lausanne, Montreux und Hotels am Genfersee während des G7 Gipfels.</p>
+      <p>Private Transfers ab Genf und Zürich nach Évian, Lausanne, Montreux und zu Hotels am Genfersee.</p>
     </div>
-    <a href="g7.html" class="ct-g7-home-link">Mehr Infos</a>
+    <a href="g7" class="ct-g7-home-link">Mehr Infos</a>
   </div>
 </section>
 
@@ -444,7 +430,7 @@
           <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
         </svg>
       </div>
-      <h3><span class="counter" data-target="4.8">0</span> </h3>
+      <h3><span class="counter" data-target="4.8">4.8</span> </h3>
       <p>Google Bewertung</p>
     </div>
 
@@ -457,7 +443,7 @@
           <polyline points="12 6 12 12 16 14"/>
         </svg>
       </div>
-      <h3><span class="counter" data-target="24">0</span>/7</h3>
+      <h3><span class="counter" data-target="24">24</span>/7</h3>
       <p>Online Buchungen</p>
     </div>
 
@@ -470,7 +456,7 @@
           <circle cx="12" cy="7" r="4"/>
         </svg>
       </div>
-      <h3><span class="counter" data-target="10000">0</span>+</h3>
+      <h3><span class="counter" data-target="10000">10000</span>+</h3>
       <p>zufriedene Kunden</p>
     </div>
 
@@ -485,7 +471,7 @@
           <line x1="15" y1="9" x2="15" y2="9"/>
         </svg>
       </div>
-      <h3><span class="counter" data-target="10000">0</span>+</h3>
+      <h3><span class="counter" data-target="10000">10000</span>+</h3>
       <p>erfolgreiche Buchungen</p>
     </div>
 
@@ -529,7 +515,6 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 
-
 <!--VORTEILE SECTION-->
 
 <section class="ht-benefits" data-aos="fade-up">
@@ -560,7 +545,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     <!-- zentrales Bild -->
     <figure class="ht-center" data-aos="zoom-in" data-aos-delay="150">
-<img src="img/index/vklass.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Mercedes V-Klasse Fahrzeug – Veloura Transfers Limousinenservice Schweiz">
+<img src="img/index/vklass.webp" loading="lazy" decoding="async" alt="Mercedes V-Klasse Fahrzeug – Veloura Transfers Limousinenservice Schweiz" width="1536" height="1024" srcset="img/index/vklass-480.webp 480w, img/index/vklass-960.webp 960w, img/index/vklass.webp 1536w" sizes="(max-width: 700px) 35vw, 33vw">
     </figure>
 
     <!-- unten links -->
@@ -585,7 +570,7 @@ document.addEventListener("DOMContentLoaded", () => {
   </div>
 
   <div class="ht-cta" data-aos="zoom-in" data-aos-delay="200">
-    <a class="cta-btn" href="kontakt.html">Jetzt Transfer Buchen</a>
+    <a class="cta-btn" href="kontakt">Jetzt Transfer Buchen</a>
   </div>
 </section>
 
@@ -611,50 +596,50 @@ document.addEventListener("DOMContentLoaded", () => {
 
         <!-- 1 -->
         <article class="svc-card">
-          <div class="svc-img" style="background-image:url('img/index/airporttransfer.webp');"></div>
+          <img class="svc-img" src="img/index/airporttransfer.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" srcset="img/index/airporttransfer-480.webp 480w, img/index/airporttransfer-960.webp 960w, img/index/airporttransfer.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
           <h3>Hotel- & Flughafen Transfers</h3>
           <p>Zuverlässige Transfers zwischen Flughafen Zürich, Hotels & Businesslocations.</p>
-          <a href="hotel-airport-luggage-transfers.html" class="svc-btn">Mehr erfahren</a>
+          <a href="hotel-airport-luggage-transfers" class="svc-btn">Mehr erfahren</a>
         </article>
 
         <!-- 2 -->
         <article class="svc-card">
-          <div class="svc-img" style="background-image:url('img/index/wef.webp');"></div>
+          <img class="svc-img" src="img/index/wef.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" srcset="img/index/wef-480.webp 480w, img/index/wef-960.webp 960w, img/index/wef.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
           <h3>WEF Davos – Shuttle Service</h3>
           <p>Exklusive, akkreditierte Chauffeure für WEF 2027.</p>
-          <a href="wef.html" class="svc-btn">Mehr erfahren</a>
+          <a href="wef" class="svc-btn">Mehr erfahren</a>
         </article>
 
         <!-- 3 -->
         <article class="svc-card">
-          <div class="svc-img" style="background-image:url('img/index/vip.webp');"></div>
+          <img class="svc-img" src="img/index/vip.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" srcset="img/index/vip-480.webp 480w, img/index/vip-960.webp 960w, img/index/vip.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
           <h3>Business & VIP Chauffeurservice</h3>
           <p>Diskret, effizient und repräsentativ für Firmenkunden.</p>
-          <a href="vip.html" class="svc-btn">Mehr erfahren</a>
+          <a href="vip" class="svc-btn">Mehr erfahren</a>
         </article>
 
         <!-- 4 -->
         <article class="svc-card">
-          <div class="svc-img" style="background-image:url('img/index/gruppenfahrten.webp');"></div>
+          <img class="svc-img" src="img/index/gruppenfahrten.webp" width="1084" height="1084" alt="" loading="lazy" decoding="async" srcset="img/index/gruppenfahrten-480.webp 480w, img/index/gruppenfahrten-960.webp 960w, img/index/gruppenfahrten.webp 1084w" sizes="(max-width: 700px) 80vw, 360px">
           <h3>Event- & Gruppenfahrten</h3>
           <p>Komfortable Transfers für Hochzeiten, Konzerte & Firmenanlässe.</p>
-          <a href="event.html" class="svc-btn">Mehr erfahren</a>
+          <a href="event" class="svc-btn">Mehr erfahren</a>
         </article>
 
         <!-- 5 -->
         <article class="svc-card">
-          <div class="svc-img" style="background-image:url('img/index/skiresort.webp');"></div>
+          <img class="svc-img" src="img/index/skiresort.webp" width="1920" height="1440" alt="" loading="lazy" decoding="async" srcset="img/index/skiresort-480.webp 480w, img/index/skiresort-960.webp 960w, img/index/skiresort.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
           <h3>Ski Resort Transfers</h3>
           <p>Premium Transfers zu allen Schweizer Skigebieten.</p>
-          <a href="ski.html" class="svc-btn">Mehr erfahren</a>
+          <a href="ski" class="svc-btn">Mehr erfahren</a>
         </article>
 
         <!-- 6 -->
         <article class="svc-card">
-          <div class="svc-img" style="background-image:url('img/index/sightseeing.webp');"></div>
+          <img class="svc-img" src="img/index/sightseeing.webp" width="1920" height="1920" alt="" loading="lazy" decoding="async" srcset="img/index/sightseeing-480.webp 480w, img/index/sightseeing-960.webp 960w, img/index/sightseeing.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
           <h3>Private Sightseeing-Touren</h3>
           <p>Individuelle Touren zu Luzern, Zürichsee, Alpen & mehr.</p>
-          <a href="tour.html" class="svc-btn">Mehr erfahren</a>
+          <a href="tour" class="svc-btn">Mehr erfahren</a>
         </article>
 
       </div>
@@ -743,7 +728,6 @@ next.addEventListener("click", slideNext);
 prev.addEventListener("click", slidePrev);
 </script>
 
-
 <!-- 🚘 LUXURY CARS SECTION -->
 <section class="limousine-cars" id="limousinecars" data-aos="fade-up">
 
@@ -751,7 +735,7 @@ prev.addEventListener("click", slidePrev);
     <h2>Unsere Premium-Flotte</h2>
     <div class="underline"></div>
     <p>
-      Luxus, Komfort und Stil – entdecken Sie unsere exklusiven Mercedes-Modelle 
+      Luxus, Komfort und Stil – entdecken Sie unsere exklusiven Mercedes-Modelle
       für Business, Events und private Transfers.
     </p>
   </div>
@@ -765,7 +749,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sklass.webp" width="1206" height="783" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sklass-480.webp 480w, img/limousinetransfersimg/sklass-960.webp 960w, img/limousinetransfersimg/sklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz S-Klasse</h4>
             <p>Pure Eleganz für höchste Ansprüche – ideal für VIP-Transfers, Geschäftsreisen und exklusive Auftritte.</p>
@@ -774,7 +758,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sclassnew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sclassnew.webp" width="1440" height="1920" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sclassnew-480.webp 480w, img/limousinetransfersimg/sclassnew-960.webp 960w, img/limousinetransfersimg/sclassnew.webp 1440w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz S-Klasse 2024</h4>
             <p>Modernste Technologie, höchster Komfort und ein ruhigeres Fahrgefühl.</p>
@@ -783,7 +767,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/benz-e-class.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/benz-e-class.webp" width="700" height="374" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/benz-e-class-480.webp 480w, img/limousinetransfersimg/benz-e-class.webp 700w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz E-Klasse</h4>
             <p>Die perfekte Mischung aus Komfort, Leistung und Stil – für Business-Fahrten.</p>
@@ -792,7 +776,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/vklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/vklass.webp" width="1206" height="631" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/vklass-480.webp 480w, img/limousinetransfersimg/vklass-960.webp 960w, img/limousinetransfersimg/vklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz V-Klasse</h4>
             <p>Luxuriös und geräumig – ideal für Familien, Gruppen oder Airport-Shuttles.</p>
@@ -801,7 +785,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinter.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinter.webp" width="1206" height="770" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinter-480.webp 480w, img/limousinetransfersimg/sprinter-960.webp 960w, img/limousinetransfersimg/sprinter.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz Sprinter</h4>
             <p>Maximaler Platz und Komfort – perfekt für Events und grössere Gruppen.</p>
@@ -810,7 +794,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 6 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinternew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinternew.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinternew-480.webp 480w, img/limousinetransfersimg/sprinternew-960.webp 960w, img/limousinetransfersimg/sprinternew.webp 1600w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz Sprinter Executive 2024</h4>
             <p>Neuster Innenraum, Ledersitze und WLAN – Premiumqualität auf höchstem Niveau.</p>
@@ -846,7 +830,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/vito.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/vito.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
            <h4>Mercedes-Benz Vito</h4>
            <p>Ideal für Gruppen oder Familien – geräumig, bequem und trotzdem budgetfreundlich.</p>
@@ -855,7 +839,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/reanultmaster.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/reanultmaster.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Renault Master</h4>
             <p>Praktischer und grosszügiger Transporter – perfekt für grössere Gruppen, Events oder Gepäcktransporte.</p>
@@ -864,7 +848,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/stariawhite.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/stariawhite.webp" width="612" height="408" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Hyundai Staria</h4>
             <p>Elegantes Design trifft auf Funktionalität – Platz für bis zu 7 Personen und Gepäck.</p>
@@ -873,7 +857,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/bklass.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/bklass.webp" width="1000" height="900" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz B-Klasse</h4>
             <p>Die clevere Wahl für Alleinreisende oder Paare – kompakt, komfortabel und effizient.</p>
@@ -882,7 +866,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/eklasstransp.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/eklasstransp.webp" width="1000" height="750" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz E-Klasse</h4>
             <p>Business-Class Komfort zum fairen Preis – stilvoll, ruhig und zuverlässig für Ihre Transfers.</p>
@@ -897,7 +881,7 @@ prev.addEventListener("click", slidePrev);
   </div>
 
   <p class="eco-note" data-aos="fade-up">
-    Unsere <strong>Economy-Fahrzeuge</strong> bieten dieselbe Pünktlichkeit und Qualität wie unsere Limousinen,  
+    Unsere <strong>Economy-Fahrzeuge</strong> bieten dieselbe Pünktlichkeit und Qualität wie unsere Limousinen,
     nur zu einem <strong>günstigeren Preis</strong> – perfekt für Geschäftsreisende, Familien und alle, die klug sparen wollen.
   </p>
 
@@ -997,7 +981,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
   <!-- Call to Action Button -->
   <div class="howitworks-cta" data-aos="fade-up" data-aos-delay="800">
-    <a href="kontakt.html" class="cta-btn">Jetzt Fahrt anfragen</a>
+    <a href="kontakt" class="cta-btn">Jetzt Fahrt anfragen</a>
   </div>
 </section>
 
@@ -1039,10 +1023,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
       <div class="dest-price-box" data-aos="fade-in" data-aos-delay="250">
         <p>Preis: <strong>ab CHF 95.–</strong></p>
-        <a class="more-info" href="hotel-airport-luggage-transfers.html">Mehr erfahren</a>
+        <a class="more-info" href="hotel-airport-luggage-transfers">Mehr erfahren</a>
       </div>
     </div>
-
 
     <!-- 2 Zürich → Davos -->
     <div class="dest-item" data-aos="fade-up" data-aos-delay="150">
@@ -1071,10 +1054,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
       <div class="dest-price-box" data-aos="fade-in" data-aos-delay="300">
         <p>Preis: <strong>ab CHF 450.–</strong></p>
-        <a class="more-info" href="wef.html">Mehr erfahren</a>
+        <a class="more-info" href="wef">Mehr erfahren</a>
       </div>
     </div>
-
 
     <!-- 3 Zürich → St. Moritz -->
     <div class="dest-item" data-aos="fade-up" data-aos-delay="200">
@@ -1103,10 +1085,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
       <div class="dest-price-box" data-aos="fade-in" data-aos-delay="350">
         <p>Preis: <strong>ab CHF 520.–</strong></p>
-        <a class="more-info" href="ski.html">Mehr erfahren</a>
+        <a class="more-info" href="ski">Mehr erfahren</a>
       </div>
     </div>
-
 
     <!-- 4 Zürich → Luzern -->
     <div class="dest-item" data-aos="fade-up" data-aos-delay="250">
@@ -1135,10 +1116,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
       <div class="dest-price-box" data-aos="fade-in" data-aos-delay="400">
         <p>Preis: <strong>ab CHF 180.–</strong></p>
-        <a class="more-info" href="tour.html">Mehr erfahren</a>
+        <a class="more-info" href="tour">Mehr erfahren</a>
       </div>
     </div>
-
 
     <!-- 5 Zürich → Interlaken -->
     <div class="dest-item" data-aos="fade-up" data-aos-delay="300">
@@ -1167,10 +1147,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
       <div class="dest-price-box" data-aos="fade-in" data-aos-delay="450">
         <p>Preis: <strong>ab CHF 290.–</strong></p>
-        <a class="more-info" href="tour.html">Mehr erfahren</a>
+        <a class="more-info" href="tour">Mehr erfahren</a>
       </div>
     </div>
-
 
     <!-- 6 Zürich → Basel -->
     <div class="dest-item" data-aos="fade-up" data-aos-delay="350">
@@ -1199,14 +1178,12 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
       <div class="dest-price-box" data-aos="fade-in" data-aos-delay="500">
         <p>Preis: <strong>ab CHF 280.–</strong></p>
-        <a class="more-info" href="vip.html">Mehr erfahren</a>
+        <a class="more-info" href="vip">Mehr erfahren</a>
       </div>
     </div>
 
   </div>
 </section>
-
-
 
 <script>
 document.querySelectorAll('.dest-item').forEach(item => {
@@ -1285,70 +1262,7 @@ document.querySelectorAll('.dest-item').forEach(item => {
   </div>
 </section>
 
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-  const track = document.getElementById("ctTestiTrack");
-
-  // == 1) Inhalt verdoppeln für perfekten Endlos-Loop ==
-  const clone = track.innerHTML;
-  track.innerHTML += clone;
-
-  let scrollPos = 0;
-  let speed = 0.5;
-  let isPaused = false;
-  let isTouching = false;
-
-  function autoScroll() {
-    if (!isPaused && !isTouching) {
-      scrollPos += speed;
-
-      if (scrollPos >= track.scrollWidth / 2) {
-        scrollPos = 0;
-      }
-
-      track.scrollLeft = scrollPos;
-    }
-
-    requestAnimationFrame(autoScroll);
-  }
-
-  autoScroll();
-
-  // == 2) AUTO PAUSE BEI HOVER (DESKTOP) ==
-  track.addEventListener("mouseenter", () => {
-    isPaused = true;
-  });
-
-  track.addEventListener("mouseleave", () => {
-    isPaused = false;
-  });
-
-  // == 3) TOUCH START (Mobile: Pause beim Scrollen) ==
-  track.addEventListener("touchstart", () => {
-    isTouching = true;
-  });
-
-  // == 4) TOUCH MOVE (User scrollt → auto scroll pausiert) ==
-  track.addEventListener("touchmove", () => {
-    isTouching = true;
-  });
-
-  // == 5) TOUCH END → Auto Scroll wieder aktiv ==
-  track.addEventListener("touchend", () => {
-    isTouching = false;
-  });
-
-  // Optional: kleine Verzögerung nach Touch
-  track.addEventListener("touchend", () => {
-    setTimeout(() => isTouching = false, 120);
-  });
-
-});
-</script>
-
-
-
-
+<script src="testimonials.js" defer></script>
 
 <!-- 👑 INFO SECTION -->
 <section class="crown-info" data-aos="fade-up" data-aos-duration="1200">
@@ -1358,22 +1272,22 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="underline"></div>
 
       <p>
-        <strong>Veloura Transfers</strong> ist Ihr erstklassiger 
-        <strong>Premium Chauffeurservice in der Schweiz</strong> – bekannt für 
-        Schweizer Präzision, Diskretion und luxuriöse Mobilität.  
-        Wir bieten professionelle <strong>Business- und VIP-Transfers</strong>, 
-        zuverlässige <strong>Flughafentransfers</strong> ab Zürich Airport, 
-        exklusive <strong>Event- & Delegationsfahrten</strong> sowie individuelle 
+        <strong>Veloura Transfers</strong> ist Ihr erstklassiger
+        <strong>Premium Chauffeurservice in der Schweiz</strong> – bekannt für
+        Schweizer Präzision, Diskretion und luxuriöse Mobilität.
+        Wir bieten professionelle <strong>Business- und VIP-Transfers</strong>,
+        zuverlässige <strong>Flughafentransfers</strong> ab Zürich Airport,
+        exklusive <strong>Event- & Delegationsfahrten</strong> sowie individuelle
         <strong>Private Sightseeing Touren</strong> in <strong>Zürich, Davos, St. Moritz, Luzern</strong>
         und der gesamten Schweiz.
       </p>
 
       <p>
-        Unsere erfahrenen Chauffeure garantieren absolute 
-        <strong>Pünktlichkeit, Sicherheit und Vertraulichkeit</strong> – egal ob 
-        für <strong>Disposal- und Stand-by-Services</strong> bei Veranstaltungen, 
-        Executive Roadshows oder exklusive <strong>WEF Davos 2027 Transfers</strong>.  
-        Mit unserer Premium-Flotte aus <strong>Mercedes-Benz S-Klasse, V-Klasse 
+        Unsere erfahrenen Chauffeure garantieren absolute
+        <strong>Pünktlichkeit, Sicherheit und Vertraulichkeit</strong> – egal ob
+        für <strong>Disposal- und Stand-by-Services</strong> bei Veranstaltungen,
+        Executive Roadshows oder exklusive <strong>WEF Davos 2027 Transfers</strong>.
+        Mit unserer Premium-Flotte aus <strong>Mercedes-Benz S-Klasse, V-Klasse
         und Sprinter Executive</strong> erleben Sie maximalen Komfort, Stil und höchste
         Schweizer Servicequalität bei jeder Fahrt.
       </p>
@@ -1384,12 +1298,11 @@ document.addEventListener("DOMContentLoaded", () => {
     </div>
 
     <div class="crown-image" data-aos="fade-left" data-aos-delay="200">
-      <img src="img/index/infobild.webp" width="4602" height="3072" loading="lazy" decoding="async" alt="Luxus Chauffeurservice Schweiz – Veloura Transfers Zürich Davos St. Moritz WEF">
+      <img src="img/index/infobild.webp" loading="lazy" decoding="async" alt="Luxus Chauffeurservice Schweiz – Veloura Transfers Zürich Davos St. Moritz WEF" width="1920" height="1282" srcset="img/index/infobild-480.webp 480w, img/index/infobild-960.webp 960w, img/index/infobild.webp 1920w" sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 700px">
       <div class="crown-overlay"></div>
     </div>
   </div>
 </section>
-
 
 <!--Kontaktsection-->
 
@@ -1438,8 +1351,6 @@ document.addEventListener("DOMContentLoaded", () => {
     </form>
   </div>
 </section>
-
-
 
 <section class="faq" id="faq" data-aos="fade-up" data-aos-duration="700">
   <div class="faq-wrap">
@@ -1574,25 +1485,68 @@ document.addEventListener("DOMContentLoaded", () => {
   </div>
 </section>
 
-
 <!-- Footer -->
-<div id="footer"></div>
+<div id="footer">
+<footer class="site-footer">
+  <div class="footer-wrap">
+
+    <div class="footer-about">
+      <h4>Über uns</h4>
+      <p>
+        Veloura Transfers steht für exklusive Chauffeurdienste in der Schweiz.
+        Wir bieten stilvolle, sichere und zuverlässige Transfers für Geschäfts-
+        und Privatkunden – von der Limousine bis zur V-Klasse.
+      </p>
+      <div class="footer-legal">
+        <a href="impressum">Impressum</a> |
+        <a href="datenschutz">Datenschutz</a>
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#service">Services</a></li>
+        <li><a href="/#limousinecars">Flotte</a></li>
+        <li><a href="ueberuns">Über uns</a></li>
+        <li><a href="kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Kontakt</h4>
+      <p><a href="tel:+41793288007">+41 79 328 80 07</a></p>
+      <p><a href="mailto:info@velouratransfers.ch">info@velouratransfers.ch</a></p>
+    </div>
+
+    <div class="footer-socials">
+      <h4>Folgen Sie uns</h4>
+
+      <a href="https://www.facebook.com/profile.php?id=61584325977990" aria-label="Facebook">
+        <svg viewBox="0 0 24 24">
+          <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5a3.5 3.5 0 0 1 3.8-3.9 15.6 15.6 0 0 1 2.2.2v2.5h-1.3c-1.3 0-1.7.8-1.7 1.6V12h3l-.5 3h-2.5v7A10 10 0 0 0 22 12Z"/>
+        </svg>
+      </a>
+
+      <a href="https://www.instagram.com/velouratransfers" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+          <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm6.5-.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Veloura Transfers. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+</div>
 
 <script src="footer.js"></script>
-<script>
-  // Footer laden
-  fetch("footer_de.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("footer").innerHTML = html;
-    });
-</script>
 
-
-
-
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="/assets/vendor/aos-2.3.4.js"></script>
 <script>
   AOS.init({
     once: true,          // Animation nur einmal
@@ -1601,4 +1555,6 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 </script>
 
+<script src="navbar.js"></script>
+<script>initNavbar();</script>
 </body>

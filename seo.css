@@ -1,0 +1,16 @@
+/* Shared accessibility and static breadcrumb presentation. */
+.seo-breadcrumbs{max-width:1200px;margin:0 auto;padding:12px 4%;font:400 .875rem/1.5 system-ui,sans-serif;color:#555;overflow-wrap:anywhere}
+.seo-breadcrumbs a{color:#50401c;text-decoration:underline;text-underline-offset:3px}
+button.ct-drop-btn{border:0;background:transparent;color:var(--crown-text-dark,#1a1a1a);font:inherit;font-size:1.04rem;font-weight:600;padding:0 0 4px;cursor:pointer}
+.ct-dropdown:focus-within .ct-dropdown-menu,.ct-dropdown.open .ct-dropdown-menu{display:flex}
+.ct-navbar a:focus-visible,.ct-navbar button:focus-visible,.ct-hamburger:focus-visible{outline:2px solid #7c5b0b;outline-offset:5px}
+@media(prefers-reduced-motion:reduce){[data-aos]{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto!important}}
+
+/* Keep the spam trap hidden without expanding RTL document width. */
+.hp{position:absolute!important;left:0!important;top:0!important;width:1px!important;height:1px!important;padding:0!important;border:0!important;overflow:hidden!important;clip-path:inset(50%)!important;opacity:0;pointer-events:none}
+/* Let the regional hero grow with its translated content on narrow screens. */
+.a2-hero.g7-hero{height:auto;min-height:480px;padding:2.5rem 0;box-sizing:border-box}
+.g7-hero .a2-hero-glass{box-sizing:border-box}
+.g7-notice a{color:#59400b;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+
+img.limousinecars-image,img.svc-img{object-fit:cover;display:block;width:100%}

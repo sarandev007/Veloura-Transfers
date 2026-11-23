@@ -1,0 +1,106 @@
+Technische SEO-Prüfung – 23. November 2026
+Projekt: Veloura Transfers
+Repository: https://github.com/sarandev007/Veloura-Transfers
+Ausgangsstand Repository: b6ab1e0d48fb13bec286d716ce6f4604ae99c59d
+
+Ergebnisse der lokalen Prüfung
+- 50 Inhaltsseiten: technischer SEO-Prüflauf bestanden.
+- 51 Seiten inklusive 404: Chrome-Test ohne erfasste JavaScript-Fehler,
+  defekte Bilder, doppelte IDs oder horizontalen Überlauf bei 390px Breite.
+- HTML5-Parser: keine Parsefehler.
+- Verwendete Schema.org-Typen und Eigenschaften gegen das aktuelle offizielle
+  Vokabular geprüft: keine unbekannten Typen oder Eigenschaften.
+- Lighthouse SEO: jeweils 100/100 auf Startseite (DE), Startseite (AR),
+  WEF-Seite (DE) und Évian-Seite (DE).
+- Finale einzelne Lighthouse-Messung Startseite: SEO 100/100,
+  mobile Performance 92/100. Dies sind lokale Laborwerte, keine Live-Felddaten.
+- 33 grosse Bilddateien: Originaldateien insgesamt von 28.971.652 auf
+  7.171.856 Bytes verkleinert (75,2 %); zusätzliche responsive Varianten erstellt.
+  Das Logo wurde zusätzlich für seine tatsächliche Darstellung verkleinert.
+
+Umgesetzt
+- Alle Canonicals, internen Seitenlinks, hreflang-Verweise und Sitemaps auf
+  Cloudflares tatsächlich ausgelieferte URLs ohne .html angepasst.
+- Deutsche Startseite konsistent auf https://www.velouratransfers.ch/.
+- Navigation und Footer direkt im HTML, mit gemeinsamem Wartungsskript.
+- Sprachumschaltung führt zur jeweiligen Übersetzung der aktuellen Seite;
+  auf der Évian-Seite werden nur die vorhandenen DE-/EN-Fassungen angeboten.
+- Statische Breadcrumbs mit kanonischen URLs und strukturierten Daten.
+- Ungültige Schema-Typen und Wochentagskürzel korrigiert, Unternehmens-ID
+  vereinheitlicht, Facebook-Profil an den sichtbaren Footer-Link angeglichen.
+- FAQ-Schema auf 34 Seiten mit den sichtbaren Antworten synchronisiert.
+- Defektes HTML in der arabischen Flughafentransfer-Seite und der
+  indonesischen Datenschutzerklärung korrigiert; doppelte Viewports entfernt.
+- Echte 404.html ergänzt. Cloudflare Pages verwendet sie für unbekannte URLs,
+  anstatt die Startseite als vermeintlich erfolgreiche Seite auszuliefern.
+- Fehlerseite und gemeinsame HTML-Fragmente von der Indexierung ausgeschlossen.
+- Sprach- und Bild-Sitemaps aus dem aktuellen Seitenbestand generiert.
+- Unzuverlässige pauschale lastmod-Angaben entfernt.
+- G7-2026-Buchungswerbung durch aktuelle Évian-/Genfersee-Transfers ersetzt;
+  abgeschlossener Gipfel ausdrücklich erklärt, historische URL bleibt erhalten.
+- WEF 2027 war bereits im Projekt aktuell; nicht pauschal umdatiert.
+- Bilder mit passenden Abmessungen, responsiven Varianten und Lazy Loading;
+  Fahrzeug-/Service-Bilder statt früh geladenen CSS-Hintergründen.
+- Hoch priorisierte responsive Startseiten-Hero-Preloads.
+- AOS inklusive MIT-Lizenz lokal bereitgestellt; Inhalte ohne JavaScript sichtbar.
+- VIP-Slider startet nur bei vorhandenen Bedienelementen und Bildern.
+- Unsichtbares Spamfeld verursacht keinen RTL-Überlauf mehr.
+- Bewertungskarussell arbeitet nur bei Sichtbarkeit und respektiert reduzierte
+  Bewegung, Berührung und Tastaturfokus.
+- Cache-Header für Bilder, CSS, Favicons und versionierte Bibliotheken ergänzt.
+- robots.txt erlaubt allgemeine Suchmaschinen und Rendering-Dateien;
+  vorhandene individuelle Bot-Sperren wurden beibehalten.
+
+Wartung
+Nach Änderungen an navbar*.html/footer*.html:
+python3 scripts/sync_seo.py
+python3 scripts/check_seo.py
+Der Synchronisationslauf ist bei unveränderten Eingaben wiederholbar, ohne die
+Dateien weiter zu verändern. Der Prüfer benötigt nur die Python-Standardbibliothek.
+Browser-, HTML5- und Lighthouse-Werkzeuge wurden temporär in /tmp installiert.
+
+Live-Befund vor Veröffentlichung
+- https://www.velouratransfers.ch/ liefert HTTP 200 ohne X-Robots-Tag-Sperre.
+- /index.html leitet auf / um; /wef.html leitet auf /wef um.
+- robots.txt und sitemap-index.xml sind erreichbar.
+- https://velouratransfers.ch/ liefert ebenfalls HTTP 200: www-Weiterleitung fehlt.
+- Eine unbekannte URL lieferte HTTP 200 und die Startseite: Soft-404.
+  Die neue 404.html behebt dies nach dem Deployment.
+
+Veröffentlichungsstatus / verbleibende externe Schritte
+Die Änderungen sind lokal vorbereitet. Es erfolgte KEIN Push oder Live-Deployment.
+Das öffentliche Repository ist lesbar; der Schreibtest scheitert an fehlender
+GitHub-Anmeldung. GitHub muss verbunden werden, bevor ein Push möglich ist.
+
+Zusätzlich einmalig im Cloudflare-Konto eine Single Redirect Rule anlegen:
+Name: Canonical host www
+Wenn: (http.host eq "velouratransfers.ch")
+Zieltyp: Dynamic
+Zielausdruck: concat("https://www.velouratransfers.ch", http.request.uri.path)
+Status: 301
+Preserve query string: aktiviert
+Diese Host-Regel gehört in Cloudflare Redirect Rules. Domainabhängige Quellen
+werden von Pages-_redirects nicht unterstützt; deshalb keine falsche Regeldatei.
+
+Nach dem Push / erfolgreichen Cloudflare-Pages-Deployment:
+- Canonicals und Sitemaps live kontrollieren.
+- Zufällige nicht vorhandene URL muss HTTP 404 statt HTTP 200 liefern.
+- Apex-Domain muss mit erhaltenem Pfad und Query auf www weiterleiten.
+- sitemap-index.xml in Google Search Console einreichen, Indexierung prüfen.
+- Live Core Web Vitals und mobile Leistung messen.
+
+Sachliche Betreiberangaben (z.B. Akkreditierungen, Bewertungen, Preise, Adresse,
+Koordinaten) wurden nicht durch erfundene Nachweise ersetzt. Der Betreiber ist
+für deren Richtigkeit verantwortlich. Ein SEO-Laborwert von 100/100 ist keine
+Ranking- oder Indexierungsgarantie und keine vollständige Prüfung aller
+möglichen Suchmaschinen- und Serverbedingungen.
+
+Quellen
+https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+https://developers.cloudflare.com/pages/configuration/serving-pages/
+https://developers.cloudflare.com/pages/configuration/redirects/
+https://developers.cloudflare.com/rules/url-forwarding/single-redirects/
+https://schema.org/version/latest/schemaorg-current-https.jsonld
+https://www.elysee.fr/G7evian
+https://www.gemeindedavos.ch/anlaesseaktuelles/5920972

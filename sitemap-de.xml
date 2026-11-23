@@ -1,26 +1,105 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.velouratransfers.ch/index.html</loc><lastmod>2026-07-13</lastmod>
-    
-    
-    
+    <loc>https://www.velouratransfers.ch/datenschutz</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/datenschutz" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/datenschutz_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/datenschutz_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/datenschutz_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/datenschutz" />
   </url>
-
-  <url><loc>https://www.velouratransfers.ch/ueberuns.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/kontakt.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/datenschutz.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/impressum.html</loc><lastmod>2026-07-13</lastmod></url>
-
-  <url><loc>https://www.velouratransfers.ch/hotel-airport-luggage-transfers.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/wef.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/g7.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/vip.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/event.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/ski.html</loc><lastmod>2026-07-13</lastmod></url>
-  <url><loc>https://www.velouratransfers.ch/tour.html</loc><lastmod>2026-07-13</lastmod></url>
-
-  <url><loc>https://www.velouratransfers.ch/servkontakt.html</loc><lastmod>2026-07-13</lastmod></url>
-
+  <url>
+    <loc>https://www.velouratransfers.ch/event</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/event" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/event_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/event_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/event_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/event" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/g7</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/g7" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/g7_en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/g7" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/hotel-airport-luggage-transfers</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/hotel-airport-luggage-transfers" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/impressum</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/impressum" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/impressum_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/impressum_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/impressum_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/impressum" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/index_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/index_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/index_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/kontakt</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/kontakt" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/kontakt_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/kontakt_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/kontakt_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/kontakt" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/servkontakt</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/servkontakt" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/servkontakt_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/servkontakt_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/servkontakt_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/servkontakt" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/ski</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/ski" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/ski_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/ski_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/ski_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/ski" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/tour</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/tour" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/tour_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/tour_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/tour_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/tour" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/ueberuns</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/ueberuns" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/ueberuns_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/ueberuns_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/ueberuns_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/ueberuns" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/vip</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/vip" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/vip_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/vip_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/vip_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/vip" />
+  </url>
+  <url>
+    <loc>https://www.velouratransfers.ch/wef</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/wef" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/wef_ar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/wef_en" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/wef_id" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/wef" />
+  </url>
 </urlset>

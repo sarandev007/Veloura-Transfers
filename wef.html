@@ -48,18 +48,10 @@
   <meta name="author" content="Veloura Transfers" />
   <meta name="theme-color" content="#c7a347" />
 
-
   <!-- ==========================================
        🔗 Canonical + hreflang
   =========================================== -->
-  <link rel="canonical" href="https://www.velouratransfers.ch/wef.html" />
-
-  <link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/wef.html" />
-  <link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/wef_en.html" />
-  <link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/wef_id.html" />
-  <link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/wef_ar.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/wef.html" />
-
+  <link rel="canonical" href="https://www.velouratransfers.ch/wef" />
 
   <!-- ==========================================
        📣 Open Graph (Facebook / WhatsApp / LinkedIn)
@@ -67,7 +59,7 @@
   <meta property="og:title" content="WEF Davos 2027 – Premium Chauffeurservice" />
   <meta property="og:description" content="VIP-, CEO- und Delegationstransfers ab Zürich Flughafen und GAC. Winterfeste Flotte, Davos-Erfahrung und 24/7 Betreuung." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.velouratransfers.ch/wef.html" />
+  <meta property="og:url" content="https://www.velouratransfers.ch/wef" />
   <meta property="og:image" content="https://www.velouratransfers.ch/img/index/wef.webp" />
   <meta property="og:image:type" content="image/webp" />
   <meta property="og:image:width" content="5040" />
@@ -77,8 +69,7 @@
   <meta property="og:locale" content="de_CH" />
   <meta property="og:locale:alternate" content="en_GB" />
   <meta property="og:locale:alternate" content="id_ID" />
-  <meta property="og:locale:alternate" content="ar_AR" />
-
+  <meta property="og:locale:alternate" content="ar_CH" />
 
   <!-- ==========================================
        🐦 Twitter Cards
@@ -89,297 +80,274 @@
   <meta name="twitter:image" content="https://www.velouratransfers.ch/img/index/wef.webp" />
   <meta name="twitter:image:alt" content="Veloura Transfers – WEF Davos Transfers" />
 
-
   <!-- ==========================================
        ⚡ Performance Optimierung
   =========================================== -->
   <link rel="preload" href="wef.css" as="style" />
   <link rel="preload" href="general.css" as="style" />
   <link rel="preload" href="img/index/wef.webp" as="image" type="image/webp" fetchpriority="high" />
-  <link rel="preconnect" href="https://unpkg.com" crossorigin />
 
   <link rel="stylesheet" href="general.css" />
   <link rel="stylesheet" href="wef.css" />
-  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
-
+  <link rel="stylesheet" href="/assets/vendor/aos-2.3.4.css" />
 
   <!-- ==========================================
        📘 LocalBusiness Schema (Google Ranking Boost)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Veloura Transfers",
-    "@id": "https://www.velouratransfers.ch/",
-    "url": "https://www.velouratransfers.ch/",
-    "image": "https://www.velouratransfers.ch/img/index/wef.webp",
-    "telephone": "+41 79 328 80 07",
-    "email": "info@velouratransfers.ch",
-    "priceRange": "CHF 80 - 1200",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Flurstrasse 10",
-      "addressLocality": "Kloten",
-      "postalCode": "8302",
-      "addressCountry": "CH"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 47.44870,
-      "longitude": 8.58325
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "00:00",
-      "closes": "23:59"
-    },
-    "sameAs": [
-      "https://www.instagram.com/velouratransfers",
-      "https://www.facebook.com/velouratransfers"
-    ]
-  }
-  </script>
-
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Veloura Transfers",
+  "@id": "https://www.velouratransfers.ch/#business",
+  "url": "https://www.velouratransfers.ch/",
+  "image": "https://www.velouratransfers.ch/img/index/wef.webp",
+  "telephone": "+41 79 328 80 07",
+  "email": "info@velouratransfers.ch",
+  "priceRange": "CHF 80 - 1200",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Flurstrasse 10",
+    "addressLocality": "Kloten",
+    "postalCode": "8302",
+    "addressCountry": "CH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.4487,
+    "longitude": 8.58325
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "sameAs": [
+    "https://www.instagram.com/velouratransfers",
+    "https://www.facebook.com/profile.php?id=61584325977990"
+  ]
+}
+</script>
 
   <!-- ==========================================
        🚘 ChauffeurService Schema (WEF-spezifisch)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LimousineService",
-    "@id": "https://www.velouratransfers.ch/wef.html#service",
-    "name": "Veloura Transfers – WEF Davos 2027 Chauffeurservice",
-    "serviceType": [
-      "WEF Davos 2027 Chauffeurservice",
-      "VIP Chauffeur Davos",
-      "CEO Chauffeurservice",
-      "Delegations- & Ministertransfers",
-      "Zürich Airport → Davos Transfers",
-      "GAC & Privatjet-Terminal Chauffeurservice",
-      "4MATIC Winter Chauffeurservice",
-      "24/7 Chauffeur für Meetings & Side Events"
-    ],
-    "areaServed": [
-      {"@type": "Country", "name": "Schweiz"},
-      {"@type": "City", "name": "Davos"},
-      {"@type": "City", "name": "Zürich"}
-    ],
-    "url": "https://www.velouratransfers.ch/wef.html",
-    "description": "Premium Chauffeurservice für das WEF Davos 2027: Sicherheitszonen-Erfahrung, winterfeste Flotte, VIP-/CEO-Betreuung, ZRH & GAC Transfers.",
-    "provider": {"@id": "https://www.velouratransfers.ch/"}
-  }
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": "https://www.velouratransfers.ch/wef.html#webpage",
-    "url": "https://www.velouratransfers.ch/wef.html",
-    "name": "WEF Davos 2027 Chauffeurservice",
-    "description": "WEF Davos 2027 Chauffeurservice für VIPs, CEOs und Delegationen mit Transfers ab Zürich Flughafen und GAC.",
-    "inLanguage": "de",
-    "isPartOf": {"@id": "https://www.velouratransfers.ch/"},
-    "about": {"@id": "https://www.velouratransfers.ch/wef.html#service"},
-    "primaryImageOfPage": {
-      "@type": "ImageObject",
-      "url": "https://www.velouratransfers.ch/img/index/wef.webp",
-      "width": 5040,
-      "height": 3360
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.velouratransfers.ch/wef#service",
+  "name": "Veloura Transfers – WEF Davos 2027 Chauffeurservice",
+  "serviceType": [
+    "WEF Davos 2027 Chauffeurservice",
+    "VIP Chauffeur Davos",
+    "CEO Chauffeurservice",
+    "Delegations- & Ministertransfers",
+    "Zürich Airport → Davos Transfers",
+    "GAC & Privatjet-Terminal Chauffeurservice",
+    "4MATIC Winter Chauffeurservice",
+    "24/7 Chauffeur für Meetings & Side Events"
+  ],
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Schweiz"
     },
-    "breadcrumb": {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.velouratransfers.ch/index.html"},
-        {"@type": "ListItem", "position": 2, "name": "WEF Davos 2027", "item": "https://www.velouratransfers.ch/wef.html"}
-      ]
+    {
+      "@type": "City",
+      "name": "Davos"
+    },
+    {
+      "@type": "City",
+      "name": "Zürich"
     }
+  ],
+  "url": "https://www.velouratransfers.ch/wef",
+  "description": "Premium Chauffeurservice für das WEF Davos 2027: Sicherheitszonen-Erfahrung, winterfeste Flotte, VIP-/CEO-Betreuung, ZRH & GAC Transfers.",
+  "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.velouratransfers.ch/#business",
+    "name": "Veloura Transfers",
+    "url": "https://www.velouratransfers.ch/"
   }
-  </script>
+}
+</script>
 
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-
     {
       "@type": "Question",
       "name": "Benötige ich eine AA- oder AB-Akkreditierung für das Congress Center?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Der Zugang zur Red Zone und zum Congress Center ist ausschließlich mit AA- oder AB-Stickern möglich. Diese müssen direkt beim World Economic Forum beantragt werden; wir können sie nicht im Namen des Gastes ausstellen."
+        "text": "Ja. Der Zugang zur Red Zone und zum Congress Center ist ausschließlich mit AA - oder AB-Stickern möglich.  \n          Diese müssen direkt vom World Economic Forum beantragt werden – wir können sie \n          nicht im Namen des Gastes ausstellen."
       }
     },
-
     {
       "@type": "Question",
       "name": "Können Sie mich ohne Akkreditierung nahe am Congress Center absetzen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ohne Zutrittssticker dürfen Fahrzeuge die Red Zone nicht befahren. In diesem Fall setzen wir Gäste an erlaubten Punkten wie der Migros Garage oder Promenade 101 ab, nur wenige Gehminuten vom Congress Center entfernt."
+        "text": "Ohne Zutrittssticker dürfen Fahrzeuge die Red Zone nicht befahren.  \n          In diesem Fall setzen wir Sie an erlaubten Punkten wie der Migros Garage oder Promenade 101 ab – wenige Gehminuten vom Congress Center entfernt."
       }
     },
-
     {
       "@type": "Question",
       "name": "Wie lange dauert der Transfer vom Flughafen Zürich nach Davos während des WEF?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Die normale Fahrzeit beträgt etwa 2 Stunden. Während des WEF kann es aufgrund von Sicherheitskontrollen, Wetterverhältnissen und Straßensperrungen zu Verzögerungen kommen. Unsere Chauffeure wählen stets die schnellste verfügbare Route."
+        "text": "Die reguläre Fahrzeit beträgt ca. 2 Stunden .  \n          Während des WEF können aufgrund von Sicherheitskontrollen, Wetter und Sperrungen \n          Verzögerungen entstehen. Unsere Chauffeure wählen stets die schnellste verfügbare Route."
       }
     },
-
     {
       "@type": "Question",
       "name": "Welche Fahrzeuge empfehlen Sie für das WEF?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Für das World Economic Forum empfehlen wir winterfeste Fahrzeuge wie Mercedes S-Klasse, V-Klasse, GLS, GLE, BMW X7 sowie Sprinter für größere Delegationen. Alle Fahrzeuge sind mit 4MATIC und Winterpaket ausgestattet."
+        "text": "Für das World Economic Forum empfehlen wir winterfeste Fahrzeuge wie Mercedes S-Klasse, V-Klasse, GLS, GLE, BMW X7 sowie Sprinter für größere Delegationen – alle mit 4MATIC und Winterpaket."
       }
     },
-
     {
       "@type": "Question",
       "name": "Wie funktioniert die Abholung im Privatjet-Terminal (GAC)?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Der Chauffeur empfängt Gäste direkt im GAC/General Aviation Center. Wir bieten Flight-Tracking, persönliche Betreuung und schnellen Zugang zum Fahrzeug – ohne Wartezeiten oder Umwege."
+        "text": "Ihr Chauffeur empfängt Sie direkt im GAC / General Aviation Center .  \n          Wir bieten Flight-Tracking, persönliche Betreuung und schnellen Zugang zum Fahrzeug, \n          ohne Wartezeiten oder Umwege."
       }
     },
-
     {
       "@type": "Question",
       "name": "Bieten Sie auch Nachtfahrten und flexible Chauffeure während des WEF?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Während des WEF bieten wir einen 24/7 Chauffeurservice, ideal für späte Meetings, Galas, Side Events und Private Driver Einsätze von 8, 10 oder 12 Stunden."
+        "text": "Ja. Während des WEF bieten wir einen 24/7 Chauffeurservice – ideal für \n          späte Meetings, Galas, Side Events und Private Driver Einsätze (8h / 10h / 12h)."
       }
     }
-
   ]
 }
 </script>
 
-
 <link rel="stylesheet" href="footer.css" />
-</head>
 
+<link rel="stylesheet" href="/seo.css" />
+<noscript><style>[data-aos]{opacity:1!important;transform:none!important;pointer-events:auto!important}</style></noscript>
 
-<body>
-  
-<div id="navbar"></div>
-
-<script>
-  fetch("navbar.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("navbar").innerHTML = html;
-
-      const script = document.createElement("script");
-      script.src = "navbar.js";
-      script.onload = () => {
-        initNavbar();
-      };
-      document.body.appendChild(script);
-    });
-</script>
-
-<script>
-(function() {
-
-  const bc = document.getElementById("breadcrumbs");
-  if (!bc) return;
-
-  const page = window.location.pathname.split("/").pop();
-  const lang = document.documentElement.lang || "de";
-  const rtl = lang === "ar";
-
-  const names = {
-    "index.html":       {de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"},
-    "index_en.html":    {en:"Home"},
-    "index_id.html":    {id:"Beranda"},
-    "index_ar.html":    {ar:"الرئيسية"},
-
-    "ueberuns.html":    {de:"Über uns", en:"About us", id:"Tentang kami", ar:"معلومات عنا"},
-    "kontakt.html":     {de:"Kontakt", en:"Contact", id:"Kontak", ar:"اتصل بنا"},
-    "ski.html":         {de:"Ski Transfers", en:"Ski Transfers", id:"Transfer Ski", ar:"نقل التزلج"},
-    "tour.html":        {de:"Sightseeing", en:"Tours", id:"Wisata", ar:"جولات"},
-    "vip.html":         {de:"VIP Chauffeur", en:"VIP Chauffeur", id:"Sopir VIP", ar:"سائق VIP"},
-    "wef.html":         {de:"WEF Davos", en:"WEF Davos", id:"WEF Davos", ar:"WEF دافوس"},
-    "event.html":       {de:"Event Transfers", en:"Event Transfers", id:"Transfer Acara", ar:"نقل الفعاليات"},
-    "hotel-airport-luggage-transfers.html": {
-      de:"Hotel–Airport", en:"Hotel–Airport", id:"Hotel–Bandara", ar:"الفندق – المطار"
-    }
-  };
-
-  function t(file) {
-    return names[file]?.[lang] || file;
-  }
-
-  const home = {
-    de:"index.html",
-    en:"index_en.html",
-    id:"index_id.html",
-    ar:"index_ar.html"
-  }[lang];
-
-  const homeName = {
-    de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"
-  }[lang];
-
-  // Breadcrumb HTML
-  bc.innerHTML = `
-    <a href="${home}">${homeName}</a>
-    <span>${rtl ? "‹" : "›"}</span>
-    <span>${t(page)}</span>
-  `;
-
-  // Breadcrumb Schema
-  const schema = {
-    "@context": "https://schema.org",
+<link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/wef" />
+<link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/wef_ar" />
+<link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/wef_en" />
+<link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/wef_id" />
+<link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/wef" />
+<script type="application/ld+json" data-seo="page">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.velouratransfers.ch/wef#webpage",
+  "url": "https://www.velouratransfers.ch/wef",
+  "name": "WEF Davos 2027 Chauffeur- und Limousinenservice",
+  "description": "WEF Davos 2027 Chauffeurservice für VIPs, CEOs und Delegationen: Transfers ab Zürich Flughafen und GAC, winterfeste Flotte und 24/7 Betreuung.",
+  "inLanguage": "de",
+  "isPartOf": {
+    "@id": "https://www.velouratransfers.ch/#website"
+  },
+  "breadcrumb": {
     "@type": "BreadcrumbList",
+    "@id": "https://www.velouratransfers.ch/wef#breadcrumbs",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "item": {
-          "@id": window.location.origin + "/" + home,
-          "name": homeName
-        }
+        "name": "Startseite",
+        "item": "https://www.velouratransfers.ch/"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "item": {
-          "@id": window.location.href,
-          "name": t(page)
-        }
+        "name": "WEF Davos 2027 Chauffeur- und Limousinenservice",
+        "item": "https://www.velouratransfers.ch/wef"
       }
     ]
-  };
-
-  const s = document.createElement("script");
-  s.type = "application/ld+json";
-  s.textContent = JSON.stringify(schema);
-  document.head.appendChild(s);
-
-})();
+  }
+}
 </script>
+</head>
 
+<body>
+
+<div id="navbar">
+<!-- ============ NAVBAR ============ -->
+<header class="ct-header">
+  <div class="ct-nav-container">
+
+    <!-- LOGO -->
+    <div class="ct-logo">
+      <a href="/">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="Veloura Transfers Logo – Premium Chauffeurservice Schweiz" width="600" height="135">
+      </a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="ct-navbar" id="primary-navigation" aria-label="Hauptnavigation">
+      <ul>
+
+        <li><a href="/">Home</a></li>
+
+        <!-- SERVICES DROPDOWN -->
+        <li class="ct-dropdown">
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">Services ▾</button>
+
+          <div class="ct-dropdown-menu" id="services-menu">
+            <a href="hotel-airport-luggage-transfers">Hotel & Flughafen Transfers</a>
+            <a href="wef">WEF Davos 2027 Shuttle</a>
+            <a href="g7">Évian & Genfersee Transfers</a>
+            <a href="vip">Business & VIP Chauffeurservice</a>
+            <a href="event">Event- & Gruppenfahrten</a>
+            <a href="ski">Ski Resort Transfers</a>
+            <a href="tour">Exklusive Sightseeing-Touren</a>
+          </div>
+        </li>
+
+        <li><a href="/#limousinecars">Flotte</a></li>
+        <li><a href="ueberuns">Über Uns</a></li>
+        <li><a href="kontakt">Kontakt</a></li>
+
+        <!-- LANGUAGE SWITCH -->
+        <li class="ct-lang"><a href="https://www.velouratransfers.ch/wef" hreflang="de" lang="de" aria-current="page">DE</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/wef_en" hreflang="en" lang="en">EN</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/wef_id" hreflang="id" lang="id">ID</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/wef_ar" hreflang="ar" lang="ar">AR</a></li>
+
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <button type="button" class="ct-hamburger" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+</header>
+</div>
+<nav class="seo-breadcrumbs" aria-label="Seitenpfad"><a href="https://www.velouratransfers.ch/">Startseite</a><span aria-hidden="true"> / </span><span aria-current="page">WEF Davos 2027 Chauffeur- und Limousinenservice</span></nav>
 
   <!-- HERO -->
   <section class="a2-hero" data-aos="fade-up">
-    <img class="a2-hero-bg" src="img/index/wef.webp" width="5040" height="3360" fetchpriority="high" decoding="async" alt="Chauffeurservice und Limousinenservice für das WEF Davos 2027">
+    <img class="a2-hero-bg" src="img/index/wef.webp" fetchpriority="high" decoding="async" alt="Chauffeurservice und Limousinenservice für das WEF Davos 2027" width="1920" height="1280" srcset="img/index/wef-480.webp 480w, img/index/wef-960.webp 960w, img/index/wef.webp 1920w" sizes="100vw">
     <div class="a2-hero-glass" data-aos="zoom-in" data-aos-delay="120">
       <h1>WEF Davos 2027 Chauffeur- und Limousinenservice</h1>
     <p>Zuverlässige Transfers zum WEF Davos 2027 – vom Flughafen Zürich bis zu allen Hotels und Eventlocations.</p>
       <div class="a2-hero-actions">
-        <a href="servkontakt.html" class="a2-btn a2-btn-gold">Jetzt buchen</a>
-        <a href="kontakt.html" class="a2-btn a2-btn-ghost">Kontakt</a>
+        <a href="servkontakt" class="a2-btn a2-btn-gold">Jetzt buchen</a>
+        <a href="kontakt" class="a2-btn a2-btn-ghost">Kontakt</a>
       </div>
     </div>
   </section>
@@ -395,7 +363,7 @@
 
     <p class="ct-wef-toptext" data-aos="fade-up">
       Das World Economic Forum in Davos stellt höchste Anforderungen an Sicherheit, Timing,
-      Streckenplanung und Protokoll. Während der WEF-Woche sind Zufahrten eingeschränkt, 
+      Streckenplanung und Protokoll. Während der WEF-Woche sind Zufahrten eingeschränkt,
       Sicherheitszonen aktiv und nur erfahrene Chauffeure kennen die realen Bedingungen.
       Veloura Transfers bietet einen speziell für das WEF entwickelten Premium-Chauffeurservice
       für Delegationen, Ministerien, CEOs und internationale Corporate Teams.
@@ -456,7 +424,7 @@
           </span>
           <div>
             <h3>24/7 Einsatz- & Supportteam</h3>
-            <p>Permanente Erreichbarkeit für Last-Minute-Anpassungen, verschobene Meetings, 
+            <p>Permanente Erreichbarkeit für Last-Minute-Anpassungen, verschobene Meetings,
                veränderte Sicherheitsrouten und Side Events in Davos & Klosters.</p>
           </div>
         </div>
@@ -467,7 +435,7 @@
           </span>
           <div>
             <h3>Optimierte Transfers Zürich Airport → Davos</h3>
-            <p>Nonstop Transfers von ZRH, Privatjet-Terminal & GAC nach Davos. 
+            <p>Nonstop Transfers von ZRH, Privatjet-Terminal & GAC nach Davos.
                2 Stunden Fahrtzeit, Meet & Greet, Flight-Tracking, Winterroutenplanung.</p>
           </div>
         </div>
@@ -476,15 +444,14 @@
 
       <!-- RIGHT IMAGE -->
       <div class="ct-wef-right" data-aos="fade-left">
-        <img src="img/services/wefbild1.webp" width="1536" height="1536" loading="lazy" decoding="async" alt="WEF Davos 2027 Chauffeurservice von Veloura Transfers">
+        <img src="img/services/wefbild1.webp" loading="lazy" decoding="async" alt="WEF Davos 2027 Chauffeurservice von Veloura Transfers" width="1536" height="1536" srcset="img/services/wefbild1-480.webp 480w, img/services/wefbild1-960.webp 960w, img/services/wefbild1.webp 1536w" sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 700px">
       </div>
 
     </div>
 
 <div class="ct-wef-endcta" data-aos="fade-up">
-  <a href="servkontakt.html" class="ct-wef-endbtn">Jetzt Chauffeur anfragen</a>
+  <a href="servkontakt" class="ct-wef-endbtn">Jetzt Chauffeur anfragen</a>
 </div>
-
 
   </div>
 </section>
@@ -496,7 +463,7 @@
     <h2>Unsere Premium-Flotte</h2>
     <div class="underline"></div>
     <p>
-      Luxus, Komfort und Stil – entdecken Sie unsere exklusiven Mercedes-Modelle 
+      Luxus, Komfort und Stil – entdecken Sie unsere exklusiven Mercedes-Modelle
       für Business, Events und private Transfers.
     </p>
   </div>
@@ -510,7 +477,7 @@
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sklass.webp" width="1206" height="783" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sklass-480.webp 480w, img/limousinetransfersimg/sklass-960.webp 960w, img/limousinetransfersimg/sklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz S-Klasse</h4>
             <p>Pure Eleganz für höchste Ansprüche – ideal für VIP-Transfers, Geschäftsreisen und exklusive Auftritte.</p>
@@ -519,7 +486,7 @@
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sclassnew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sclassnew.webp" width="1440" height="1920" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sclassnew-480.webp 480w, img/limousinetransfersimg/sclassnew-960.webp 960w, img/limousinetransfersimg/sclassnew.webp 1440w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz S-Klasse 2024</h4>
             <p>Modernste Technologie, höchster Komfort und ein ruhigeres Fahrgefühl.</p>
@@ -528,7 +495,7 @@
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/benz-e-class.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/benz-e-class.webp" width="700" height="374" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/benz-e-class-480.webp 480w, img/limousinetransfersimg/benz-e-class.webp 700w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz E-Klasse</h4>
             <p>Die perfekte Mischung aus Komfort, Leistung und Stil – für Business-Fahrten.</p>
@@ -537,7 +504,7 @@
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/vklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/vklass.webp" width="1206" height="631" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/vklass-480.webp 480w, img/limousinetransfersimg/vklass-960.webp 960w, img/limousinetransfersimg/vklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz V-Klasse</h4>
             <p>Luxuriös und geräumig – ideal für Familien, Gruppen oder Airport-Shuttles.</p>
@@ -546,7 +513,7 @@
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinter.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinter.webp" width="1206" height="770" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinter-480.webp 480w, img/limousinetransfersimg/sprinter-960.webp 960w, img/limousinetransfersimg/sprinter.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz Sprinter</h4>
             <p>Maximaler Platz und Komfort – perfekt für Events und grössere Gruppen.</p>
@@ -555,7 +522,7 @@
 
         <!-- 6 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinternew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinternew.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinternew-480.webp 480w, img/limousinetransfersimg/sprinternew-960.webp 960w, img/limousinetransfersimg/sprinternew.webp 1600w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz Sprinter Executive 2024</h4>
             <p>Neuster Innenraum, Ledersitze und WLAN – Premiumqualität auf höchstem Niveau.</p>
@@ -591,7 +558,7 @@
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/vito.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/vito.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
            <h4>Mercedes-Benz Vito</h4>
            <p>Ideal für Gruppen oder Familien – geräumig, bequem und trotzdem budgetfreundlich.</p>
@@ -600,7 +567,7 @@
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/reanultmaster.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/reanultmaster.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Renault Master</h4>
             <p>Praktischer und grosszügiger Transporter – perfekt für grössere Gruppen, Events oder Gepäcktransporte.</p>
@@ -609,7 +576,7 @@
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/stariawhite.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/stariawhite.webp" width="612" height="408" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Hyundai Staria</h4>
             <p>Elegantes Design trifft auf Funktionalität – Platz für bis zu 7 Personen und Gepäck.</p>
@@ -618,7 +585,7 @@
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/bklass.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/bklass.webp" width="1000" height="900" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz B-Klasse</h4>
             <p>Die clevere Wahl für Alleinreisende oder Paare – kompakt, komfortabel und effizient.</p>
@@ -627,7 +594,7 @@
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/eklasstransp.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/eklasstransp.webp" width="1000" height="750" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz E-Klasse</h4>
             <p>Business-Class Komfort zum fairen Preis – stilvoll, ruhig und zuverlässig für Ihre Transfers.</p>
@@ -642,12 +609,12 @@
   </div>
 
   <p class="eco-note" data-aos="fade-up">
-    Unsere <strong>Economy-Fahrzeuge</strong> bieten dieselbe Pünktlichkeit und Qualität wie unsere Limousinen,  
+    Unsere <strong>Economy-Fahrzeuge</strong> bieten dieselbe Pünktlichkeit und Qualität wie unsere Limousinen,
     nur zu einem <strong>günstigeren Preis</strong> – perfekt für Geschäftsreisende, Familien und alle, die klug sparen wollen.
   </p>
 
    <div class="ct-cta-actions">
-      <a href="servkontakt.html" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
+      <a href="servkontakt" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">WhatsApp</a>
     </div>
 
@@ -704,7 +671,6 @@ initCarSlider("carPrev", "carNext", ".premium-track");
 initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 </script>
 
-
 <!-- WEF CHAUFFEURSERVICES – 2x2 GRID -->
 <section class="ct-wef-services-grid">
   <div class="ct-wef-services-grid-container">
@@ -713,7 +679,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     <span class="ct-zrh-line"></span>
 
     <p class="ct-servicesg-intro" data-aos="fade-up">
-      Unsere Chauffeurleistungen wurden speziell für das WEF entwickelt – präzise, diskret und 
+      Unsere Chauffeurleistungen wurden speziell für das WEF entwickelt – präzise, diskret und
       perfekt abgestimmt auf Delegationen, CEOs, Ministerien und Corporate Teams.
     </p>
 
@@ -794,7 +760,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
     </p>
 
     <div class="ct-cta-actions">
-      <a href="servkontakt.html" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
+      <a href="servkontakt" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">WhatsApp</a>
     </div>
 
@@ -813,9 +779,9 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
     <span class="ct-zrh-line" data-aos="fade-down" data-aos-duration="700" data-aos-delay="80"></span>
 
     <p class="ct-wef-info-intro" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
-      Während des World Economic Forum gelten in Davos strenge Sicherheitsregeln, 
-      spezielle Zugangszonen sowie eingeschränkte Routen.  
-      Dieser Überblick hilft Ihnen, die wichtigsten Regelungen und Akkreditierungen 
+      Während des World Economic Forum gelten in Davos strenge Sicherheitsregeln,
+      spezielle Zugangszonen sowie eingeschränkte Routen.
+      Dieser Überblick hilft Ihnen, die wichtigsten Regelungen und Akkreditierungen
       (AA, AB, Hotel-Badges, Red Zone) zu verstehen – damit Ihr Transfer reibungslos verläuft.
     </p>
 
@@ -829,7 +795,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="80">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            Mit Hotel-Stickern und Fahrer-Badges können unsere Chauffeure gesicherte Hotels wie 
+            Mit Hotel-Stickern und Fahrer-Badges können unsere Chauffeure gesicherte Hotels wie
             <strong>AlpenGold</strong> und <strong>Belvédère Steigenberger</strong> anfahren.
           </p>
         </div>
@@ -837,8 +803,8 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="140">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            Mit Hotel-Badges kann die <strong>Promenade 101</strong> (The Loft / Migros Supermarkt) 
-            passiert werden. Von der Migros-Garage sind das 
+            Mit Hotel-Badges kann die <strong>Promenade 101</strong> (The Loft / Migros Supermarkt)
+            passiert werden. Von der Migros-Garage sind das
             <strong>Hilton Garden Inn</strong> und das <strong>Kongress Hotel</strong> erreichbar.
           </p>
         </div>
@@ -846,7 +812,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="200">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            Hotel-Sticker und Fahrer-Badges erlauben <strong>keinen Zugang</strong> zur 
+            Hotel-Sticker und Fahrer-Badges erlauben <strong>keinen Zugang</strong> zur
             <strong>Restricted Access Zone (Red Zone)</strong>.
           </p>
         </div>
@@ -854,8 +820,8 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="260">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            Die Red Zone umfasst u. a. <strong>Hertistrasse</strong>, die abgesperrte Promenade beim 
-            <strong>Congress Center</strong>, das <strong>Kongress Hotel</strong> und alle 
+            Die Red Zone umfasst u. a. <strong>Hertistrasse</strong>, die abgesperrte Promenade beim
+            <strong>Congress Center</strong>, das <strong>Kongress Hotel</strong> und alle
             Eingänge des <strong>Congress Centre</strong>.
           </p>
         </div>
@@ -863,8 +829,8 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="320">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            Für Fahrten in die Red Zone benötigen Gäste <strong>AA</strong>- oder 
-            <strong>AB-Sticker</strong> – diese müssen <strong>vom Kunden direkt beim WEF</strong> 
+            Für Fahrten in die Red Zone benötigen Gäste <strong>AA</strong>- oder
+            <strong>AB-Sticker</strong> – diese müssen <strong>vom Kunden direkt beim WEF</strong>
             beantragt werden.
           </p>
         </div>
@@ -872,7 +838,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="380">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            <strong>AA-Sticker</strong> (für Regierungsdelegationen) bieten den höchsten Zugang, 
+            <strong>AA-Sticker</strong> (für Regierungsdelegationen) bieten den höchsten Zugang,
             inklusive <strong>Hertistrasse</strong> und <strong>Kurpark-Tunnel</strong> zum Congress Center.
           </p>
         </div>
@@ -894,7 +860,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="80">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            In offiziellen Wartezonen müssen Fahrer <strong>im Fahrzeug bleiben</strong> 
+            In offiziellen Wartezonen müssen Fahrer <strong>im Fahrzeug bleiben</strong>
             und der Motor muss ausgeschaltet sein.
           </p>
         </div>
@@ -902,7 +868,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="140">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            Hotel-Badges erlauben nur <strong>Absetzen & Abholen</strong> – 
+            Hotel-Badges erlauben nur <strong>Absetzen & Abholen</strong> –
             Fahrer dürfen nicht parken oder Gäste in der Lobby abholen.
           </p>
         </div>
@@ -910,7 +876,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="200">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            Wenn Gäste nicht rechtzeitig bereitstehen, müssen Chauffeure 
+            Wenn Gäste nicht rechtzeitig bereitstehen, müssen Chauffeure
             <strong>erneut die Hotelschleife fahren</strong>, was während des WEF länger dauern kann.
           </p>
         </div>
@@ -918,7 +884,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
         <div class="ct-info-item" data-aos="fade-up" data-aos-delay="260">
           <span class="ct-check"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
           <p>
-            Fahrzeuge ohne Akkreditierung müssen Gäste <strong>weiter entfernt</strong> 
+            Fahrzeuge ohne Akkreditierung müssen Gäste <strong>weiter entfernt</strong>
             vom Congress Center oder anderen WEF-Bereichen absetzen.
           </p>
         </div>
@@ -928,7 +894,6 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
     </div>
   </div>
 </section>
-
 
 <section class="faq" id="faq" data-aos="fade-up" data-aos-duration="700">
   <div class="faq-wrap">
@@ -942,9 +907,9 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       <details data-aos="fade-up" data-aos-delay="100">
         <summary>Benötige ich eine AA- oder AB-Akkreditierung für das Congress Center?</summary>
         <p>
-          Ja. Der Zugang zur Red Zone und zum Congress Center ist ausschließlich mit 
-          <strong>AA</strong>- oder <strong>AB-Stickern</strong> möglich.  
-          Diese müssen direkt vom World Economic Forum beantragt werden – wir können sie 
+          Ja. Der Zugang zur Red Zone und zum Congress Center ist ausschließlich mit
+          <strong>AA</strong>- oder <strong>AB-Stickern</strong> möglich.
+          Diese müssen direkt vom World Economic Forum beantragt werden – wir können sie
           nicht im Namen des Gastes ausstellen.
         </p>
       </details>
@@ -953,8 +918,8 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       <details data-aos="fade-up" data-aos-delay="180">
         <summary>Können Sie mich ohne Akkreditierung nahe am Congress Center absetzen?</summary>
         <p>
-          Ohne Zutrittssticker dürfen Fahrzeuge die Red Zone nicht befahren.  
-          In diesem Fall setzen wir Sie an erlaubten Punkten wie der <strong>Migros Garage</strong> 
+          Ohne Zutrittssticker dürfen Fahrzeuge die Red Zone nicht befahren.
+          In diesem Fall setzen wir Sie an erlaubten Punkten wie der <strong>Migros Garage</strong>
           oder <strong>Promenade 101</strong> ab – wenige Gehminuten vom Congress Center entfernt.
         </p>
       </details>
@@ -963,8 +928,8 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       <details data-aos="fade-up" data-aos-delay="260">
         <summary>Wie lange dauert der Transfer vom Flughafen Zürich nach Davos während des WEF?</summary>
         <p>
-          Die reguläre Fahrzeit beträgt ca. <strong>2 Stunden</strong>.  
-          Während des WEF können aufgrund von Sicherheitskontrollen, Wetter und Sperrungen 
+          Die reguläre Fahrzeit beträgt ca. <strong>2 Stunden</strong>.
+          Während des WEF können aufgrund von Sicherheitskontrollen, Wetter und Sperrungen
           Verzögerungen entstehen. Unsere Chauffeure wählen stets die schnellste verfügbare Route.
         </p>
       </details>
@@ -973,8 +938,8 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       <details data-aos="fade-up" data-aos-delay="340">
         <summary>Welche Fahrzeuge empfehlen Sie für das WEF?</summary>
         <p>
-          Für das World Economic Forum empfehlen wir winterfeste Fahrzeuge wie 
-          <strong>Mercedes S-Klasse, V-Klasse, GLS, GLE, BMW X7</strong> sowie 
+          Für das World Economic Forum empfehlen wir winterfeste Fahrzeuge wie
+          <strong>Mercedes S-Klasse, V-Klasse, GLS, GLE, BMW X7</strong> sowie
           <strong>Sprinter</strong> für größere Delegationen – alle mit 4MATIC und Winterpaket.
         </p>
       </details>
@@ -983,8 +948,8 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       <details data-aos="fade-up" data-aos-delay="420">
         <summary>Wie funktioniert die Abholung im Privatjet-Terminal (GAC)?</summary>
         <p>
-          Ihr Chauffeur empfängt Sie direkt im <strong>GAC / General Aviation Center</strong>.  
-          Wir bieten Flight-Tracking, persönliche Betreuung und schnellen Zugang zum Fahrzeug, 
+          Ihr Chauffeur empfängt Sie direkt im <strong>GAC / General Aviation Center</strong>.
+          Wir bieten Flight-Tracking, persönliche Betreuung und schnellen Zugang zum Fahrzeug,
           ohne Wartezeiten oder Umwege.
         </p>
       </details>
@@ -993,7 +958,7 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       <details data-aos="fade-up" data-aos-delay="500">
         <summary>Bieten Sie auch Nachtfahrten und flexible Chauffeure während des WEF?</summary>
         <p>
-          Ja. Während des WEF bieten wir einen <strong>24/7 Chauffeurservice</strong> – ideal für 
+          Ja. Während des WEF bieten wir einen <strong>24/7 Chauffeurservice</strong> – ideal für
           späte Meetings, Galas, Side Events und Private Driver Einsätze (8h / 10h / 12h).
         </p>
       </details>
@@ -1020,7 +985,6 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       </p>
     </div>
 
-
     <!-- BLOCK 1: KEY AGENDA TOPICS -->
     <div class="ct-wef-master-block" data-aos="fade-up" data-aos-delay="100">
 
@@ -1042,7 +1006,6 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
 
     </div>
 
-
     <!-- BLOCK 2: TARGET GROUPS -->
     <div class="ct-wef-master-block" data-aos="fade-up" data-aos-delay="150">
 
@@ -1062,7 +1025,6 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
 
     </div>
 
-
     <!-- BLOCK 3: DAVOS & CONGRESS CENTER -->
     <div class="ct-wef-master-block" data-aos="fade-up" data-aos-delay="200">
 
@@ -1080,7 +1042,6 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       </ul>
 
     </div>
-
 
     <!-- BLOCK 4: TRAVEL -->
     <div class="ct-wef-master-block" data-aos="fade-up" data-aos-delay="250">
@@ -1101,7 +1062,6 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
 
     </div>
 
-
     <!-- BLOCK 5: HOTELS / HOSPITALITY -->
     <div class="ct-wef-master-block" data-aos="fade-up" data-aos-delay="300">
 
@@ -1119,7 +1079,6 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
       </ul>
 
     </div>
-
 
     <!-- BLOCK 6: MEDIA -->
     <div class="ct-wef-master-block" data-aos="fade-up" data-aos-delay="350">
@@ -1143,25 +1102,68 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
 
 </section>
 
-
   <!-- Footer -->
-<div id="footer"></div>
+<div id="footer">
+<footer class="site-footer">
+  <div class="footer-wrap">
+
+    <div class="footer-about">
+      <h4>Über uns</h4>
+      <p>
+        Veloura Transfers steht für exklusive Chauffeurdienste in der Schweiz.
+        Wir bieten stilvolle, sichere und zuverlässige Transfers für Geschäfts-
+        und Privatkunden – von der Limousine bis zur V-Klasse.
+      </p>
+      <div class="footer-legal">
+        <a href="impressum">Impressum</a> |
+        <a href="datenschutz">Datenschutz</a>
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#service">Services</a></li>
+        <li><a href="/#limousinecars">Flotte</a></li>
+        <li><a href="ueberuns">Über uns</a></li>
+        <li><a href="kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Kontakt</h4>
+      <p><a href="tel:+41793288007">+41 79 328 80 07</a></p>
+      <p><a href="mailto:info@velouratransfers.ch">info@velouratransfers.ch</a></p>
+    </div>
+
+    <div class="footer-socials">
+      <h4>Folgen Sie uns</h4>
+
+      <a href="https://www.facebook.com/profile.php?id=61584325977990" aria-label="Facebook">
+        <svg viewBox="0 0 24 24">
+          <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5a3.5 3.5 0 0 1 3.8-3.9 15.6 15.6 0 0 1 2.2.2v2.5h-1.3c-1.3 0-1.7.8-1.7 1.6V12h3l-.5 3h-2.5v7A10 10 0 0 0 22 12Z"/>
+        </svg>
+      </a>
+
+      <a href="https://www.instagram.com/velouratransfers" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+          <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm6.5-.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Veloura Transfers. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+</div>
 
 <script src="footer.js"></script>
-<script>
-  // Footer laden
-  fetch("footer_de.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("footer").innerHTML = html;
-    });
-</script>
 
-
-
-
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="/assets/vendor/aos-2.3.4.js"></script>
 <script>
   AOS.init({
     once: true,          // Animation nur einmal
@@ -1170,4 +1172,6 @@ Diskret, pünktlich, winterfest und rund um die Uhr verfügbar.
   });
 </script>
 
+<script src="navbar.js"></script>
+<script>initNavbar();</script>
 </body>

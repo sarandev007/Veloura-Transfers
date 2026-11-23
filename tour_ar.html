@@ -49,18 +49,10 @@
   <meta name="author" content="Veloura Transfers" />
   <meta name="theme-color" content="#c7a347" />
 
-
   <!-- ==========================================
        🔗 Canonical + hreflang (4 لغات)
   =========================================== -->
-  <link rel="canonical" href="https://www.velouratransfers.ch/tour_ar.html" />
-
-  <link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/tour.html" />
-  <link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/tour_en.html" />
-  <link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/tour_id.html" />
-  <link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/tour_ar.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/tour.html" />
-
+  <link rel="canonical" href="https://www.velouratransfers.ch/tour_ar" />
 
   <!-- ==========================================
        📣 OPEN GRAPH — فيسبوك / واتساب / إنستغرام / لينكدإن
@@ -68,12 +60,11 @@
   <meta property="og:title" content="جولات سياحية خاصة في سويسرا – Chauffeur فاخر" />
   <meta property="og:description" content="استكشف سويسرا بجولات خاصة فاخرة إلى زيورخ، لوزيرن، إنترلاكن، زيرمات، يونغفرايوخ والمزيد." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.velouratransfers.ch/tour_ar.html" />
+  <meta property="og:url" content="https://www.velouratransfers.ch/tour_ar" />
   <meta property="og:image" content="https://www.velouratransfers.ch/img/index/sightseeing.webp" />
   <meta property="og:image:alt" content="Veloura Transfers – جولات سويسرا الخاصة" />
   <meta property="og:site_name" content="Veloura Transfers" />
-  <meta property="og:locale" content="ar_AR" />
-
+  <meta property="og:locale" content="ar_CH" />
 
   <!-- ==========================================
        🐦 بطاقات تويتر
@@ -84,7 +75,6 @@
   <meta name="twitter:image" content="https://www.velouratransfers.ch/img/index/sightseeing.webp" />
   <meta name="twitter:image:alt" content="Veloura Transfers – Swiss Private Tours" />
 
-
   <!-- ==========================================
        ⚡ تحسين الأداء
   =========================================== -->
@@ -94,310 +84,295 @@
 
   <link rel="stylesheet" href="general.css" />
   <link rel="stylesheet" href="tour.css" />
-  <link rel="preconnect" href="https://unpkg.com" crossorigin />
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
+<link rel="stylesheet" href="/assets/vendor/aos-2.3.4.css" />
 
   <!-- ==========================================
        📘 LocalBusiness Schema — تعزيز SEO
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Veloura Transfers",
-    "@id": "https://www.velouratransfers.ch/",
-    "url": "https://www.velouratransfers.ch/",
-    "image": "https://www.velouratransfers.ch/img/index/sightseeing.webp",
-    "telephone": "+41 79 328 80 07",
-    "email": "info@velouratransfers.ch",
-    "priceRange": "CHF 80 - 1200",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Flurstrasse 10",
-      "addressLocality": "Kloten",
-      "postalCode": "8302",
-      "addressCountry": "CH"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 47.44870,
-      "longitude": 8.58325
-    },
-    "openingHours": "Mo-Su 00:00-23:59",
-    "sameAs": [
-      "https://www.instagram.com/velouratransfers",
-      "https://www.facebook.com/velouratransfers"
-    ]
-  }
-  </script>
-
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Veloura Transfers",
+  "@id": "https://www.velouratransfers.ch/#business",
+  "url": "https://www.velouratransfers.ch/",
+  "image": "https://www.velouratransfers.ch/img/index/sightseeing.webp",
+  "telephone": "+41 79 328 80 07",
+  "email": "info@velouratransfers.ch",
+  "priceRange": "CHF 80 - 1200",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Flurstrasse 10",
+    "addressLocality": "Kloten",
+    "postalCode": "8302",
+    "addressCountry": "CH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.4487,
+    "longitude": 8.58325
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "sameAs": [
+    "https://www.instagram.com/velouratransfers",
+    "https://www.facebook.com/profile.php?id=61584325977990"
+  ]
+}
+</script>
 
   <!-- ==========================================
        🚘 Schema TouristTrip — جولات سياحية خاصة
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "TouristTrip",
-    "name": "Veloura Transfers – جولات سياحية خاصة في سويسرا",
-    "touristType": [
-      "جولة خاصة",
-      "جولة فاخرة",
-      "جولة عائلية",
-      "جولة للمجموعات",
-      "جولة مع سائق خاص"
-    ],
-    "itinerary": [
-      "جولة زيورخ",
-      "جولة لوزيرن والبحيرة",
-      "جولة إنترلاكن & يونغفرايوخ",
-      "جولة زيرمات & ماترهورن",
-      "جولة شلالات الراين",
-      "جولة برن",
-      "جولة جنيف & مونترو"
-    ],
-    "@type": "LimousineService",
-    "serviceType": [
-      "جولات سياحية خاصة في سويسرا",
-      "جولة سياحية مع سائق",
-      "جولة زيورخ الخاصة",
-      "جولة لوزيرن الخاصة",
-      "جولة إنترلاكن & يونغفرايوخ",
-      "جولة زيرمات الخاصة",
-      "جولة شلالات الراين الخاصة"
-    ],
-    "areaServed": "Switzerland",
-    "url": "https://www.velouratransfers.ch/tour_ar.html",
-    "description": "جولات سياحية خاصة وفاخرة في سويسرا تشمل زيورخ، لوزيرن، إنترلاكن، يونغفرايوخ، زيرمات، شلالات الراين والمزيد."
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Veloura Transfers – جولات سياحية خاصة في سويسرا",
+  "touristType": [
+    "جولة خاصة",
+    "جولة فاخرة",
+    "جولة عائلية",
+    "جولة للمجموعات",
+    "جولة مع سائق خاص"
+  ],
+  "itinerary": [
+    "جولة زيورخ",
+    "جولة لوزيرن والبحيرة",
+    "جولة إنترلاكن & يونغفرايوخ",
+    "جولة زيرمات & ماترهورن",
+    "جولة شلالات الراين",
+    "جولة برن",
+    "جولة جنيف & مونترو"
+  ],
+  "serviceType": [
+    "جولات سياحية خاصة في سويسرا",
+    "جولة سياحية مع سائق",
+    "جولة زيورخ الخاصة",
+    "جولة لوزيرن الخاصة",
+    "جولة إنترلاكن & يونغفرايوخ",
+    "جولة زيرمات الخاصة",
+    "جولة شلالات الراين الخاصة"
+  ],
+  "areaServed": "Switzerland",
+  "url": "https://www.velouratransfers.ch/tour_ar",
+  "description": "جولات سياحية خاصة وفاخرة في سويسرا تشمل زيورخ، لوزيرن، إنترلاكن، يونغفرايوخ، زيرمات، شلالات الراين والمزيد.",
+  "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.velouratransfers.ch/#business",
+    "name": "Veloura Transfers",
+    "url": "https://www.velouratransfers.ch/"
   }
-  </script>
+}
+</script>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-
     {
       "@type": "Question",
-      "name": "ماذا تتضمن جولة المشاهدة الخاصة مع سائق في سويسرا؟",
+      "name": "ماذا تشمل الجولة السياحية الخاصة مع سائق في سويسرا؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "تشمل جولات المشاهدة الخاصة خدمة الاستقبال من الفندق، مسارًا مرنًا حسب رغبتك، توقفات للتصوير، مركبات فاخرة أو اقتصادية، معرفة محلية، مياه مجانية، تجربة سفر مريحة، وبرنامجًا مخصصًا بالكامل لاحتياجاتك."
+        "text": "تشمل جولاتنا السياحية الخاصة: خدمة التوصيل من الفندق، مساراً مرناً حسب رغبتكم،\n          محطات للصور، مركبات فاخرة (أسطول فاخر واقتصادي)، معرفة محلية من السائق،\n          مياه مجانية، قيادة مريحة، وخطة رحلات مخصصة بالكامل."
       }
     },
-
     {
       "@type": "Question",
-      "name": "ما أكثر جولات المشاهدة شهرة في سويسرا؟",
+      "name": "ما هي الجولات السياحية الأكثر شهرة في سويسرا؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "من أكثر الجولات طلبًا: جولة مدينة زيورخ، لوسيرن وبحيرة لوسيرن، إنترلاكن – لاوتربرونين – منطقة يونغفراو، زيرمات وماترهورن، جولة بحيرة جنيف، وشلالات الراين – شتاين أم راين. يتم تخصيص كل جولة بالكامل حسب اهتمامات الزوار."
+        "text": "من أكثر الجولات طلباً: جولة مدينة زيورخ ، لوسيرن وبحيرة لوسيرن ، إنترلاكن – لوتربرونين – منطقة يونغفراو ، زيرمات وماترهورن ، جولة بحيرة جنيف و شلالات الراين – شتاين أم راين .\n          نقوم بتخصيص كل جولة وفقاً لاهتماماتكم."
       }
     },
-
     {
       "@type": "Question",
-      "name": "هل يمكننا اختيار التوقفات والأماكن في جولة المشاهدة؟",
+      "name": "هل يمكننا اختيار محطات التوقف والأماكن خلال الجولة؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نعم. يمكن تخصيص كل جولة خاصة بالكامل حسب رغباتكم، بما في ذلك المطاعم، نقاط المشاهدة، البحيرات، القرى، المتاحف أو التوقفات المفاجئة للتصوير."
+        "text": "نعم. يمكن تخصيص كل جولة بالكامل – بما في ذلك المطاعم، نقاط الإطلالة،\n          البحيرات، القرى، المتاحف أو محطات التصوير العفوية."
       }
     },
-
     {
       "@type": "Question",
-      "name": "كم تستغرق جولة المشاهدة الخاصة في سويسرا؟",
+      "name": "ما مدة الجولة السياحية الخاصة في سويسرا؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "تستغرق الجولات عادة بين 3 و10 ساعات. تتوفر جولات ليوم كامل، جولات متعددة الأيام، أو برامج مصممة بشكل فردي في أي وقت."
+        "text": "عادةً ما تستغرق الجولات بين 3 إلى 10 ساعات .\n          نوفر أيضاً جولات اليوم الكامل، والجولات لعدة أيام، أو برامج مخصصة بالكامل."
       }
     },
-
     {
       "@type": "Question",
-      "name": "ما المركبات الأنسب لجولات المشاهدة؟",
+      "name": "ما هي المركبات الأنسب للجولات السياحية؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "للأزواج نوصي بسيارة مرسيدس S-Class، للعائلات مرسيدس V-Class، وللمجموعات الكبيرة مرسيدس Executive Sprinter. كما تتوفر أسطول اقتصادي للضيوف الذين يبحثون عن خيارات أقل تكلفة."
+        "text": "للأزواج نوصي بسيارة مرسيدس S-Class ،\n          وللعائلات مرسيدس V-Class ،\n          وللمجموعات الأكبر سبرنتر التنفيذي .\n          كما نوفر أيضاً أسطولاً اقتصادياً للضيوف الباحثين عن خيارات أقل تكلفة."
       }
     },
-
     {
       "@type": "Question",
-      "name": "ما تكلفة جولة المشاهدة الخاصة في سويسرا؟",
+      "name": "كم تبلغ تكلفة جولة سياحية خاصة في سويسرا؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "تعتمد التكلفة على مدة الجولة، المسافة، فئة المركبة وعدد الضيوف. يتم حساب كل جولة بشكل فردي دون أي رسوم مخفية. يمكنكم الحصول على عرض سعر غير ملزم خلال دقائق."
+        "text": "تعتمد التكلفة على المدة، المسافة، فئة المركبة وعدد الضيوف .\n          يتم حساب كل جولة بشكل فردي وبدون أي رسوم مخفية.\n          يمكنكم الحصول على عرض سعر خلال دقائق."
       }
     },
-
     {
       "@type": "Question",
-      "name": "هل تُقام الجولات حتى في الطقس السيء؟",
+      "name": "هل تُقام الجولات في حال كان الطقس سيئًا؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نعم. يمكن القيام بالجولات حتى عند هطول الأمطار. وفي حالات الطقس الشديد، نقوم بتعديل المسار لضمان السلامة أو نقترح بدائل مناسبة."
+        "text": "نعم، يمكن تنفيذ كل الجولات حتى مع المطر.\n          في حال الطقس القاسي، نقوم بتعديل المسار للحفاظ على السلامة أو نقترح بدائل."
       }
     },
-
     {
       "@type": "Question",
-      "name": "هل جولات المشاهدة مناسبة للأطفال وكبار السن؟",
+      "name": "هل الجولات السياحية مناسبة للأطفال وكبار السن؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نعم. نوفر مقاعد للأطفال، مركبات سهلة الدخول والخروج لكبار السن، قيادة هادئة، مشروبات، فترات استراحة، وتوقفات مرنة مناسبة لجميع الأعمار."
+        "text": "نعم. نوفر مقاعد أطفال، مركبات سهلة الصعود، أسلوب قيادة هادئ،\n          مشروبات، فترات استراحة، ومحطات مرنة لجميع الفئات العمرية."
       }
     },
-
     {
       "@type": "Question",
-      "name": "هل يمكننا تمديد الجولة أو تعديلها أثناء الطريق؟",
+      "name": "هل يمكننا تمديد الجولة أو تعديلها أثناء الرحلة؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نعم بالتأكيد. يمكنكم تمديد مدة الجولة أو تغيير الوجهات أو إضافة أماكن جديدة طالما يسمح وقت الجولة بذلك."
+        "text": "بالتأكيد. يتمتع سائقونا بالمرونة الكاملة – يمكنكم تمديد المدة،\n          تغيير الوجهات أو إضافة محطات جديدة طالما يسمح الوقت بذلك."
       }
     },
-
     {
       "@type": "Question",
-      "name": "من أين تبدأ جولات المشاهدة؟ من الفندق أم المطار أم وسط المدينة؟",
+      "name": "من أين تنطلق الجولات؟ من الفندق أو المطار أو وسط المدينة؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "نقوم بالاستقبال من أي مكان: الفندق، مطار زيورخ/جنيف/بازل، محطة القطار، أو العنوان الخاص. تبدأ الجولة وتنتهي في المكان الذي تختارونه."
+        "text": "نقوم بالاستلام من أي مكان: الفندق، مطار زيورخ/جنيف/بازل،\n          محطة القطار أو عنوانكم الخاص.  \n          تبدأ الجولة وتنتهي في المكان الذي تختارونه."
       }
     }
-
   ]
 }
 </script>
 
-
 <link rel="stylesheet" href="footer.css" />
-</head>
 
+<link rel="stylesheet" href="/seo.css" />
+<noscript><style>[data-aos]{opacity:1!important;transform:none!important;pointer-events:auto!important}</style></noscript>
 
-<body>
-  
-<div id="navbar"></div>
-
-<script>
-  fetch("navbar_ar.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("navbar").innerHTML = html;
-
-      const script = document.createElement("script");
-      script.src = "navbar.js";
-      script.onload = () => {
-        initNavbar();
-      };
-      document.body.appendChild(script);
-    });
-</script>
-<script>
-(function() {
-
-  const bc = document.getElementById("breadcrumbs");
-  if (!bc) return;
-
-  const page = window.location.pathname.split("/").pop();
-  const lang = document.documentElement.lang || "de";
-  const rtl = lang === "ar";
-
-  const names = {
-    "index.html":       {de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"},
-    "index_en.html":    {en:"Home"},
-    "index_id.html":    {id:"Beranda"},
-    "index_ar.html":    {ar:"الرئيسية"},
-
-    "ueberuns.html":    {de:"Über uns", en:"About us", id:"Tentang kami", ar:"معلومات عنا"},
-    "kontakt.html":     {de:"Kontakt", en:"Contact", id:"Kontak", ar:"اتصل بنا"},
-    "ski.html":         {de:"Ski Transfers", en:"Ski Transfers", id:"Transfer Ski", ar:"نقل التزلج"},
-    "tour.html":        {de:"Sightseeing", en:"Tours", id:"Wisata", ar:"جولات"},
-    "vip.html":         {de:"VIP Chauffeur", en:"VIP Chauffeur", id:"Sopir VIP", ar:"سائق VIP"},
-    "wef.html":         {de:"WEF Davos", en:"WEF Davos", id:"WEF Davos", ar:"WEF دافوس"},
-    "event.html":       {de:"Event Transfers", en:"Event Transfers", id:"Transfer Acara", ar:"نقل الفعاليات"},
-    "hotel-airport-luggage-transfers.html": {
-      de:"Hotel–Airport", en:"Hotel–Airport", id:"Hotel–Bandara", ar:"الفندق – المطار"
-    }
-  };
-
-  function t(file) {
-    return names[file]?.[lang] || file;
-  }
-
-  const home = {
-    de:"index.html",
-    en:"index_en.html",
-    id:"index_id.html",
-    ar:"index_ar.html"
-  }[lang];
-
-  const homeName = {
-    de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"
-  }[lang];
-
-  // Breadcrumb HTML
-  bc.innerHTML = `
-    <a href="${home}">${homeName}</a>
-    <span>${rtl ? "‹" : "›"}</span>
-    <span>${t(page)}</span>
-  `;
-
-  // Breadcrumb Schema
-  const schema = {
-    "@context": "https://schema.org",
+<link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/tour" />
+<link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/tour_ar" />
+<link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/tour_en" />
+<link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/tour_id" />
+<link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/tour" />
+<script type="application/ld+json" data-seo="page">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.velouratransfers.ch/tour_ar#webpage",
+  "url": "https://www.velouratransfers.ch/tour_ar",
+  "name": "جولات سياحية خاصة في جميع أنحاء سويسرا",
+  "description": "جولات سياحية خاصة في سويسرا مع سائق خاص. زيورخ، لوزيرن، إنترلاكن، يونغفرايوخ، زيرمات وشلالات الراين. جولات فاخرة ومخصصة بالكامل.",
+  "inLanguage": "ar",
+  "isPartOf": {
+    "@id": "https://www.velouratransfers.ch/#website"
+  },
+  "breadcrumb": {
     "@type": "BreadcrumbList",
+    "@id": "https://www.velouratransfers.ch/tour_ar#breadcrumbs",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "item": {
-          "@id": window.location.origin + "/" + home,
-          "name": homeName
-        }
+        "name": "الرئيسية",
+        "item": "https://www.velouratransfers.ch/index_ar"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "item": {
-          "@id": window.location.href,
-          "name": t(page)
-        }
+        "name": "جولات سياحية خاصة في جميع أنحاء سويسرا",
+        "item": "https://www.velouratransfers.ch/tour_ar"
       }
     ]
-  };
-
-  const s = document.createElement("script");
-  s.type = "application/ld+json";
-  s.textContent = JSON.stringify(schema);
-  document.head.appendChild(s);
-
-})();
+  }
+}
 </script>
+</head>
+
+<body>
+
+<div id="navbar">
+<!-- ============ NAVBAR ============ -->
+<header class="ct-header">
+  <div class="ct-nav-container">
+
+    <!-- LOGO -->
+    <div class="ct-logo">
+      <a href="index_ar">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="شعار كراون ترانسفيرز – خدمة سائق فاخرة في سويسرا" width="600" height="135">
+      </a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="ct-navbar" id="primary-navigation" aria-label="التنقل الرئيسي">
+      <ul>
+
+        <li><a href="index_ar">الرئيسية</a></li>
+
+        <!-- SERVICES DROPDOWN -->
+        <li class="ct-dropdown">
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">الخدمات ▾</button>
+
+          <div class="ct-dropdown-menu" id="services-menu">
+            <a href="hotel-airport-luggage-transfers_ar">خدمات التوصيل إلى الفندق والمطار</a>
+            <a href="wef_ar">خدمة نقل WEF دافوس 2027</a>
+            <a href="vip_ar">خدمة سائق لرجال الأعمال وكبار الشخصيات</a>
+            <a href="event_ar">خدمات النقل للفعاليات والمجموعات</a>
+            <a href="ski_ar">خدمات التوصيل لمنتجعات التزلج</a>
+            <a href="tour_ar">جولات سياحية حصرية</a>
+          </div>
+        </li>
+
+        <li><a href="index_ar#limousinecars">الأسطول</a></li>
+        <li><a href="ueberuns_ar">من نحن</a></li>
+        <li><a href="kontakt_ar">اتصل بنا</a></li>
+
+        <!-- LANGUAGE SWITCH -->
+        <li class="ct-lang"><a href="https://www.velouratransfers.ch/tour" hreflang="de" lang="de">DE</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/tour_en" hreflang="en" lang="en">EN</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/tour_id" hreflang="id" lang="id">ID</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/tour_ar" hreflang="ar" lang="ar" aria-current="page">AR</a></li>
+
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <button type="button" class="ct-hamburger" aria-label="فتح قائمة التنقل" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+</header>
+</div>
+<nav class="seo-breadcrumbs" aria-label="مسار التنقل"><a href="https://www.velouratransfers.ch/index_ar">الرئيسية</a><span aria-hidden="true"> / </span><span aria-current="page">جولات سياحية خاصة في جميع أنحاء سويسرا</span></nav>
 
 <!-- HERO -->
 <section class="a2-hero" data-aos="fade-up" lang="ar" dir="rtl">
-  <img class="a2-hero-bg" src="img/index/sightseeing.webp" width="3648" height="3648" fetchpriority="high" decoding="async" alt="Veloura Transfers – جولات سياحية" >
+  <img class="a2-hero-bg" src="img/index/sightseeing.webp" fetchpriority="high" decoding="async" alt="Veloura Transfers – جولات سياحية"  width="1920" height="1920" srcset="img/index/sightseeing-480.webp 480w, img/index/sightseeing-960.webp 960w, img/index/sightseeing.webp 1920w" sizes="100vw">
   <div class="a2-hero-glass" data-aos="zoom-in" data-aos-delay="120">
 
     <h1>جولات سياحية خاصة في جميع أنحاء سويسرا</h1>
 
     <p>
-      رحلات يومية فاخرة إلى أجمل وجهات سويسرا – مخططة بشكل فردي، ومريحة بسائق خاص، 
+      رحلات يومية فاخرة إلى أجمل وجهات سويسرا – مخططة بشكل فردي، ومريحة بسائق خاص،
       ومنظمة بدقة لتجربة سفر استثنائية.
     </p>
 
     <div class="a2-hero-actions">
-      <a href="servkontakt_ar.html" class="a2-btn a2-btn-gold">احجز الآن</a>
-      <a href="kontakt_ar.html" class="a2-btn a2-btn-ghost">اتصل بنا</a>
+      <a href="servkontakt_ar" class="a2-btn a2-btn-gold">احجز الآن</a>
+      <a href="kontakt_ar" class="a2-btn a2-btn-ghost">اتصل بنا</a>
     </div>
 
   </div>
 </section>
-
 
 <!-- ================================
      👑 Veloura Transfers – SERVICE SLIDER
@@ -416,82 +391,82 @@
 
   <!-- 1 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/zurich.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/zurich.webp" width="720" height="480" alt="" loading="lazy" decoding="async">
     <h3>زيورخ – جولة أبرز معالم المدينة</h3>
     <p>المدينة القديمة، بحيرة زيورخ، شارع بانهوف، وهضبة ليندنهوف.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 2 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/luzern.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/luzern.webp" width="1400" height="928" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/luzern-480.webp 480w, img/sightseeing/luzern-960.webp 960w, img/sightseeing/luzern.webp 1400w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>لوسيرن وبحيرة لوسيرن</h3>
     <p>جسر كابيل، المدينة القديمة، نصب الأسد، وإطلالات البحيرة الساحرة.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 3 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/interlaken.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/interlaken.webp" width="1920" height="1279" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/interlaken-480.webp 480w, img/sightseeing/interlaken-960.webp 960w, img/sightseeing/interlaken.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>إنترلاكن ويونغفرايوخ</h3>
     <p>Top of Europe: وادي لوتربرونين وقمة يونغفرايوخ.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 4 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/matterhorn.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/matterhorn.webp" width="1199" height="800" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/matterhorn-480.webp 480w, img/sightseeing/matterhorn-960.webp 960w, img/sightseeing/matterhorn.webp 1199w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>زيرمات وماترهورن</h3>
     <p>رحلة فاخرة إلى جبل ماترهورن الشهير وبلدة زيرمات الخالية من السيارات.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 5 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/rheinfall.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/rheinfall.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/rheinfall-480.webp 480w, img/sightseeing/rheinfall-960.webp 960w, img/sightseeing/rheinfall.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>شلالات الراين – شافهوزن</h3>
     <p>أكبر شلال في أوروبا – منظر طبيعي مذهل.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 6 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/bern.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/bern.webp" width="1200" height="800" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/bern-480.webp 480w, img/sightseeing/bern-960.webp 960w, img/sightseeing/bern.webp 1200w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>برن – المدينة القديمة (اليونسكو)</h3>
     <p>القصر الاتحادي، برج الساعة، والأروقة التاريخية.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 7 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/basel.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/basel.webp" width="1280" height="720" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/basel-480.webp 480w, img/sightseeing/basel-960.webp 960w, img/sightseeing/basel.webp 1280w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>بازل – الثقافة والعمارة</h3>
     <p>المدينة القديمة، متحف الفن، وممشى نهر الراين.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 8 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/montreux.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/montreux.webp" width="1300" height="700" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/montreux-480.webp 480w, img/sightseeing/montreux-960.webp 960w, img/sightseeing/montreux.webp 1300w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>بحيرة جنيف – منترو وقصر شيلون</h3>
     <p>الريفيرا السويسرية: لافو، منترو، وقصر شيلون.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 9 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/appenzell.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/appenzell.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/appenzell-480.webp 480w, img/sightseeing/appenzell-960.webp 960w, img/sightseeing/appenzell.webp 1920w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>أبّنزل وجبل سانتيس</h3>
     <p>تقاليد سويسرية وإطلالات 360° من جبل سانتيس.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
   <!-- 10 -->
   <article class="svc-card">
-    <div class="svc-img" style="background-image:url('img/sightseeing/grindelwald.webp');"></div>
+    <img class="svc-img" src="img/sightseeing/grindelwald.webp" width="1024" height="576" alt="" loading="lazy" decoding="async" srcset="img/sightseeing/grindelwald-480.webp 480w, img/sightseeing/grindelwald-960.webp 960w, img/sightseeing/grindelwald.webp 1024w" sizes="(max-width: 700px) 80vw, 360px">
     <h3>غرنديلفالد – فيرست وأيغر</h3>
     <p>أيغر، مونخ ويونغفراو – أروع بانوراما للجبال.</p>
-    <a href="servkontakt_ar.html" class="svc-btn">احجز الآن</a>
+    <a href="servkontakt_ar" class="svc-btn">احجز الآن</a>
   </article>
 
       </div>
@@ -579,8 +554,6 @@ next.addEventListener("click", slideNext);
 prev.addEventListener("click", slidePrev);
 </script>
 
-
-
 <!-- WHY SIGHTSEEING -->
 <section class="ct-sightbenefits" data-aos="fade-up" lang="ar" dir="rtl">
 
@@ -591,8 +564,8 @@ prev.addEventListener("click", slidePrev);
       <span class="ct-sb-goldline"></span>
 
       <p>
-        جولات سياحية خاصة، مرنة وفاخرة – مثالية للضيوف الذين يرغبون في 
-        اكتشاف سويسرا بأعلى مستوى من الراحة والجودة. يتمتع سائقونا بخبرة محلية 
+        جولات سياحية خاصة، مرنة وفاخرة – مثالية للضيوف الذين يرغبون في
+        اكتشاف سويسرا بأعلى مستوى من الراحة والجودة. يتمتع سائقونا بخبرة محلية
         ممتازة ويقدمون راحة مميزة ومرونة كاملة.
       </p>
     </div>
@@ -653,7 +626,6 @@ prev.addEventListener("click", slidePrev);
   </div>
 </section>
 
-
 <!-- PRICE SECTION -->
 <section class="ct-price-elegant" lang="ar" dir="rtl">
   <div class="ct-price-elegant-inner">
@@ -698,10 +670,9 @@ prev.addEventListener("click", slidePrev);
   </div>
 
   <div class="ct-price-cta">
-    <a href="servkontakt_ar.html" class="ct-price-btn">إرسال الطلب</a>
+    <a href="servkontakt_ar" class="ct-price-btn">إرسال الطلب</a>
   </div>
 </section>
-
 
 <!-- ================================
    👑 LUXURY CARS SECTION (ARABIC + RTL)
@@ -756,7 +727,6 @@ prev.addEventListener("click", slidePrev);
   }
 </style>
 
-
 <!-- 🚘 LUXUSFLOTTE -->
 <section class="limousine-cars" id="limousinecars" data-aos="fade-up">
 
@@ -764,7 +734,7 @@ prev.addEventListener("click", slidePrev);
     <h2>أسطولنا الفاخر</h2>
     <div class="underline"></div>
     <p>
-      فخامة، راحة وأناقة — اكتشف سيارات مرسيدس الحصرية  
+      فخامة، راحة وأناقة — اكتشف سيارات مرسيدس الحصرية
       المثالية للأعمال والفعاليات والتنقلات الخاصة.
     </p>
   </div>
@@ -779,7 +749,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sklass.webp" width="1206" height="783" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sklass-480.webp 480w, img/limousinetransfersimg/sklass-960.webp 960w, img/limousinetransfersimg/sklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة S</h4>
             <p>أناقة خالصة لأعلى مستوى من التميز — مثالية لكبار الشخصيات ورجال الأعمال.</p>
@@ -788,7 +758,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sclassnew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sclassnew.webp" width="1440" height="1920" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sclassnew-480.webp 480w, img/limousinetransfersimg/sclassnew-960.webp 960w, img/limousinetransfersimg/sclassnew.webp 1440w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة S موديل 2024</h4>
             <p>تكنولوجيا حديثة، راحة فائقة وتجربة قيادة أكثر هدوءًا.</p>
@@ -797,7 +767,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/benz-e-class.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/benz-e-class.webp" width="700" height="374" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/benz-e-class-480.webp 480w, img/limousinetransfersimg/benz-e-class.webp 700w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة E</h4>
             <p>المزيج المثالي بين الراحة والأداء والأناقة — مثالية للرحلات العملية.</p>
@@ -806,7 +776,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/vklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/vklass.webp" width="1206" height="631" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/vklass-480.webp 480w, img/limousinetransfersimg/vklass-960.webp 960w, img/limousinetransfersimg/vklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة V</h4>
             <p>فاخرة وواسعة — مثالية للعائلات والمجموعات وتنقلات المطار.</p>
@@ -815,7 +785,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinter.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinter.webp" width="1206" height="770" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinter-480.webp 480w, img/limousinetransfersimg/sprinter-960.webp 960w, img/limousinetransfersimg/sprinter.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز سبرنتر</h4>
             <p>أقصى درجات الراحة والمساحة — مثالية للفعاليات والمجموعات الكبيرة.</p>
@@ -824,7 +794,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 6 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinternew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinternew.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinternew-480.webp 480w, img/limousinetransfersimg/sprinternew-960.webp 960w, img/limousinetransfersimg/sprinternew.webp 1600w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز سبرنتر إكزكيوتيف 2024</h4>
             <p>مقصورة حديثة ومقاعد جلدية وواي-فاي — أعلى جودة فاخرة على الإطلاق.</p>
@@ -841,8 +811,6 @@ prev.addEventListener("click", slidePrev);
 
 </section>
 
-
-
 <!-- ================================
    👑 ECO FLOTTE (ARABIC)
 ================================ -->
@@ -852,7 +820,7 @@ prev.addEventListener("click", slidePrev);
     <h2>أسطول الاقتصاد</h2>
     <div class="underline"></div>
     <p>
-      الراحة ليست غالية — اكتشف أسطولنا الاقتصادي  
+      الراحة ليست غالية — اكتشف أسطولنا الاقتصادي
       للرحلات الآمنة والمريحة في جميع أنحاء سويسرا.
     </p>
   </div>
@@ -866,7 +834,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/vito.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/vito.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
            <h4>مرسيدس-بنز فيتو</h4>
            <p>مثالية للمجموعات والعائلات — واسعة ومريحة وموفرة.</p>
@@ -875,7 +843,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/reanultmaster.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/reanultmaster.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>رينولت ماستر</h4>
             <p>شاحنة عملية وفسيحة — ممتازة للمجموعات والفعاليات ونقل الأمتعة.</p>
@@ -884,7 +852,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/stariawhite.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/stariawhite.webp" width="612" height="408" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>هيونداي ستاريا</h4>
             <p>تصميم أنيق ووظائف عملية — تتسع لسبعة ركاب مع الأمتعة.</p>
@@ -893,7 +861,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/bklass.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/bklass.webp" width="1000" height="900" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة B</h4>
             <p>الخيار الذكي للمسافرين — مدمجة ومريحة وفعّالة.</p>
@@ -902,7 +870,7 @@ prev.addEventListener("click", slidePrev);
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/eklasstransp.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/eklasstransp.webp" width="1000" height="750" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>مرسيدس-بنز الفئة E</h4>
             <p>راحة درجة رجال الأعمال بسعر مناسب — أنيقة وهادئة وموثوقة.</p>
@@ -917,11 +885,11 @@ prev.addEventListener("click", slidePrev);
   </div>
 
   <p class="eco-note" data-aos="fade-up">
-    تقدم <strong>سيارات الاقتصاد</strong> نفس الدقة والجودة مثل سيارات الليموزين —  
+    تقدم <strong>سيارات الاقتصاد</strong> نفس الدقة والجودة مثل سيارات الليموزين —
     ولكن بسعر <strong>أكثر توفيرًا</strong>، مثالية للمسافرين، العائلات وكل من يريد الادخار بذكاء.
   </p>
     <div class="ct-cta-actions">
-      <a href="servkontakt_ar.html" class="ct-cta-btn ct-cta-gold">طلب الحجز</a>
+      <a href="servkontakt_ar" class="ct-cta-btn ct-cta-gold">طلب الحجز</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">واتساب</a>
     </div>
 </section>
@@ -1080,7 +1048,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
         <summary>من أين تنطلق الجولات؟ من الفندق أو المطار أو وسط المدينة؟</summary>
         <p>
           نقوم بالاستلام من أي مكان: الفندق، مطار زيورخ/جنيف/بازل،
-          محطة القطار أو عنوانكم الخاص.  
+          محطة القطار أو عنوانكم الخاص.
           تبدأ الجولة وتنتهي في المكان الذي تختارونه.
         </p>
       </details>
@@ -1088,8 +1056,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     </div>
   </div>
 </section>
-
-
 
 <!-- CTA SECTION -->
 <section class="ct-cta" lang="ar" dir="rtl">
@@ -1103,14 +1069,12 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     </p>
 
     <div class="ct-cta-actions">
-      <a href="servkontakt_ar.html" class="ct-cta-btn ct-cta-gold">إرسال طلب</a>
+      <a href="servkontakt_ar" class="ct-cta-btn ct-cta-gold">إرسال طلب</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">واتساب</a>
     </div>
 
   </div>
 </section>
-
-
 
 <!-- SEO SECTION -->
 <section class="ct-seo" lang="ar" dir="rtl">
@@ -1132,7 +1096,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
     <p>
       تتميز سويسرا بتنوع مذهل في الوجهات. تشمل أفضل الجولات: مدينة زيورخ القديمة،
-      لوسيرن وبحيرة لوسيرن، إنترلاكن مع وادي لوتربرونين ومنطقة يونغفراو،  
+      لوسيرن وبحيرة لوسيرن، إنترلاكن مع وادي لوتربرونين ومنطقة يونغفراو،
       بالإضافة إلى الوجهات الشهيرة مثل زيرمات وجبل ماترهورن.
       يعرف سائقونا أفضل النقاط البانورامية، مواقع الصور والأماكن المخفية.
     </p>
@@ -1169,25 +1133,68 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
   </div>
 </section>
 
-
   <!-- Footer -->
-<div id="footer"></div>
+<div id="footer">
+<footer class="site-footer" dir="rtl">
+  <div class="footer-wrap">
+
+    <div class="footer-about">
+      <h4>من نحن</h4>
+      <p>
+        تُعد Veloura Transfers من أبرز خدمات السائقين الحصرية في سويسرا.
+        نقدم نقلًا أنيقًا وآمنًا وموثوقًا للعملاء من رجال الأعمال
+        والأفراد – من سيارات الليموزين إلى فئة V-Class.
+      </p>
+      <div class="footer-legal">
+        <a href="impressum_ar">البيانات القانونية</a> |
+        <a href="datenschutz_ar">سياسة الخصوصية</a>
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <h4>التنقل</h4>
+      <ul>
+        <li><a href="index_ar">الصفحة الرئيسية</a></li>
+        <li><a href="index_ar#service">الخدمات</a></li>
+        <li><a href="index_ar#limousinecars">الأسطول</a></li>
+        <li><a href="ueberuns_ar">من نحن</a></li>
+        <li><a href="kontakt_ar">اتصل بنا</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>التواصل</h4>
+      <p><a href="tel:+41793288007">+41 79 328 80 07</a></p>
+      <p><a href="mailto:info@velouratransfers.ch">info@velouratransfers.ch</a></p>
+    </div>
+
+    <div class="footer-socials">
+      <h4>تابعنا</h4>
+
+      <a href="https://www.facebook.com/profile.php?id=61584325977990" aria-label="Facebook">
+        <svg viewBox="0 0 24 24">
+          <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5a3.5 3.5 0 0 1 3.8-3.9 15.6 15.6 0 0 1 2.2.2v2.5h-1.3c-1.3 0-1.7.8-1.7 1.6V12h3l-.5 3h-2.5v7A10 10 0 0 0 22 12Z"/>
+        </svg>
+      </a>
+
+      <a href="https://www.instagram.com/velouratransfers" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+          <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm6.5-.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Veloura Transfers. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+</div>
 
 <script src="footer.js"></script>
-<script>
-  // Footer laden
-  fetch("footer_ar.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("footer").innerHTML = html;
-    });
-</script>
 
-
-
-
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="/assets/vendor/aos-2.3.4.js"></script>
 <script>
   AOS.init({
     once: true,          // Animation nur einmal
@@ -1196,4 +1203,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
   });
 </script>
 
+<script src="navbar.js"></script>
+<script>initNavbar();</script>
 </body>

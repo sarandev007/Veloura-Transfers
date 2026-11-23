@@ -4,9 +4,9 @@
 
     <!-- LOGO -->
     <div class="ct-logo">
-      <a href="index_ar.html">
-        <img src="img/veloura-transfers-logo.webp" width="1931" height="436" decoding="async"
-             alt="شعار كراون ترانسفيرز – خدمة سائق فاخرة في سويسرا">
+      <a href="index_ar">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="شعار كراون ترانسفيرز – خدمة سائق فاخرة في سويسرا" width="600" height="135">
       </a>
     </div>
 
@@ -14,35 +14,35 @@
     <nav class="ct-navbar" id="primary-navigation" aria-label="التنقل الرئيسي">
       <ul>
 
-        <li><a href="index_ar.html">الرئيسية</a></li>
+        <li><a href="index_ar">الرئيسية</a></li>
 
         <!-- SERVICES DROPDOWN -->
         <li class="ct-dropdown">
-          <a class="ct-drop-btn">الخدمات ▾</a>
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">الخدمات ▾</button>
 
           <div class="ct-dropdown-menu" id="services-menu">
-            <a href="hotel-airport-luggage-transfers_ar.html">خدمات التوصيل إلى الفندق والمطار</a>
-            <a href="wef_ar.html">خدمة نقل WEF دافوس 2027</a>
-            <a href="vip_ar.html">خدمة سائق لرجال الأعمال وكبار الشخصيات</a>
-            <a href="event_ar.html">خدمات النقل للفعاليات والمجموعات</a>
-            <a href="ski_ar.html">خدمات التوصيل لمنتجعات التزلج</a>
-            <a href="tour_ar.html">جولات سياحية حصرية</a>
+            <a href="hotel-airport-luggage-transfers_ar">خدمات التوصيل إلى الفندق والمطار</a>
+            <a href="wef_ar">خدمة نقل WEF دافوس 2027</a>
+            <a href="vip_ar">خدمة سائق لرجال الأعمال وكبار الشخصيات</a>
+            <a href="event_ar">خدمات النقل للفعاليات والمجموعات</a>
+            <a href="ski_ar">خدمات التوصيل لمنتجعات التزلج</a>
+            <a href="tour_ar">جولات سياحية حصرية</a>
           </div>
         </li>
 
-        <li><a href="index_ar.html#limousinecars">الأسطول</a></li>
-        <li><a href="ueberuns_ar.html">من نحن</a></li>
-        <li><a href="kontakt_ar.html">اتصل بنا</a></li>
+        <li><a href="index_ar#limousinecars">الأسطول</a></li>
+        <li><a href="ueberuns_ar">من نحن</a></li>
+        <li><a href="kontakt_ar">اتصل بنا</a></li>
 
         <!-- LANGUAGE SWITCH -->
         <li class="ct-lang">
-          <a href="index.html">DE</a>
+          <a href="/">DE</a>
           <span>|</span>
-          <a href="index_en.html">EN</a>
+          <a href="index_en">EN</a>
           <span>|</span>
-          <a href="index_id.html">ID</a>
+          <a href="index_id">ID</a>
           <span>|</span>
-          <a href="index_ar.html">AR</a>
+          <a href="index_ar">AR</a>
         </li>
 
       </ul>
@@ -54,15 +54,6 @@
     </button>
   </div>
 
-  <script>
-    function initNavbar() {
-    const burger = document.querySelector('.ct-hamburger');
-    const nav = document.querySelector('.ct-navbar');
-    if (!burger || !nav) return; // Falls HTML noch nicht geladen
-    burger.addEventListener('click', () => {
-      nav.classList.toggle('show');
-    });
-    }
-  </script>
+
 
 </header>

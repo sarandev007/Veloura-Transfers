@@ -3030,7 +3030,13 @@
 /* === Honeypot verstecken === */
 .hp {
   position: absolute;
-  left: -9999px;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  pointer-events: none;
   opacity: 0;
 }
 
@@ -3634,3 +3640,7 @@
     line-height: 1.52;
   }
 }
+
+/* Match the homepage image preload to the viewport. */
+@media (max-width: 700px){#header{background-image:image-set(url("img/index/indexhero-480.webp") 1x,url("img/index/indexhero-960.webp") 2x)}}
+@media (min-width: 701px) and (max-width: 1200px){#header{background-image:image-set(url("img/index/indexhero-960.webp") 1x,url("img/index/indexhero.webp") 2x)}}

@@ -4,9 +4,9 @@
 
     <!-- LOGO -->
     <div class="ct-logo">
-      <a href="index_id.html">
-        <img src="img/veloura-transfers-logo.webp" width="1931" height="436" decoding="async"
-             alt="Logo Veloura Transfers – Layanan Chauffeur Premium Swiss">
+      <a href="index_id">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="Logo Veloura Transfers – Layanan Chauffeur Premium Swiss" width="600" height="135">
       </a>
     </div>
 
@@ -14,35 +14,35 @@
     <nav class="ct-navbar" id="primary-navigation" aria-label="Navigasi utama">
       <ul>
 
-        <li><a href="index_id.html">Beranda</a></li>
+        <li><a href="index_id">Beranda</a></li>
 
         <!-- SERVICES DROPDOWN -->
         <li class="ct-dropdown">
-          <a class="ct-drop-btn">Layanan ▾</a>
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">Layanan ▾</button>
 
           <div class="ct-dropdown-menu" id="services-menu">
-            <a href="hotel-airport-luggage-transfers_id.html">Transfer Hotel & Bandara</a>
-            <a href="wef_id.html">Shuttle WEF Davos 2027</a>
-            <a href="vip_id.html">Layanan Bisnis & VIP</a>
-            <a href="event_id.html">Transfer Acara & Grup</a>
-            <a href="ski_id.html">Transfer Resor Ski</a>
-            <a href="tour_id.html">Tur Wisata Eksklusif</a>
+            <a href="hotel-airport-luggage-transfers_id">Transfer Hotel & Bandara</a>
+            <a href="wef_id">Shuttle WEF Davos 2027</a>
+            <a href="vip_id">Layanan Bisnis & VIP</a>
+            <a href="event_id">Transfer Acara & Grup</a>
+            <a href="ski_id">Transfer Resor Ski</a>
+            <a href="tour_id">Tur Wisata Eksklusif</a>
           </div>
         </li>
 
-        <li><a href="index_id.html#limousinecars">Armada</a></li>
-        <li><a href="ueberuns_id.html">Tentang Kami</a></li>
-        <li><a href="kontakt_id.html">Kontak</a></li>
+        <li><a href="index_id#limousinecars">Armada</a></li>
+        <li><a href="ueberuns_id">Tentang Kami</a></li>
+        <li><a href="kontakt_id">Kontak</a></li>
 
         <!-- LANGUAGE SWITCH -->
         <li class="ct-lang">
-          <a href="index.html">DE</a>
+          <a href="/">DE</a>
           <span>|</span>
-          <a href="index_en.html">EN</a>
+          <a href="index_en">EN</a>
           <span>|</span>
-          <a href="index_id.html">ID</a>
+          <a href="index_id">ID</a>
           <span>|</span>
-          <a href="index_ar.html">AR</a>
+          <a href="index_ar">AR</a>
         </li>
 
       </ul>
@@ -54,15 +54,6 @@
     </button>
   </div>
 
-  <script>
-    function initNavbar() {
-    const burger = document.querySelector('.ct-hamburger');
-    const nav = document.querySelector('.ct-navbar');
-    if (!burger || !nav) return; // Falls HTML noch nicht geladen
-    burger.addEventListener('click', () => {
-      nav.classList.toggle('show');
-    });
-    }
-  </script>
+
 
 </header>

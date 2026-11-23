@@ -4,9 +4,9 @@
 
     <!-- LOGO -->
     <div class="ct-logo">
-      <a href="index_en.html">
-        <img src="img/veloura-transfers-logo.webp" width="1931" height="436" decoding="async"
-             alt="Veloura Transfers Logo – Premium Chauffeur Service Switzerland">
+      <a href="index_en">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="Veloura Transfers Logo – Premium Chauffeur Service Switzerland" width="600" height="135">
       </a>
     </div>
 
@@ -14,36 +14,36 @@
     <nav class="ct-navbar" id="primary-navigation" aria-label="Main navigation">
       <ul>
 
-        <li><a href="index_en.html">Home</a></li>
+        <li><a href="index_en">Home</a></li>
 
         <!-- SERVICES DROPDOWN -->
         <li class="ct-dropdown">
-          <a class="ct-drop-btn">Services ▾</a>
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">Services ▾</button>
 
           <div class="ct-dropdown-menu" id="services-menu">
-            <a href="hotel-airport-luggage-transfers_en.html">Hotel & Airport Transfers</a>
-            <a href="wef_en.html">WEF Davos 2027 Shuttle</a>
-            <a href="g7_en.html">G7 Évian 2026 Chauffeur</a>
-            <a href="vip_en.html">Business & VIP Chauffeur Service</a>
-            <a href="event_en.html">Event & Group Transfers</a>
-            <a href="ski_en.html">Ski Resort Transfers</a>
-            <a href="tour_en.html">Exclusive Sightseeing Tours</a>
+            <a href="hotel-airport-luggage-transfers_en">Hotel & Airport Transfers</a>
+            <a href="wef_en">WEF Davos 2027 Shuttle</a>
+            <a href="g7_en">Évian & Lake Geneva Transfers</a>
+            <a href="vip_en">Business & VIP Chauffeur Service</a>
+            <a href="event_en">Event & Group Transfers</a>
+            <a href="ski_en">Ski Resort Transfers</a>
+            <a href="tour_en">Exclusive Sightseeing Tours</a>
           </div>
         </li>
 
-        <li><a href="index_en.html#limousinecars">Fleet</a></li>
-        <li><a href="ueberuns_en.html">About Us</a></li>
-        <li><a href="kontakt_en.html">Contact</a></li>
+        <li><a href="index_en#limousinecars">Fleet</a></li>
+        <li><a href="ueberuns_en">About Us</a></li>
+        <li><a href="kontakt_en">Contact</a></li>
 
         <!-- LANGUAGE SWITCH -->
         <li class="ct-lang">
-          <a href="index.html">DE</a>
+          <a href="/">DE</a>
           <span>|</span>
-          <a href="index_en.html">EN</a>
+          <a href="index_en">EN</a>
           <span>|</span>
-          <a href="index_id.html">ID</a>
+          <a href="index_id">ID</a>
           <span>|</span>
-          <a href="index_ar.html">AR</a>
+          <a href="index_ar">AR</a>
         </li>
 
       </ul>
@@ -55,15 +55,6 @@
     </button>
   </div>
 
-  <script>
-    function initNavbar() {
-    const burger = document.querySelector('.ct-hamburger');
-    const nav = document.querySelector('.ct-navbar');
-    if (!burger || !nav) return; // Falls HTML noch nicht geladen
-    burger.addEventListener('click', () => {
-      nav.classList.toggle('show');
-    });
-    }
-  </script>
+
 
 </header>

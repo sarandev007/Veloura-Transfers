@@ -49,18 +49,10 @@
   <meta name="author" content="Veloura Transfers" />
   <meta name="theme-color" content="#c7a347" />
 
-
   <!-- ==========================================
        🔗 Canonical + hreflang
   =========================================== -->
-  <link rel="canonical" href="https://www.velouratransfers.ch/ski.html" />
-
-  <link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/ski.html" />
-  <link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/ski_en.html" />
-  <link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/ski_id.html" />
-  <link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/ski_ar.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/ski.html" />
-
+  <link rel="canonical" href="https://www.velouratransfers.ch/ski" />
 
   <!-- ==========================================
        📣 OPEN GRAPH – Social Preview
@@ -68,12 +60,11 @@
   <meta property="og:title" content="Ski Transfers Schweiz – Premium Chauffeurservice" />
   <meta property="og:description" content="Zürich Flughafen zu allen Skigebieten: St. Moritz, Davos, Zermatt, Verbier & mehr. Winterfeste Premiumflotte." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.velouratransfers.ch/ski.html" />
+  <meta property="og:url" content="https://www.velouratransfers.ch/ski" />
   <meta property="og:image" content="https://www.velouratransfers.ch/img/index/skiresort.webp" />
   <meta property="og:image:alt" content="Veloura Transfers – Ski Transfers Schweiz" />
   <meta property="og:site_name" content="Veloura Transfers" />
   <meta property="og:locale" content="de_CH" />
-
 
   <!-- ==========================================
        🐦 Twitter Cards
@@ -84,7 +75,6 @@
   <meta name="twitter:image" content="https://www.velouratransfers.ch/img/index/skiresort.webp" />
   <meta name="twitter:image:alt" content="Veloura Transfers – Winter Chauffeurservice Schweiz" />
 
-
   <!-- ==========================================
        ⚡ Performance Optimierung
   =========================================== -->
@@ -94,266 +84,256 @@
 
   <link rel="stylesheet" href="general.css" />
   <link rel="stylesheet" href="ski.css" />
-  <link rel="preconnect" href="https://unpkg.com" crossorigin />
-<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
+<link rel="stylesheet" href="/assets/vendor/aos-2.3.4.css" />
 
   <!-- ==========================================
        📘 LocalBusiness Schema (Google Boost)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Veloura Transfers",
-    "@id": "https://www.velouratransfers.ch/",
-    "url": "https://www.velouratransfers.ch/",
-    "image": "https://www.velouratransfers.ch/img/index/skiresort.webp",
-    "telephone": "+41 79 328 80 07",
-    "email": "info@velouratransfers.ch",
-    "priceRange": "CHF 80 - 1200",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Flurstrasse 10",
-      "addressLocality": "Kloten",
-      "postalCode": "8302",
-      "addressCountry": "CH"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 47.44870,
-      "longitude": 8.58325
-    },
-    "openingHours": "Mo-So 00:00-23:59",
-    "sameAs": [
-      "https://www.instagram.com/velouratransfers",
-      "https://www.facebook.com/velouratransfers"
-    ]
-  }
-  </script>
-
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Veloura Transfers",
+  "@id": "https://www.velouratransfers.ch/#business",
+  "url": "https://www.velouratransfers.ch/",
+  "image": "https://www.velouratransfers.ch/img/index/skiresort.webp",
+  "telephone": "+41 79 328 80 07",
+  "email": "info@velouratransfers.ch",
+  "priceRange": "CHF 80 - 1200",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Flurstrasse 10",
+    "addressLocality": "Kloten",
+    "postalCode": "8302",
+    "addressCountry": "CH"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 47.4487,
+    "longitude": 8.58325
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "sameAs": [
+    "https://www.instagram.com/velouratransfers",
+    "https://www.facebook.com/profile.php?id=61584325977990"
+  ]
+}
+</script>
 
   <!-- ==========================================
        🚘 ChauffeurService Schema (Ski-spezifisch)
   =========================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LimousineService",
-    "name": "Veloura Transfers – Ski Transfers Schweiz",
-    "serviceType": [
-      "Ski Transfer St. Moritz",
-      "Ski Transfer Davos",
-      "Ski Transfer Zermatt",
-      "Ski Transfer Verbier",
-      "Ski Transfer Andermatt",
-      "Ski Transfer Laax",
-      "Zürich Airport Ski Transfer",
-      "Winter Chauffeurservice Schweiz",
-      "4MATIC Premium Transfer"
-    ],
-    "areaServed": "Switzerland",
-    "url": "https://www.velouratransfers.ch/ski.html",
-    "description": "Premium Ski Transfers in der ganzen Schweiz inklusive winterfester Fahrzeuge, 4MATIC Flotte, professionellen Chauffeuren und 24/7 Service."
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Veloura Transfers – Ski Transfers Schweiz",
+  "serviceType": [
+    "Ski Transfer St. Moritz",
+    "Ski Transfer Davos",
+    "Ski Transfer Zermatt",
+    "Ski Transfer Verbier",
+    "Ski Transfer Andermatt",
+    "Ski Transfer Laax",
+    "Zürich Airport Ski Transfer",
+    "Winter Chauffeurservice Schweiz",
+    "4MATIC Premium Transfer"
+  ],
+  "areaServed": "Switzerland",
+  "url": "https://www.velouratransfers.ch/ski",
+  "description": "Premium Ski Transfers in der ganzen Schweiz inklusive winterfester Fahrzeuge, 4MATIC Flotte, professionellen Chauffeuren und 24/7 Service.",
+  "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://www.velouratransfers.ch/#business",
+    "name": "Veloura Transfers",
+    "url": "https://www.velouratransfers.ch/"
   }
-  </script>
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-
     {
       "@type": "Question",
       "name": "Wie läuft ein Skiresort-Transfer in der Schweiz genau ab?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ihr Chauffeur holt Sie mit einem winterfesten 4MATIC-Fahrzeug direkt vom Flughafen, Hotel oder Wohnort ab, hilft beim Verstauen von Ski- und Snowboardausrüstung und bringt Sie ohne Umwege bis zur Talstation, zum Chalet oder ins Hotel. Alle Fahrten sind individuell geplant und rund um die Uhr verfügbar."
+        "text": "Ihr Chauffeur holt Sie mit einem winterfesten 4MATIC-Fahrzeug direkt vom Flughafen, Hotel oder Wohnort ab, \n          hilft beim Verstauen von Ski, Snowboards und Gepäck und bringt Sie ohne Umwege bis zur Talstation, zum Chalet oder ins Hotel .  \n          Unsere Fahrten sind komplett individuell geplant und zu jeder Uhrzeit verfügbar."
       }
     },
-
     {
       "@type": "Question",
       "name": "Wie lange dauert ein Transfer in die wichtigsten Skigebiete?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Die Fahrzeiten variieren je nach Resort: Zürich → St. Moritz ca. 2h 45min, Zürich → Davos ca. 1h 50min, Zürich → Verbier ca. 2h 55min, Zürich → Zermatt/Täsch ca. 3h 15min. Bei starkem Schneefall oder Verkehr kann es zu leichten Verzögerungen kommen."
+        "text": "Die Fahrzeiten variieren je nach Resort: Zürich → St. Moritz ca. 2h 45min , Zürich → Davos ca. 1h 50min , Zürich → Verbier ca. 2h 55min , Zürich → Zermatt/Täsch ca. 3h 15min .  \n          Bei starkem Schneefall oder Wochenendverkehr kann es zu leichten Verzögerungen kommen."
       }
     },
-
     {
       "@type": "Question",
       "name": "Kann ich Ski, Snowboards und grosses Gepäck problemlos mitnehmen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Die Fahrzeuge bieten ausreichend Platz für Ski, Snowboards, Helme, Kinderausrüstung und grosse Koffer. Skigepäck wird kostenlos transportiert und mit schützenden Decken sowie verstärkter Beladefläche gesichert."
+        "text": "Ja. Unsere Fahrzeuge bieten ausreichend Stauraum für Ski, Snowboards, Helme, Kinderausrüstung und große Koffer .  \n          Zusätzlich nutzen wir schützende Decken und eine verstärkte Beladefläche für empfindliches Equipment. Skigepäck ist kostenlos ."
       }
     },
-
     {
       "@type": "Question",
       "name": "Welche Fahrzeuge empfehlen Sie für Ski- und Wintertransfers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Für verschneite Alpenstrassen eignen sich besonders Mercedes V-Klasse, S-Klasse, GLS, GLE, BMW X7 sowie Mercedes Sprinter für Familien und Gruppen. Alle Fahrzeuge verfügen über 4MATIC und ein Winterpaket."
+        "text": "Für verschneite Alpenstraßen empfehlen wir winterfeste Modelle wie Mercedes V-Klasse, S-Klasse, GLS, GLE, BMW X7 sowie Mercedes Sprinter für Familien und Gruppen.  \n          Alle Fahrzeuge verfügen über 4MATIC und ein Winterpaket."
       }
     },
-
     {
       "@type": "Question",
       "name": "Fahren Sie auch in schwer erreichbare Bergdörfer oder Chalets?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Die Chauffeure sind für alpine Routen geschult und fahren Chalets, Lodges, Talstationen und abgelegene Bergdörfer an, sofern die Strasse offiziell geöffnet ist. Bei extremen Bedingungen werden Schneeketten eingesetzt."
+        "text": "Ja. Unsere Chauffeure sind speziell für alpine Routen geschult.  \n          Wir fahren Chalets, private Lodges, Talstationen und abgelegene Bergdörfer ,  \n          solange die Zufahrtsstraße offiziell geöffnet ist. Bei extremen Bedingungen setzen wir Schneeketten ein."
       }
     },
-
     {
       "@type": "Question",
       "name": "Bieten Sie Transfers spät abends, früh morgens oder über Nacht an?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja – der Ski-Chauffeurservice ist 24/7 verfügbar. Besonders für frühe Liftöffnungen oder späte Rückfahrten werden flexible Abholzeiten sowie Private Driver Einsätze (8h, 10h, 12h) angeboten."
+        "text": "Ja – unser Ski-Chauffeurservice ist 24/7 verfügbar.  \n          Besonders bei frühen Liftöffnungen, späten Rückfahrten oder Nonstop-Reisen bieten wir \n          flexible Abholzeiten sowie Private Driver Einsätze (8h / 10h / 12h) ."
       }
     },
-
     {
       "@type": "Question",
       "name": "Fahren Sie auch von Genf und Basel zu Skiresorts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Transfers starten ab Zürich, Basel, Genf, Bern, Lugano sowie von privaten Adressen in der ganzen Schweiz. Besonders beliebt: Genf → Verbier, Genf → Crans-Montana, Basel → Engelberg und Zürich → Davos/St. Moritz."
+        "text": "Ja. Wir bedienen Zürich, Basel, Genf, Bern, Lugano und private Adressen in der gesamten Schweiz.  \n          Besonders beliebt: Genf → Verbier, Genf → Crans-Montana, Basel → Engelberg und Zürich → Davos/St. Moritz."
       }
     },
-
     {
       "@type": "Question",
       "name": "Muss ich für Schneefall, Equipment oder Wartezeit extra bezahlen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Kostenlose Wartezeit am Flughafen, kostenfreier Transport von Ski- und Snowboardausrüstung sowie keine Zuschläge bei Winterwetter. Es gilt immer der vereinbarte Fixpreis."
+        "text": "Nein. Kostenlose Wartezeit am Flughafen, kostenfreier Transport von Ski \n          und Snowboards sowie keine Zuschläge bei Winterwetter.  \n          Sie zahlen nur den vereinbarten Fixpreis für die Strecke."
       }
     }
-
   ]
 }
 </script>
-  
 
 <link rel="stylesheet" href="footer.css" />
-</head>
 
+<link rel="stylesheet" href="/seo.css" />
+<noscript><style>[data-aos]{opacity:1!important;transform:none!important;pointer-events:auto!important}</style></noscript>
 
-<body>
-  
-<div id="navbar"></div>
-
-<script>
-  fetch("navbar.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("navbar").innerHTML = html;
-
-      const script = document.createElement("script");
-      script.src = "navbar.js";
-      script.onload = () => {
-        initNavbar();
-      };
-      document.body.appendChild(script);
-    });
-</script>
-<script>
-(function() {
-
-  const bc = document.getElementById("breadcrumbs");
-  if (!bc) return;
-
-  const page = window.location.pathname.split("/").pop();
-  const lang = document.documentElement.lang || "de";
-  const rtl = lang === "ar";
-
-  const names = {
-    "index.html":       {de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"},
-    "index_en.html":    {en:"Home"},
-    "index_id.html":    {id:"Beranda"},
-    "index_ar.html":    {ar:"الرئيسية"},
-
-    "ueberuns.html":    {de:"Über uns", en:"About us", id:"Tentang kami", ar:"معلومات عنا"},
-    "kontakt.html":     {de:"Kontakt", en:"Contact", id:"Kontak", ar:"اتصل بنا"},
-    "ski.html":         {de:"Ski Transfers", en:"Ski Transfers", id:"Transfer Ski", ar:"نقل التزلج"},
-    "tour.html":        {de:"Sightseeing", en:"Tours", id:"Wisata", ar:"جولات"},
-    "vip.html":         {de:"VIP Chauffeur", en:"VIP Chauffeur", id:"Sopir VIP", ar:"سائق VIP"},
-    "wef.html":         {de:"WEF Davos", en:"WEF Davos", id:"WEF Davos", ar:"WEF دافوس"},
-    "event.html":       {de:"Event Transfers", en:"Event Transfers", id:"Transfer Acara", ar:"نقل الفعاليات"},
-    "hotel-airport-luggage-transfers.html": {
-      de:"Hotel–Airport", en:"Hotel–Airport", id:"Hotel–Bandara", ar:"الفندق – المطار"
-    }
-  };
-
-  function t(file) {
-    return names[file]?.[lang] || file;
-  }
-
-  const home = {
-    de:"index.html",
-    en:"index_en.html",
-    id:"index_id.html",
-    ar:"index_ar.html"
-  }[lang];
-
-  const homeName = {
-    de:"Startseite", en:"Home", id:"Beranda", ar:"الرئيسية"
-  }[lang];
-
-  // Breadcrumb HTML
-  bc.innerHTML = `
-    <a href="${home}">${homeName}</a>
-    <span>${rtl ? "‹" : "›"}</span>
-    <span>${t(page)}</span>
-  `;
-
-  // Breadcrumb Schema
-  const schema = {
-    "@context": "https://schema.org",
+<link rel="alternate" hreflang="de" href="https://www.velouratransfers.ch/ski" />
+<link rel="alternate" hreflang="ar" href="https://www.velouratransfers.ch/ski_ar" />
+<link rel="alternate" hreflang="en" href="https://www.velouratransfers.ch/ski_en" />
+<link rel="alternate" hreflang="id" href="https://www.velouratransfers.ch/ski_id" />
+<link rel="alternate" hreflang="x-default" href="https://www.velouratransfers.ch/ski" />
+<script type="application/ld+json" data-seo="page">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://www.velouratransfers.ch/ski#webpage",
+  "url": "https://www.velouratransfers.ch/ski",
+  "name": "Skiresort Transfers in der ganzen Schweiz",
+  "description": "Premium Ski Transfers in der ganzen Schweiz. Zürich Airport zu St. Moritz, Davos, Zermatt, Verbier, Andermatt & Laax. Winterfeste Luxusfahrzeuge & 24/7 Chauffeurservice.",
+  "inLanguage": "de",
+  "isPartOf": {
+    "@id": "https://www.velouratransfers.ch/#website"
+  },
+  "breadcrumb": {
     "@type": "BreadcrumbList",
+    "@id": "https://www.velouratransfers.ch/ski#breadcrumbs",
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "item": {
-          "@id": window.location.origin + "/" + home,
-          "name": homeName
-        }
+        "name": "Startseite",
+        "item": "https://www.velouratransfers.ch/"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "item": {
-          "@id": window.location.href,
-          "name": t(page)
-        }
+        "name": "Skiresort Transfers in der ganzen Schweiz",
+        "item": "https://www.velouratransfers.ch/ski"
       }
     ]
-  };
-
-  const s = document.createElement("script");
-  s.type = "application/ld+json";
-  s.textContent = JSON.stringify(schema);
-  document.head.appendChild(s);
-
-})();
+  }
+}
 </script>
+</head>
+
+<body>
+
+<div id="navbar">
+<!-- ============ NAVBAR ============ -->
+<header class="ct-header">
+  <div class="ct-nav-container">
+
+    <!-- LOGO -->
+    <div class="ct-logo">
+      <a href="/">
+        <img src="img/veloura-transfers-logo.webp" decoding="async"
+             alt="Veloura Transfers Logo – Premium Chauffeurservice Schweiz" width="600" height="135">
+      </a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="ct-navbar" id="primary-navigation" aria-label="Hauptnavigation">
+      <ul>
+
+        <li><a href="/">Home</a></li>
+
+        <!-- SERVICES DROPDOWN -->
+        <li class="ct-dropdown">
+          <button type="button" class="ct-drop-btn" aria-expanded="false" aria-controls="services-menu">Services ▾</button>
+
+          <div class="ct-dropdown-menu" id="services-menu">
+            <a href="hotel-airport-luggage-transfers">Hotel & Flughafen Transfers</a>
+            <a href="wef">WEF Davos 2027 Shuttle</a>
+            <a href="g7">Évian & Genfersee Transfers</a>
+            <a href="vip">Business & VIP Chauffeurservice</a>
+            <a href="event">Event- & Gruppenfahrten</a>
+            <a href="ski">Ski Resort Transfers</a>
+            <a href="tour">Exklusive Sightseeing-Touren</a>
+          </div>
+        </li>
+
+        <li><a href="/#limousinecars">Flotte</a></li>
+        <li><a href="ueberuns">Über Uns</a></li>
+        <li><a href="kontakt">Kontakt</a></li>
+
+        <!-- LANGUAGE SWITCH -->
+        <li class="ct-lang"><a href="https://www.velouratransfers.ch/ski" hreflang="de" lang="de" aria-current="page">DE</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/ski_en" hreflang="en" lang="en">EN</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/ski_id" hreflang="id" lang="id">ID</a> <span aria-hidden="true">|</span> <a href="https://www.velouratransfers.ch/ski_ar" hreflang="ar" lang="ar">AR</a></li>
+
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER -->
+    <button type="button" class="ct-hamburger" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+</header>
+</div>
+<nav class="seo-breadcrumbs" aria-label="Seitenpfad"><a href="https://www.velouratransfers.ch/">Startseite</a><span aria-hidden="true"> / </span><span aria-current="page">Skiresort Transfers in der ganzen Schweiz</span></nav>
 
   <!-- HERO -->
   <section class="a2-hero" data-aos="fade-up">
-    <img class="a2-hero-bg" src="img/index/skiresort.webp" width="4032" height="3024" fetchpriority="high" decoding="async" alt="Veloura Transfers – Skiresort Transfers" >
+    <img class="a2-hero-bg" src="img/index/skiresort.webp" fetchpriority="high" decoding="async" alt="Veloura Transfers – Skiresort Transfers"  width="1920" height="1440" srcset="img/index/skiresort-480.webp 480w, img/index/skiresort-960.webp 960w, img/index/skiresort.webp 1920w" sizes="100vw">
     <div class="a2-hero-glass" data-aos="zoom-in" data-aos-delay="120">
       <h1>Skiresort Transfers in der ganzen Schweiz</h1>
     <p>P:
 Wintertransfers von jedem Ort in der Schweiz – sicher, komfortabel und mit winterfester Premium-Flotte zu allen Skigebieten.</p>
       <div class="a2-hero-actions">
-        <a href="servkontakt.html" class="a2-btn a2-btn-gold">Jetz buchen</a>
-        <a href="kontakt.html" class="a2-btn a2-btn-ghost">Kontakt</a>
+        <a href="servkontakt" class="a2-btn a2-btn-gold">Jetz buchen</a>
+        <a href="kontakt" class="a2-btn a2-btn-ghost">Kontakt</a>
       </div>
     </div>
   </section>
@@ -364,7 +344,7 @@ Wintertransfers von jedem Ort in der Schweiz – sicher, komfortabel und mit win
 
     <!-- BIG ASYMMETRIC IMAGE -->
     <figure class="ct-skiinfo-luxe-img" data-aos="fade-up">
-      <img src="img/services/ski.webp" width="899" height="899" loading="lazy" decoding="async" alt="Ski & Equipment Transport">
+      <img src="img/services/ski.webp" loading="lazy" decoding="async" alt="Ski & Equipment Transport" width="899" height="899" srcset="img/services/ski-480.webp 480w, img/services/ski.webp 899w" sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 700px">
     </figure>
 
     <!-- FLOATING INFO BOX -->
@@ -374,20 +354,20 @@ Wintertransfers von jedem Ort in der Schweiz – sicher, komfortabel und mit win
       <span class="ct-skiinfo-luxe-line"></span>
 
       <p>
-        Unser Chauffeurservice bietet einen sicheren, geschützten Transport für Ski, Snowboards, grosse Koffer und 
-        empfindliches Equipment. Alle Fahrzeuge verfügen über verstärkte Ladeflächen, schützende Decken und 
+        Unser Chauffeurservice bietet einen sicheren, geschützten Transport für Ski, Snowboards, grosse Koffer und
+        empfindliches Equipment. Alle Fahrzeuge verfügen über verstärkte Ladeflächen, schützende Decken und
         reichlich Stauraum – ideal für Familien und Gruppen.
       </p>
 
       <p>
-        Mit unserer winterfesten 4MATIC-Flotte reisen Sie auch bei Schnee, Eis und alpinen Strassenbedingungen 
-        sicher und komfortabel. Unsere Chauffeure sind speziell für winterliche Fahrten geschult und kennen 
-        die Routen zu allen grossen Skiresorts – von St. Moritz, Davos und Verbier bis hin zu Zermatt, Laax 
+        Mit unserer winterfesten 4MATIC-Flotte reisen Sie auch bei Schnee, Eis und alpinen Strassenbedingungen
+        sicher und komfortabel. Unsere Chauffeure sind speziell für winterliche Fahrten geschult und kennen
+        die Routen zu allen grossen Skiresorts – von St. Moritz, Davos und Verbier bis hin zu Zermatt, Laax
         und Engelberg.
       </p>
 
       <p>
-        Wir bringen Sie direkt bis zur Talstation, zum Chalet oder ins Hotel – ohne Umwege, Wartezeiten 
+        Wir bringen Sie direkt bis zur Talstation, zum Chalet oder ins Hotel – ohne Umwege, Wartezeiten
         oder Zusatzgebühren für Skigepäck.
       </p>
 
@@ -395,7 +375,6 @@ Wintertransfers von jedem Ort in der Schweiz – sicher, komfortabel und mit win
 
   </div>
 </section>
-
 
   <!-- SKIRESORT DESTINATIONS -->
 <section class="ct-skiresorts" data-aos="fade-up">
@@ -488,7 +467,7 @@ Wintertransfers von jedem Ort in der Schweiz – sicher, komfortabel und mit win
 Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weitere Top-Resorts – zuverlässig, wintertauglich und ohne Zusatzgebühren für Skigepäck.    </p>
 
     <div class="ct-cta-actions">
-      <a href="servkontakt.html" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
+      <a href="servkontakt" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">WhatsApp</a>
     </div>
 
@@ -513,7 +492,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
         <div class="ct-why3-icon">
 
           <!-- ICON 1: CAR / AWD -->
-          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" 
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"
                stroke="#c7a347" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="11" width="18" height="6" rx="2"/>
             <path d="M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4"/>
@@ -534,7 +513,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
         <div class="ct-why3-icon">
 
           <!-- ICON 2: DRIVER -->
-          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" 
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"
                stroke="#c7a347" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="6" r="3"/>
             <path d="M4 20v-1c0-3 3-5 8-5s8 2 8 5v1"/>
@@ -554,7 +533,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
         <div class="ct-why3-icon">
 
           <!-- ICON 3: SKI -->
-          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" 
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"
                stroke="#c7a347" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <path d="M7 2v20"/>
             <path d="M17 2v20"/>
@@ -583,7 +562,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
     <h2>Unsere Premium-Flotte</h2>
     <div class="underline"></div>
     <p>
-      Luxus, Komfort und Stil – entdecken Sie unsere exklusiven Mercedes-Modelle 
+      Luxus, Komfort und Stil – entdecken Sie unsere exklusiven Mercedes-Modelle
       für Business, Events und private Transfers.
     </p>
   </div>
@@ -597,7 +576,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sklass.webp" width="1206" height="783" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sklass-480.webp 480w, img/limousinetransfersimg/sklass-960.webp 960w, img/limousinetransfersimg/sklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz S-Klasse</h4>
             <p>Pure Eleganz für höchste Ansprüche – ideal für VIP-Transfers, Geschäftsreisen und exklusive Auftritte.</p>
@@ -606,7 +585,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sclassnew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sclassnew.webp" width="1440" height="1920" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sclassnew-480.webp 480w, img/limousinetransfersimg/sclassnew-960.webp 960w, img/limousinetransfersimg/sclassnew.webp 1440w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz S-Klasse 2024</h4>
             <p>Modernste Technologie, höchster Komfort und ein ruhigeres Fahrgefühl.</p>
@@ -615,7 +594,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/benz-e-class.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/benz-e-class.webp" width="700" height="374" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/benz-e-class-480.webp 480w, img/limousinetransfersimg/benz-e-class.webp 700w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz E-Klasse</h4>
             <p>Die perfekte Mischung aus Komfort, Leistung und Stil – für Business-Fahrten.</p>
@@ -624,7 +603,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/vklass.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/vklass.webp" width="1206" height="631" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/vklass-480.webp 480w, img/limousinetransfersimg/vklass-960.webp 960w, img/limousinetransfersimg/vklass.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz V-Klasse</h4>
             <p>Luxuriös und geräumig – ideal für Familien, Gruppen oder Airport-Shuttles.</p>
@@ -633,7 +612,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinter.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinter.webp" width="1206" height="770" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinter-480.webp 480w, img/limousinetransfersimg/sprinter-960.webp 960w, img/limousinetransfersimg/sprinter.webp 1206w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz Sprinter</h4>
             <p>Maximaler Platz und Komfort – perfekt für Events und grössere Gruppen.</p>
@@ -642,7 +621,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 6 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/limousinetransfersimg/sprinternew.webp');"></div>
+          <img class="limousinecars-image" src="img/limousinetransfersimg/sprinternew.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="img/limousinetransfersimg/sprinternew-480.webp 480w, img/limousinetransfersimg/sprinternew-960.webp 960w, img/limousinetransfersimg/sprinternew.webp 1600w" sizes="(max-width: 700px) 80vw, 360px">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz Sprinter Executive 2024</h4>
             <p>Neuster Innenraum, Ledersitze und WLAN – Premiumqualität auf höchstem Niveau.</p>
@@ -678,7 +657,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 1 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/vito.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/vito.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
            <h4>Mercedes-Benz Vito</h4>
            <p>Ideal für Gruppen oder Familien – geräumig, bequem und trotzdem budgetfreundlich.</p>
@@ -687,7 +666,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 2 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/reanultmaster.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/reanultmaster.webp" width="1000" height="777" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Renault Master</h4>
             <p>Praktischer und grosszügiger Transporter – perfekt für grössere Gruppen, Events oder Gepäcktransporte.</p>
@@ -696,7 +675,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 3 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/stariawhite.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/stariawhite.webp" width="612" height="408" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Hyundai Staria</h4>
             <p>Elegantes Design trifft auf Funktionalität – Platz für bis zu 7 Personen und Gepäck.</p>
@@ -705,7 +684,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 4 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/bklass.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/bklass.webp" width="1000" height="900" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz B-Klasse</h4>
             <p>Die clevere Wahl für Alleinreisende oder Paare – kompakt, komfortabel und effizient.</p>
@@ -714,7 +693,7 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
 
         <!-- 5 -->
         <div class="limousinecars-card">
-          <div class="limousinecars-image" style="background-image:url('img/vehicleimg/eklasstransp.webp');"></div>
+          <img class="limousinecars-image" src="img/vehicleimg/eklasstransp.webp" width="1000" height="750" alt="" loading="lazy" decoding="async">
           <div class="limousinecars-content">
             <h4>Mercedes-Benz E-Klasse</h4>
             <p>Business-Class Komfort zum fairen Preis – stilvoll, ruhig und zuverlässig für Ihre Transfers.</p>
@@ -729,12 +708,12 @@ Premium Chauffeurservice für St. Moritz, Davos, Verbier, Zermatt, Laax & weiter
   </div>
 
   <p class="eco-note" data-aos="fade-up">
-    Unsere <strong>Economy-Fahrzeuge</strong> bieten dieselbe Pünktlichkeit und Qualität wie unsere Limousinen,  
+    Unsere <strong>Economy-Fahrzeuge</strong> bieten dieselbe Pünktlichkeit und Qualität wie unsere Limousinen,
     nur zu einem <strong>günstigeren Preis</strong> – perfekt für Geschäftsreisende, Familien und alle, die klug sparen wollen.
   </p>
 
    <div class="ct-cta-actions">
-      <a href="servkontakt.html" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
+      <a href="servkontakt" class="ct-cta-btn ct-cta-gold">Buchungsanfrage</a>
       <a href="https://wa.me/41793288007" class="ct-cta-btn ct-cta-ghost">WhatsApp</a>
     </div>
 
@@ -793,7 +772,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
 <section class="faq" id="faq" data-aos="fade-up" data-aos-duration="700">
   <div class="faq-wrap">
-    
+
     <div class="faq-head" data-aos="fade-down" data-aos-duration="700">
       <h2>Häufig gestellte Fragen – Skiresort Transfers</h2>
     </div>
@@ -804,9 +783,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="100">
         <summary>Wie läuft ein Skiresort-Transfer in der Schweiz genau ab?</summary>
         <p>
-          Ihr Chauffeur holt Sie mit einem winterfesten 4MATIC-Fahrzeug direkt vom Flughafen, Hotel oder Wohnort ab, 
-          hilft beim Verstauen von Ski, Snowboards und Gepäck und bringt Sie ohne Umwege bis zur 
-          <strong>Talstation, zum Chalet oder ins Hotel</strong>.  
+          Ihr Chauffeur holt Sie mit einem winterfesten 4MATIC-Fahrzeug direkt vom Flughafen, Hotel oder Wohnort ab,
+          hilft beim Verstauen von Ski, Snowboards und Gepäck und bringt Sie ohne Umwege bis zur
+          <strong>Talstation, zum Chalet oder ins Hotel</strong>.
           Unsere Fahrten sind komplett individuell geplant und zu jeder Uhrzeit verfügbar.
         </p>
       </details>
@@ -815,11 +794,11 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="180">
         <summary>Wie lange dauert ein Transfer in die wichtigsten Skigebiete?</summary>
         <p>
-          Die Fahrzeiten variieren je nach Resort:  
-          <strong>Zürich → St. Moritz ca. 2h 45min</strong>,  
-          <strong>Zürich → Davos ca. 1h 50min</strong>,  
-          <strong>Zürich → Verbier ca. 2h 55min</strong>,  
-          <strong>Zürich → Zermatt/Täsch ca. 3h 15min</strong>.  
+          Die Fahrzeiten variieren je nach Resort:
+          <strong>Zürich → St. Moritz ca. 2h 45min</strong>,
+          <strong>Zürich → Davos ca. 1h 50min</strong>,
+          <strong>Zürich → Verbier ca. 2h 55min</strong>,
+          <strong>Zürich → Zermatt/Täsch ca. 3h 15min</strong>.
           Bei starkem Schneefall oder Wochenendverkehr kann es zu leichten Verzögerungen kommen.
         </p>
       </details>
@@ -828,8 +807,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="260">
         <summary>Kann ich Ski, Snowboards und grosses Gepäck problemlos mitnehmen?</summary>
         <p>
-          Ja. Unsere Fahrzeuge bieten ausreichend Stauraum für <strong>Ski, Snowboards, Helme, Kinderausrüstung und große Koffer</strong>.  
-          Zusätzlich nutzen wir schützende Decken und eine verstärkte Beladefläche für empfindliches Equipment.  
+          Ja. Unsere Fahrzeuge bieten ausreichend Stauraum für <strong>Ski, Snowboards, Helme, Kinderausrüstung und große Koffer</strong>.
+          Zusätzlich nutzen wir schützende Decken und eine verstärkte Beladefläche für empfindliches Equipment.
           <strong>Skigepäck ist kostenlos</strong>.
         </p>
       </details>
@@ -838,9 +817,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="340">
         <summary>Welche Fahrzeuge empfehlen Sie für Ski- und Wintertransfers?</summary>
         <p>
-          Für verschneite Alpenstraßen empfehlen wir winterfeste Modelle wie  
-          <strong>Mercedes V-Klasse, S-Klasse, GLS, GLE, BMW X7</strong> sowie  
-          <strong>Mercedes Sprinter</strong> für Familien und Gruppen.  
+          Für verschneite Alpenstraßen empfehlen wir winterfeste Modelle wie
+          <strong>Mercedes V-Klasse, S-Klasse, GLS, GLE, BMW X7</strong> sowie
+          <strong>Mercedes Sprinter</strong> für Familien und Gruppen.
           Alle Fahrzeuge verfügen über <strong>4MATIC</strong> und ein Winterpaket.
         </p>
       </details>
@@ -849,8 +828,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="420">
         <summary>Fahren Sie auch in schwer erreichbare Bergdörfer oder Chalets?</summary>
         <p>
-          Ja. Unsere Chauffeure sind speziell für alpine Routen geschult.  
-          Wir fahren <strong>Chalets, private Lodges, Talstationen und abgelegene Bergdörfer</strong>,  
+          Ja. Unsere Chauffeure sind speziell für alpine Routen geschult.
+          Wir fahren <strong>Chalets, private Lodges, Talstationen und abgelegene Bergdörfer</strong>,
           solange die Zufahrtsstraße offiziell geöffnet ist. Bei extremen Bedingungen setzen wir Schneeketten ein.
         </p>
       </details>
@@ -859,8 +838,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="500">
         <summary>Bieten Sie Transfers spät abends, früh morgens oder über Nacht an?</summary>
         <p>
-          Ja – unser Ski-Chauffeurservice ist <strong>24/7</strong> verfügbar.  
-          Besonders bei frühen Liftöffnungen, späten Rückfahrten oder Nonstop-Reisen bieten wir 
+          Ja – unser Ski-Chauffeurservice ist <strong>24/7</strong> verfügbar.
+          Besonders bei frühen Liftöffnungen, späten Rückfahrten oder Nonstop-Reisen bieten wir
           flexible Abholzeiten sowie <strong>Private Driver Einsätze (8h / 10h / 12h)</strong>.
         </p>
       </details>
@@ -869,7 +848,7 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="580">
         <summary>Fahren Sie auch von Genf und Basel zu Skiresorts?</summary>
         <p>
-          Ja. Wir bedienen <strong>Zürich, Basel, Genf, Bern, Lugano und private Adressen</strong> in der gesamten Schweiz.  
+          Ja. Wir bedienen <strong>Zürich, Basel, Genf, Bern, Lugano und private Adressen</strong> in der gesamten Schweiz.
           Besonders beliebt: Genf → Verbier, Genf → Crans-Montana, Basel → Engelberg und Zürich → Davos/St. Moritz.
         </p>
       </details>
@@ -878,8 +857,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <details data-aos="fade-up" data-aos-delay="660">
         <summary>Muss ich für Schneefall, Equipment oder Wartezeit extra bezahlen?</summary>
         <p>
-          Nein. <strong>Kostenlose Wartezeit</strong> am Flughafen, <strong>kostenfreier Transport</strong> von Ski 
-          und Snowboards sowie keine Zuschläge bei Winterwetter.  
+          Nein. <strong>Kostenlose Wartezeit</strong> am Flughafen, <strong>kostenfreier Transport</strong> von Ski
+          und Snowboards sowie keine Zuschläge bei Winterwetter.
           Sie zahlen nur den vereinbarten Fixpreis für die Strecke.
         </p>
       </details>
@@ -896,8 +875,8 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
     <span class="ct-ski-seo-line"></span>
 
     <p class="ct-ski-seo-intro">
-      Veloura Transfers bietet exklusive, zuverlässige und winterfeste Chauffeurdienste zu allen Schweizer Skigebieten. 
-      Von Zürich, Basel, Genf oder Bern aus bringen wir Sie sicher und komfortabel nach 
+      Veloura Transfers bietet exklusive, zuverlässige und winterfeste Chauffeurdienste zu allen Schweizer Skigebieten.
+      Von Zürich, Basel, Genf oder Bern aus bringen wir Sie sicher und komfortabel nach
       <strong>St. Moritz, Davos, Verbier, Zermatt, Laax, Arosa, Engelberg</strong> und viele weitere alpine Destinationen.
     </p>
 
@@ -907,15 +886,15 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <span class="ct-ski-seo-subline"></span>
 
       <p>
-        Unsere Chauffeure kennen jede winterliche Route zu den <strong>Top-Skiregionen der Schweiz</strong>. 
-        Dazu gehören internationale Hotspots wie <strong>St. Moritz</strong>, 
-        <strong>Davos/Klosters</strong>, das legendäre <strong>Verbier</strong>, 
-        das <strong>autofreie Zermatt</strong>, sowie <strong>Laax, Arosa Lenzerheide, Engelberg-Titlis, Grindelwald, Gstaad</strong> 
+        Unsere Chauffeure kennen jede winterliche Route zu den <strong>Top-Skiregionen der Schweiz</strong>.
+        Dazu gehören internationale Hotspots wie <strong>St. Moritz</strong>,
+        <strong>Davos/Klosters</strong>, das legendäre <strong>Verbier</strong>,
+        das <strong>autofreie Zermatt</strong>, sowie <strong>Laax, Arosa Lenzerheide, Engelberg-Titlis, Grindelwald, Gstaad</strong>
         und viele weitere Alpenregionen.
       </p>
 
       <p>
-        Egal ob von <strong>Zürich Flughafen</strong>, Genf, Basel, Bern oder einer Privatadresse – wir planen jede Fahrt pünktlich, 
+        Egal ob von <strong>Zürich Flughafen</strong>, Genf, Basel, Bern oder einer Privatadresse – wir planen jede Fahrt pünktlich,
         diskret und mit absolutem Fokus auf Sicherheit und Komfort.
       </p>
     </div>
@@ -927,13 +906,13 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
 
       <p>
         Unsere gesamte Winterflotte besteht aus <strong>4MATIC Allrad-Fahrzeugen</strong> wie Mercedes S-Klasse, V-Klasse,
-        GLS, GLE, BMW X7 sowie Premium-Sprintern für Gruppen.  
-        Alle Fahrzeuge verfügen über <strong>Winterreifen, Schneeketten, Winterpaket, Sitzheizung, 
+        GLS, GLE, BMW X7 sowie Premium-Sprintern für Gruppen.
+        Alle Fahrzeuge verfügen über <strong>Winterreifen, Schneeketten, Winterpaket, Sitzheizung,
         vergrösserte Ladeflächen</strong> und hohe Bodenfreiheit.
       </p>
 
       <p>
-        Unsere Chauffeure sind erfahren im <strong>alpine driving</strong> – ideal für verschneite Routen, Pässe 
+        Unsere Chauffeure sind erfahren im <strong>alpine driving</strong> – ideal für verschneite Routen, Pässe
         und hochalpine Destinationen.
       </p>
     </div>
@@ -944,9 +923,9 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <span class="ct-ski-seo-subline"></span>
 
       <p>
-        Der Transport von <strong>Ski, Snowboards, Helmen, Kinder-Equipment und grossem Gepäck</strong> 
-        ist bei uns immer inklusive.  
-        Schützende Decken, verstärkte Ladeflächen und Erfahrung im Umgang mit empfindlicher Ausrüstung 
+        Der Transport von <strong>Ski, Snowboards, Helmen, Kinder-Equipment und grossem Gepäck</strong>
+        ist bei uns immer inklusive.
+        Schützende Decken, verstärkte Ladeflächen und Erfahrung im Umgang mit empfindlicher Ausrüstung
         sorgen für maximale Sicherheit.
       </p>
 
@@ -961,12 +940,12 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <span class="ct-ski-seo-subline"></span>
 
       <p>
-        Unser Ski-Chauffeurservice ist <strong>24/7 verfügbar</strong> – perfekt für frühe Liftstarts, späte Rückfahrten, 
+        Unser Ski-Chauffeurservice ist <strong>24/7 verfügbar</strong> – perfekt für frühe Liftstarts, späte Rückfahrten,
         Sonnenaufgangs-Sessions und individuelle Private Driver Einsätze (8h / 10h / 12h).
       </p>
 
       <p>
-        Dank <strong>Flight-Tracking, Wetterüberwachung und Live-Verkehrsdaten</strong> planen wir jede Route optimal – 
+        Dank <strong>Flight-Tracking, Wetterüberwachung und Live-Verkehrsdaten</strong> planen wir jede Route optimal –
         auch bei starkem Schneefall oder Wochenendverkehr.
       </p>
     </div>
@@ -977,20 +956,20 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
       <span class="ct-ski-seo-subline"></span>
 
       <p>
-        Unsere Fahrer absolvieren regelmässige <strong>winter safety Trainings</strong>, 
-        um auch unter extremen Bedingungen höchste Sicherheit zu garantieren.  
-        Dazu gehören <strong>Fahrtechniken bei Eis, Schnee, Nebel</strong>, Defensive Driving sowie die sichere Nutzung 
+        Unsere Fahrer absolvieren regelmässige <strong>winter safety Trainings</strong>,
+        um auch unter extremen Bedingungen höchste Sicherheit zu garantieren.
+        Dazu gehören <strong>Fahrtechniken bei Eis, Schnee, Nebel</strong>, Defensive Driving sowie die sichere Nutzung
         von <strong>Schneeketten</strong> auf alpinen Strassen.
       </p>
 
       <p>
-        Unsere Chauffeure beherrschen <strong>alpine road mastery</strong> auf anspruchsvollen Routen wie 
-        dem <strong>Julierpass nach St. Moritz</strong>, <strong>Flüelapass nach Davos</strong> oder 
+        Unsere Chauffeure beherrschen <strong>alpine road mastery</strong> auf anspruchsvollen Routen wie
+        dem <strong>Julierpass nach St. Moritz</strong>, <strong>Flüelapass nach Davos</strong> oder
         den Zufahrten nach Verbier, Zermatt/Täsch, Arosa und Laax.
       </p>
 
       <p>
-        Diese Kombination aus <strong>trained chauffeurs</strong>, Allradfahrzeugen und perfekter Routenkenntnis 
+        Diese Kombination aus <strong>trained chauffeurs</strong>, Allradfahrzeugen und perfekter Routenkenntnis
         sorgt für maximale Sicherheit bei jedem Skiresort-Transfer.
       </p>
     </div>
@@ -998,26 +977,68 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
   </div>
 </section>
 
-
-
   <!-- Footer -->
-<div id="footer"></div>
+<div id="footer">
+<footer class="site-footer">
+  <div class="footer-wrap">
+
+    <div class="footer-about">
+      <h4>Über uns</h4>
+      <p>
+        Veloura Transfers steht für exklusive Chauffeurdienste in der Schweiz.
+        Wir bieten stilvolle, sichere und zuverlässige Transfers für Geschäfts-
+        und Privatkunden – von der Limousine bis zur V-Klasse.
+      </p>
+      <div class="footer-legal">
+        <a href="impressum">Impressum</a> |
+        <a href="datenschutz">Datenschutz</a>
+      </div>
+    </div>
+
+    <div class="footer-nav">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#service">Services</a></li>
+        <li><a href="/#limousinecars">Flotte</a></li>
+        <li><a href="ueberuns">Über uns</a></li>
+        <li><a href="kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Kontakt</h4>
+      <p><a href="tel:+41793288007">+41 79 328 80 07</a></p>
+      <p><a href="mailto:info@velouratransfers.ch">info@velouratransfers.ch</a></p>
+    </div>
+
+    <div class="footer-socials">
+      <h4>Folgen Sie uns</h4>
+
+      <a href="https://www.facebook.com/profile.php?id=61584325977990" aria-label="Facebook">
+        <svg viewBox="0 0 24 24">
+          <path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.5a3.5 3.5 0 0 1 3.8-3.9 15.6 15.6 0 0 1 2.2.2v2.5h-1.3c-1.3 0-1.7.8-1.7 1.6V12h3l-.5 3h-2.5v7A10 10 0 0 0 22 12Z"/>
+        </svg>
+      </a>
+
+      <a href="https://www.instagram.com/velouratransfers" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+          <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm6.5-.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Veloura Transfers. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+</div>
 
 <script src="footer.js"></script>
-<script>
-  // Footer laden
-  fetch("footer_de.html")
-    .then(res => res.text())
-    .then(html => {
-      document.getElementById("footer").innerHTML = html;
-    });
-</script>
 
-
-
-
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="/assets/vendor/aos-2.3.4.js"></script>
 <script>
   AOS.init({
     once: true,          // Animation nur einmal
@@ -1026,4 +1047,6 @@ initCarSlider("ecoPrev", "ecoNext", ".eco-track");
   });
 </script>
 
+<script src="navbar.js"></script>
+<script>initNavbar();</script>
 </body>
